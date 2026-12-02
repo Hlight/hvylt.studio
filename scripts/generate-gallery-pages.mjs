@@ -5,7 +5,9 @@ import { fileURLToPath } from 'node:url'
 const projectRoot = path.dirname(path.dirname(fileURLToPath(import.meta.url)))
 const distRoot = path.join(projectRoot, 'dist')
 const galleryConfig = JSON.parse(await readFile(path.join(projectRoot, 'src/data/gallery.json'), 'utf8'))
-const template = await readFile(path.join(distRoot, 'index.html'), 'utf8')
+const template = (await readFile(path.join(distRoot, 'index.html'), 'utf8'))
+  .replace(/^\s*<link rel="canonical"[^>]*\/?\s*>\s*$/gm, '')
+  .replace(/^\s*<meta (?:property="og:[^"]+"|name="twitter:[^"]+")[^>]*\/?\s*>\s*$/gm, '')
 const siteUrl = (process.env.SITE_URL || galleryConfig.site.siteUrl).replace(/\/+$/, '')
 
 function escapeHtml(value) {
@@ -45,7 +47,7 @@ const homeMetadata = socialMetadata({
   description: homeDescription,
   url: `${siteUrl}/`,
   imageUrl: homeImageUrl,
-  imageAlt: `${galleryConfig.site.brand} — featured pyramid artwork`,
+  imageAlt: `${galleryConfig.site.brand} logo`,
   imageType: homeImageType,
   siteName: galleryConfig.site.brand,
 })

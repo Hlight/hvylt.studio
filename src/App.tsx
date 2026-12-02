@@ -261,7 +261,7 @@ export default function App() {
     setMeta('property', 'og:url', pageUrl)
     setMeta('property', 'og:site_name', site.brand)
     setMeta('property', 'og:image', imageUrl)
-    setMeta('property', 'og:image:alt', selected ? `${selected.title} — featured artwork` : site.brand)
+    setMeta('property', 'og:image:alt', selected ? `${selected.title} — featured artwork` : `${site.brand} logo`)
     setMeta('name', 'twitter:card', 'summary_large_image')
     setMeta('name', 'twitter:title', title)
     setMeta('name', 'twitter:description', description)
