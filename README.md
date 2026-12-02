@@ -1,0 +1,34 @@
+# Peak / Forms
+
+A responsive React + TypeScript gallery for pyramid art. The full-width hero automatically cycles through its independently configured images in `heroGallery.images`. Its gallery button opens videos configured separately under `heroGallery.videos`, which can show multiple pyramids. Each hero video can have its own paradise layout URL. Regular pyramid galleries remain tied to one pyramid and use that pyramid's images and video. The page also has category filters, search, and an **Add artwork** control for loading local image files into the current session.
+
+## Run locally
+
+```sh
+npm install
+npm run dev
+```
+
+## Edit the gallery
+
+Update [`src/data/gallery.json`](src/data/gallery.json) to change the brand and page copy, pyramid titles, dates, categories, image paths, and YouTube URLs. Set `site.logoImage` to a square image path such as `/artwork/logo.png`, then put that file under `public/artwork/`; the square logo will appear beside the first line of the hero title. Edit `heroGallery.images` independently to change the full-width hero slideshow. Each pyramid and accessory entry keeps four paths in `images`, a `youtubeUrl`, and a `musicUrl`; the video slide shows a link to that music alongside the **Add to cart** action. Configure hero videos separately in the top-level `heroGallery.videos` array. Each entry has a `title`, `youtubeUrl`, optional `thumbnail`, `musicUrl`, and its own `paradiseUrl`. The hero viewer shows only those videos; **Load paradise** opens that video's configured layout and the music link opens in a new tab. To create a video-specific layout, arrange the paradise section, copy its URL, then paste it into the matching `heroGallery.videos` entry's `paradiseUrl`. The starter pyramid entries use demo videos; replace each URL with your own YouTube link. Put image files in `public/` and use paths that start with `/`, such as `/artwork/my-pyramid/front.jpg`. Replace the four example SVGs in `public/artwork/gallery/` or point each entry to your own four files. `coverArt` selects the sample color treatment used by the card artwork.
+
+Each artwork card has a share control. It copies or shares a stable `/gallery/<slug>-<id>/` URL, and opening that URL opens the matching LightGallery. The build creates a separate HTML page for every pyramid with Open Graph and Twitter metadata. Set `site.siteUrl` to the exact public site origin in `src/data/gallery.json` before building for deployment (for example, `https://art.example.com`); social crawlers need that public base URL. The social preview image is the first configured image for that pyramid, so keep it the same image you want shown when its gallery opens. Use a publicly accessible JPG or PNG for the first image so Facebook can render it as a rich preview.
+
+The accessories section is configured in the same JSON file under `accessories`. Each item uses four `images` paths and one `youtubeUrl`, and can have its own title, year, medium, and category. Put its images under `public/`; accessory share links use `/gallery/accessories/<slug>-<id>/`. The pyramid and accessory galleries sit alongside each other on wider screens (and stack on smaller screens). Both galleries show six entries per page.
+
+Both galleries have **Add to cart** controls on their cards and inside the LightGallery viewer. The cart is saved in the visitor's browser and supports item removal. Each pyramid and accessory is marked `oneOfOne` and can only be added once. Add a numeric `priceUsd` to each item in `gallery.json` to show prices and calculate the subtotal. Checkout is intentionally unavailable until real prices and a payment provider are configured; no payment is collected by the current front end.
+
+Pagination appears automatically when a collection or filtered result contains more than six items. In the cart, click an item's thumbnail or title to reopen its gallery.
+
+The **Pyramid paradise** section has three large and six small drop spaces. Drag pyramid thumbnails from the tray into a space, then use each space's image selector to choose one of that pyramid's configured images. Use **View paradise gallery** to preview the placed images in placeholder order. The current arrangement and image choices are stored in the `paradise` URL query parameter; use **Copy URL** to share that arrangement. Shared layouts use pyramids and images configured in `gallery.json`.
+
+The crew section is configured in the top-level `crew` array in `gallery.json`. Each entry supports `name`, `subtitle`, `image`, and either `contactUrl` or `musicUrl`. Put portrait files under `public/` and set `image` to a root-relative path. `contactUrl` displays a contact link; otherwise `musicUrl` displays a listening link.
+
+**Add artwork** is a quick session-only way to preview files. To keep a pyramid in the gallery after refresh, add its metadata and media paths in `src/data/gallery.json`.
+
+## Build
+
+```sh
+npm run build
+```

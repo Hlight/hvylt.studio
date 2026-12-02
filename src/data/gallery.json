@@ -1,0 +1,404 @@
+{
+  "site": {
+    "brand": "PEAK",
+    "brandSuffix": "/ FORMS",
+    "siteUrl": "https://your-domain.example",
+    "logoImage": "/HVYLT-LOGO-square1b.png",
+    "heroEyebrow": "A STUDY IN FORM",
+    "established": "EST. 2022",
+    "heroLineOne": "Stillness",
+    "heroEmphasis": "three",
+    "heroLineThree": "dimensions.",
+    "heroIntro": "An evolving collection of pyramid forms, imagined in light, material, and space.",
+    "collectionEyebrow": "THE ARCHIVE",
+    "collectionTitle": "Selected works",
+    "accessoriesEyebrow": "SMALL-BATCH OBJECTS",
+    "accessoriesTitle": "Accessories",
+    "accessoriesIntro": "Functional pieces and playful little forms made to live alongside the pyramids.",
+    "aboutEyebrow": "BEYOND THE SURFACE",
+    "aboutLineOne": "A simple shape.",
+    "aboutEmphasis": "Infinite",
+    "aboutLineTwo": "ways to see it.",
+    "aboutText": "The pyramid is a meeting point between earth and sky. This collection follows its lines through shifting materials, quiet landscapes, and changing light.",
+    "footerNote": "AN ONGOING STUDY IN PYRAMID FORM"
+  },
+  "defaultYoutubeUrl": "https://youtu.be/IUN664s7N-c",
+  "pyramids": [
+    {
+      "id": 1,
+      "title": "The Long Shadow",
+      "year": "2024",
+      "medium": "Pigment & plaster",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "images": [
+        "/artwork/gallery/IMG_7176.png",
+        "/artwork/gallery/IMG_7173.png",
+        "/artwork/gallery/IMG_7171.png",
+        "/artwork/gallery/IMG_7170.png"
+      ],
+      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 2,
+      "title": "Quiet Geometry 1",
+      "year": "2023",
+      "medium": "Graphite study",
+      "category": "Study",
+      "coverArt": 1,
+      "images": [
+        "/artwork/IMG_6708.png",
+        "/artwork/gallery/view-2.svg",
+        "/artwork/gallery/view-3.svg",
+        "/artwork/gallery/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 3,
+      "title": "Dusk Monument 1",
+      "year": "2024",
+      "medium": "Digital composition",
+      "category": "Digital",
+      "coverArt": 2,
+      "images": [
+        "/artwork/IMG_6736.png",
+        "/artwork/gallery/IMG_7173.png",
+        "/artwork/gallery/IMG_7171.png",
+        "/artwork/gallery/IMG_7170.png"
+      ],
+      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 4,
+      "title": "Desert Measure 1",
+      "year": "2022",
+      "medium": "Stoneware & glaze",
+      "category": "Sculpture",
+      "coverArt": 3,
+      "images": [
+        "/artwork/IMG_7219.png",
+        "/artwork/gallery/view-2.svg",
+        "/artwork/gallery/view-3.svg",
+        "/artwork/gallery/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 5,
+      "title": "A Place Apart 1",
+      "year": "2023",
+      "medium": "Layered acrylic",
+      "category": "Study",
+      "coverArt": 4,
+      "images": [
+        "/artwork/IMG_7227.png",
+        "/artwork/gallery/view-2.svg",
+        "/artwork/gallery/view-3.svg",
+        "/artwork/gallery/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 6,
+      "title": "Golden Ratio 1",
+      "year": "2024",
+      "medium": "Digital composition",
+      "category": "Digital",
+      "coverArt": 5,
+      "images": [
+        "/artwork/IMG_7228.png",
+        "/artwork/gallery/view-2.svg",
+        "/artwork/gallery/view-3.svg",
+        "/artwork/gallery/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 7,
+      "title": "The Long Shadow 2",
+      "year": "2024",
+      "medium": "Pigment & plaster",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "images": [
+        "/artwork/gallery/IMG_7176.png",
+        "/artwork/gallery/IMG_7173.png",
+        "/artwork/gallery/IMG_7171.png",
+        "/artwork/gallery/IMG_7170.png"
+      ],
+      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 8,
+      "title": "Quiet Geometry 2",
+      "year": "2023",
+      "medium": "Graphite study",
+      "category": "Study",
+      "coverArt": 1,
+      "images": [
+        "/artwork/IMG_6708.png",
+        "/artwork/gallery/view-2.svg",
+        "/artwork/gallery/view-3.svg",
+        "/artwork/gallery/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 9,
+      "title": "Dusk Monument 2",
+      "year": "2024",
+      "medium": "Digital composition",
+      "category": "Digital",
+      "coverArt": 2,
+      "images": [
+        "/artwork/IMG_6736.png",
+        "/artwork/gallery/IMG_7173.png",
+        "/artwork/gallery/IMG_7171.png",
+        "/artwork/gallery/IMG_7170.png"
+      ],
+      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 10,
+      "title": "Desert Measure 2",
+      "year": "2022",
+      "medium": "Stoneware & glaze",
+      "category": "Sculpture",
+      "coverArt": 3,
+      "images": [
+        "/artwork/IMG_7219.png",
+        "/artwork/gallery/view-2.svg",
+        "/artwork/gallery/view-3.svg",
+        "/artwork/gallery/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 11,
+      "title": "A Place Apart 2",
+      "year": "2023",
+      "medium": "Layered acrylic",
+      "category": "Study",
+      "coverArt": 4,
+      "images": [
+        "/artwork/IMG_7227.png",
+        "/artwork/gallery/view-2.svg",
+        "/artwork/gallery/view-3.svg",
+        "/artwork/gallery/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 12,
+      "title": "Golden Ratio 2",
+      "year": "2024",
+      "medium": "Digital composition",
+      "category": "Digital",
+      "coverArt": 5,
+      "images": [
+        "/artwork/IMG_7228.png",
+        "/artwork/gallery/view-2.svg",
+        "/artwork/gallery/view-3.svg",
+        "/artwork/gallery/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    }
+  ],
+  "accessories": [
+    {
+      "id": 101,
+      "title": "Coaster Stand 1",
+      "year": "2024",
+      "medium": "Wood, resin & pigment",
+      "category": "Coaster stands",
+      "images": [
+        "/artwork/accessories/coaster-stand.svg",
+        "/artwork/accessories/detail-2.svg",
+        "/artwork/accessories/detail-3.svg",
+        "/artwork/accessories/detail-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 102,
+      "title": "Resin Tray Stand 1",
+      "year": "2024",
+      "medium": "Hand-finished wood & resin",
+      "category": "Tray stands",
+      "images": [
+        "/artwork/accessories/tray-stand.svg",
+        "/artwork/accessories/detail-2.svg",
+        "/artwork/accessories/detail-3.svg",
+        "/artwork/accessories/detail-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 103,
+      "title": "Pocket Companions 1",
+      "year": "2024",
+      "medium": "Cast resin mini characters",
+      "category": "Mini characters",
+      "images": [
+        "/artwork/accessories/mini-characters.svg",
+        "/artwork/accessories/detail-2.svg",
+        "/artwork/accessories/detail-3.svg",
+        "/artwork/accessories/detail-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 104,
+      "title": "Coaster Stand 2",
+      "year": "2024",
+      "medium": "Wood, resin & pigment",
+      "category": "Coaster stands",
+      "images": [
+        "/artwork/accessories/coaster-stand.svg",
+        "/artwork/accessories/detail-2.svg",
+        "/artwork/accessories/detail-3.svg",
+        "/artwork/accessories/detail-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 105,
+      "title": "Resin Tray Stand 2",
+      "year": "2024",
+      "medium": "Hand-finished wood & resin",
+      "category": "Tray stands",
+      "images": [
+        "/artwork/accessories/tray-stand.svg",
+        "/artwork/accessories/detail-2.svg",
+        "/artwork/accessories/detail-3.svg",
+        "/artwork/accessories/detail-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 106,
+      "title": "Pocket Companions 2",
+      "year": "2024",
+      "medium": "Cast resin mini characters",
+      "category": "Mini characters",
+      "images": [
+        "/artwork/accessories/mini-characters.svg",
+        "/artwork/accessories/detail-2.svg",
+        "/artwork/accessories/detail-3.svg",
+        "/artwork/accessories/detail-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 107,
+      "title": "Coaster Stand 3",
+      "year": "2024",
+      "medium": "Wood, resin & pigment",
+      "category": "Coaster stands",
+      "images": [
+        "/artwork/accessories/coaster-stand.svg",
+        "/artwork/accessories/detail-2.svg",
+        "/artwork/accessories/detail-3.svg",
+        "/artwork/accessories/detail-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 108,
+      "title": "Resin Tray Stand 3",
+      "year": "2024",
+      "medium": "Hand-finished wood & resin",
+      "category": "Tray stands",
+      "images": [
+        "/artwork/accessories/tray-stand.svg",
+        "/artwork/accessories/detail-2.svg",
+        "/artwork/accessories/detail-3.svg",
+        "/artwork/accessories/detail-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 109,
+      "title": "Pocket Companions 3",
+      "year": "2024",
+      "medium": "Cast resin mini characters",
+      "category": "Mini characters",
+      "images": [
+        "/artwork/accessories/mini-characters.svg",
+        "/artwork/accessories/detail-2.svg",
+        "/artwork/accessories/detail-3.svg",
+        "/artwork/accessories/detail-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    }
+  ],
+  "heroGallery": {
+    "videos": [
+      {
+        "title": "Pyramid paradise — spinning display",
+        "youtubeUrl": "https://youtu.be/EceVasoMoWI",
+        "thumbnail": "/artwork/gallery/IMG_7176.png",
+        "paradiseUrl": "http://localhost:5173/?paradise=%5B%7B%22key%22%3A%22pyramids%3A1%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A2%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A3%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A5%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A6%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A4%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%5D",
+        "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      },
+      {
+        "title": "Pyramid paradise — spinning display 2",
+        "youtubeUrl": "https://youtu.be/EceVasoMoWI",
+        "thumbnail": "/artwork/gallery/IMG_7176.png",
+        "paradiseUrl": "http://localhost:5173/?paradise=%5B%7B%22key%22%3A%22pyramids%3A1%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A2%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A3%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A5%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%5D",
+        "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      }
+    ],
+    "images": [
+      "/artwork/gallery/IMG_7176.png",
+      "/artwork/gallery/IMG_7173.png",
+      "/artwork/gallery/IMG_7171.png",
+      "/artwork/gallery/IMG_7170.png"
+    ]
+  },
+  "crew": [
+    {
+      "name": "Heavylight (HVYLT)",
+      "initials": "HV",
+      "image": "/profilePic_heavylightHVYLT.jpg",
+      "subtitle": "Pyramid Artist",
+      "contactUrl": "https://dot.cards/hvylt"
+    },
+    {
+      "name": "Technetium",
+      "initials": "LT",
+      "image": "/profilePic_lorileeTechnetium.jpg",
+      "subtitle": "Musician / Producer",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "name": "Dreadnaught",
+      "initials": "DN",
+      "image": "/profilePic_dreadnaught.jpg",
+      "subtitle": "Musician / Producer",
+      "musicUrl": "https://open.spotify.com/search/Dreadnaught"
+    }
+  ]
+}
