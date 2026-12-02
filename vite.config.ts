@@ -3,8 +3,9 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/hvylt.studio/', 
-//   base: '/', 
+//   base: '/hvylt.studio/', 
+//   base: '/hvylt.studio.test/', 
+  base: '/', 
 })
 
 //
