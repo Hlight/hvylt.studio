@@ -250,7 +250,7 @@ export default function App() {
   useEffect(() => {
     const title = selected ? `${selected.title} — ${site.brand}` : `${site.brand} ${site.brandSuffix} — Pyramid Art`
     const description = selected ? `${selected.title} (${selected.year}) · ${selected.medium}. View this gallery.` : site.heroIntro
-    const image = selected?.images[0] ?? initial[0]?.images[0] ?? ''
+    const image = selected?.images[0] ?? site.openGraphImage ?? initial[0]?.images[0] ?? ''
     const pageUrl = new URL(selected ? galleryPath(selected) : '/', window.location.origin).href
     const imageUrl = image ? new URL(image, window.location.origin).href : ''
     document.title = title

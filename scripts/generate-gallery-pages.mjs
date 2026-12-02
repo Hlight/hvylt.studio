@@ -17,6 +17,44 @@ function gallerySlug(piece) {
   return `${title}-${piece.id}`
 }
 
+function socialMetadata({ title, description, url, imageUrl, imageAlt, imageType, siteName }) {
+  return [
+    `<link rel="canonical" href="${escapeHtml(url)}" />`,
+    `<meta property="og:title" content="${escapeHtml(title)}" />`,
+    '<meta property="og:type" content="website" />',
+    `<meta property="og:url" content="${escapeHtml(url)}" />`,
+    `<meta property="og:site_name" content="${escapeHtml(siteName)}" />`,
+    `<meta property="og:description" content="${escapeHtml(description)}" />`,
+    `<meta property="og:image" content="${escapeHtml(imageUrl)}" />`,
+    ...(imageType ? [`<meta property="og:image:type" content="${imageType}" />`] : []),
+    `<meta property="og:image:alt" content="${escapeHtml(imageAlt)}" />`,
+    '<meta name="twitter:card" content="summary_large_image" />',
+    `<meta name="twitter:title" content="${escapeHtml(title)}" />`,
+    `<meta name="twitter:description" content="${escapeHtml(description)}" />`,
+    `<meta name="twitter:image" content="${escapeHtml(imageUrl)}" />`,
+  ].join('\n    ')
+}
+
+const homeTitle = `${galleryConfig.site.brand} ${galleryConfig.site.brandSuffix} — Pyramid Art`.replace(/\s+/g, ' ').trim()
+const homeDescription = galleryConfig.site.heroIntro
+const homeImage = galleryConfig.site.openGraphImage || galleryConfig.heroGallery?.images?.[0] || galleryConfig.pyramids[0]?.images[0]
+const homeImageUrl = new URL(homeImage, `${siteUrl}/`).href
+const homeImageType = ({ '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.gif': 'image/gif' })[path.extname(new URL(homeImageUrl).pathname).toLowerCase()]
+const homeMetadata = socialMetadata({
+  title: homeTitle,
+  description: homeDescription,
+  url: `${siteUrl}/`,
+  imageUrl: homeImageUrl,
+  imageAlt: `${galleryConfig.site.brand} — featured pyramid artwork`,
+  imageType: homeImageType,
+  siteName: galleryConfig.site.brand,
+})
+const homeHtml = template
+  .replace(/<title>.*?<\/title>/s, `<title>${escapeHtml(homeTitle)}</title>`)
+  .replace(/<meta name="description"[^>]*\/?\s*>/i, `<meta name="description" content="${escapeHtml(homeDescription)}" />`)
+  .replace('</head>', `    ${homeMetadata}\n  </head>`)
+await writeFile(path.join(distRoot, 'index.html'), homeHtml)
+
 const allGalleries = [
   ...galleryConfig.pyramids.map(piece => ({ ...piece, galleryGroup: 'pyramids' })),
   ...galleryConfig.accessories.map(piece => ({ ...piece, galleryGroup: 'accessories' })),
@@ -32,21 +70,7 @@ for (const piece of allGalleries) {
   const description = `${piece.title} (${piece.year}) · ${piece.medium}. View this gallery.`
   const imageAlt = `${piece.title} — featured artwork`
   const imageType = ({ '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.gif': 'image/gif' })[path.extname(new URL(imageUrl).pathname).toLowerCase()]
-  const metadata = [
-    `<link rel="canonical" href="${escapeHtml(canonicalUrl)}" />`,
-    `<meta property="og:title" content="${escapeHtml(title)}" />`,
-    '<meta property="og:type" content="website" />',
-    `<meta property="og:url" content="${escapeHtml(canonicalUrl)}" />`,
-    `<meta property="og:site_name" content="${escapeHtml(galleryConfig.site.brand)}" />`,
-    `<meta property="og:description" content="${escapeHtml(description)}" />`,
-    `<meta property="og:image" content="${escapeHtml(imageUrl)}" />`,
-    ...(imageType ? [`<meta property="og:image:type" content="${imageType}" />`] : []),
-    `<meta property="og:image:alt" content="${escapeHtml(imageAlt)}" />`,
-    '<meta name="twitter:card" content="summary_large_image" />',
-    `<meta name="twitter:title" content="${escapeHtml(title)}" />`,
-    `<meta name="twitter:description" content="${escapeHtml(description)}" />`,
-    `<meta name="twitter:image" content="${escapeHtml(imageUrl)}" />`,
-  ].join('\n    ')
+  const metadata = socialMetadata({ title, description, url: canonicalUrl, imageUrl, imageAlt, imageType, siteName: galleryConfig.site.brand })
 
   const html = template
     .replace(/<title>.*?<\/title>/s, `<title>${escapeHtml(title)}</title>`)
