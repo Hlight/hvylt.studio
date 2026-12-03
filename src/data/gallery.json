@@ -356,6 +356,9 @@
     }
   ],
   "heroGallery": {
+    "autoplayFirstVideo": true,
+    "autoplayVideoOnSlide": true,
+    "startWithSound": true,
     "videos": [
       {
         "title": "Pyramid paradise — spinning display",
