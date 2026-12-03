@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { ChangeEvent, ReactNode } from 'react'
-import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Check, ImagePlus, Minus, Music2, Play, Plus, Search, Share2, ShoppingBag, Trash2, X } from 'lucide-react'
+import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Check, Copy, ImagePlus, Minus, Music2, Play, Plus, Search, Share2, ShoppingBag, Trash2, X } from 'lucide-react'
 import { LightGallery } from '@lightgallery/react'
 import Video from '@lightgallery/react/plugins/video'
 import Thumbnail from '@lightgallery/react/plugins/thumbnail'
@@ -211,8 +211,8 @@ export default function App() {
   const heroVideoSlides = (galleryConfig.heroGallery?.videos ?? []).map(video => ({ src: video.youtubeUrl, thumb: video.thumbnail ?? heroImages[0], alt: `${video.title} — video`, caption: <div className="gallery-caption"><span>{video.title}</span><div className="gallery-caption-actions">{musicLink(video.musicUrl)}<button onClick={event => { event.preventDefault(); event.stopPropagation(); loadParadiseLayout(video.paradiseUrl) }}><ArrowDown size={13} /> Load paradise</button></div></div> }))
   const gallerySlides = useMemo(() => {
     if (selected) return [
-      ...selected.images.map((src, index) => ({ src, thumb: src, alt: `${selected.title} — view ${index + 1}`, caption: <div className="gallery-caption"><span>{selected.title} · View {index + 1} of {selected.images.length}</span>{galleryAction(selected)}</div> })),
-      { src: selected.youtubeUrl, thumb: selected.images[0], alt: `${selected.title} — video`, caption: <div className="gallery-caption"><span>{selected.title} · Studio video</span><div className="gallery-caption-actions">{musicLink(selected.musicUrl)}{galleryAction(selected)}</div></div> },
+      ...selected.images.map((src, index) => ({ src, thumb: src, alt: `${selected.title} — view ${index + 1}`, caption: <div className="gallery-caption"><span>{selected.title} · View {index + 1} of {selected.images.length}</span><div className="gallery-caption-actions">{galleryAction(selected)}{galleryShareActions(selected)}</div></div> })),
+      { src: selected.youtubeUrl, thumb: selected.images[0], alt: `${selected.title} — video`, caption: <div className="gallery-caption"><span>{selected.title} · Studio video</span><div className="gallery-caption-actions">{musicLink(selected.musicUrl)}{galleryAction(selected)}{galleryShareActions(selected)}</div></div> },
     ]
     if (heroGalleryOpen) return heroVideoSlides
     if (paradiseGalleryOpen) return playsetSlots.flatMap((slot, index) => {
@@ -221,7 +221,7 @@ export default function App() {
       return piece && src ? [{ src, thumb: src, alt: `${piece.title} — paradise placeholder ${index + 1}`, caption: <div className="gallery-caption"><span>{piece.title} · Placeholder {index + 1}</span>{galleryAction(piece)}</div> }] : []
     })
     return []
-  }, [selected, cart, heroGalleryOpen, paradiseGalleryOpen, heroVideoSlides, playsetSlots, pieces])
+  }, [selected, cart, heroGalleryOpen, paradiseGalleryOpen, heroVideoSlides, playsetSlots, pieces, copiedId])
 
   useEffect(() => {
     if (selected || heroImages.length < 2) return
@@ -315,6 +315,25 @@ export default function App() {
     } catch {
       window.prompt('Copy this gallery link', url)
     }
+  }
+
+  async function copyGalleryLink(piece: Piece) {
+    const url = new URL(galleryPath(piece), window.location.origin).href
+    try {
+      await navigator.clipboard.writeText(url)
+      setCopiedId(piece.id)
+      window.setTimeout(() => setCopiedId(current => current === piece.id ? null : current), 1800)
+    } catch {
+      window.prompt('Copy this gallery link', url)
+    }
+  }
+
+  function galleryShareActions(piece: Piece) {
+    if (piece.image) return null
+    return <>
+      <button type="button" className="gallery-share-button" aria-label={`Share ${piece.title} gallery`} title="Share gallery" onClick={event => { event.preventDefault(); event.stopPropagation(); void shareGallery(piece) }}><Share2 size={14} /><span>Share</span></button>
+      <button type="button" className="gallery-share-button" aria-label={`Copy link to ${piece.title} gallery`} title={copiedId === piece.id ? 'Link copied' : 'Copy gallery link'} onClick={event => { event.preventDefault(); event.stopPropagation(); void copyGalleryLink(piece) }}>{copiedId === piece.id ? <Check size={14} /> : <Copy size={14} />}<span>{copiedId === piece.id ? 'Copied' : 'Copy link'}</span></button>
+    </>
   }
 
   function addToCart(piece: Piece, openDrawer = true) {
