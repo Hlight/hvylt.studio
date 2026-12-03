@@ -1,6 +1,6 @@
 # Peak / Forms
 
-A responsive React + TypeScript gallery for pyramid art. The full-width hero automatically cycles through its independently configured images in `heroGallery.images`. Its gallery button opens videos configured separately under `heroGallery.videos`, which can show multiple pyramids. Each hero video can have its own paradise layout URL. Regular pyramid galleries remain tied to one pyramid and use that pyramid's images and video. The page also has category filters, search, and an **Add artwork** control for loading local image files into the current session.
+A responsive React + TypeScript gallery for pyramid art. The full-width hero automatically cycles through its independently configured images in `heroGallery.images`. Its gallery button opens videos configured separately under `heroGallery.videos`, which can show multiple pyramids. Each hero video can have its own paradise layout URL. Regular pyramid galleries remain tied to one pyramid and use that pyramid's images and video. The page also has category filters, search, and global gallery likes.
 
 ## Run locally
 
@@ -19,13 +19,19 @@ The accessories section is configured in the same JSON file under `accessories`.
 
 Both galleries have **Add to cart** controls on their cards and inside the LightGallery viewer. The cart is saved in the visitor's browser and supports item removal. Each pyramid and accessory is marked `oneOfOne` and can only be added once. Add a numeric `priceUsd` to each item in `gallery.json` to show prices and calculate the subtotal. Checkout is intentionally unavailable until real prices and a payment provider are configured; no payment is collected by the current front end.
 
+## Set up global gallery likes
+
+Gallery likes use Supabase so the count is shared across visitors. Create a Supabase project, open its SQL Editor, and run [`supabase/migrations/20261203000000_gallery_likes.sql`](supabase/migrations/20261203000000_gallery_likes.sql). This creates a private likes table and the two RPC functions used by the site.
+
+Copy the project URL and publishable key from the Supabase project API settings into a local `.env.local` file (use `.env.example` as the template) before running `npm run dev`. For GitHub Pages, add repository Actions variables named `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` under **Settings → Secrets and variables → Actions → Variables**. The publishable key is intended for the browser; do not use a service-role key here. Rebuild and deploy after setting the variables.
+
+Each browser profile keeps a random visitor ID so a visitor can like or unlike each gallery and the database can maintain the shared total. Clearing that browser's site data creates a new visitor ID, so this is one like per browser profile rather than verified person.
+
 Pagination appears automatically when a collection or filtered result contains more than six items. In the cart, click an item's thumbnail or title to reopen its gallery.
 
 The **Pyramid paradise** section has three large and six small drop spaces. Drag pyramid thumbnails from the tray into a space, then use each space's image selector to choose one of that pyramid's configured images. Use **View paradise gallery** to preview the placed images in placeholder order. The current arrangement and image choices are stored in the `paradise` URL query parameter; use **Copy URL** to share that arrangement. Shared layouts use pyramids and images configured in `gallery.json`.
 
 The crew section is configured in the top-level `crew` array in `gallery.json`. Each entry supports `name`, `subtitle`, `image`, and either `contactUrl` or `musicUrl`. Put portrait files under `public/` and set `image` to a root-relative path. `contactUrl` displays a contact link; otherwise `musicUrl` displays a listening link.
-
-**Add artwork** is a quick session-only way to preview files. To keep a pyramid in the gallery after refresh, add its metadata and media paths in `src/data/gallery.json`.
 
 ## Build
 

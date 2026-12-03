@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import type { ChangeEvent, ReactNode } from 'react'
-import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Check, Copy, ImagePlus, Minus, Music2, Play, Plus, Search, Share2, ShoppingBag, Trash2, X } from 'lucide-react'
+import type { ReactNode } from 'react'
+import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Check, Copy, Heart, Minus, Music2, Play, Plus, Search, Share2, ShoppingBag, Trash2, X } from 'lucide-react'
 import { LightGallery } from '@lightgallery/react'
 import Video from '@lightgallery/react/plugins/video'
 import Thumbnail from '@lightgallery/react/plugins/thumbnail'
@@ -106,6 +106,31 @@ function cartKey(piece: Piece) {
   return `${piece.galleryGroup}:${piece.id}`
 }
 
+type GalleryLikeState = { count: number; liked: boolean }
+
+const supabaseUrl = import.meta.env.VITE_SUPABASE_URL?.replace(/\/$/, '')
+const supabaseKey = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY || import.meta.env.VITE_SUPABASE_ANON_KEY
+
+function getLikeVisitorId() {
+  const storageKey = 'peak-forms-like-visitor'
+  const existing = localStorage.getItem(storageKey)
+  if (existing) return existing
+  const visitorId = crypto.randomUUID()
+  localStorage.setItem(storageKey, visitorId)
+  return visitorId
+}
+
+async function callLikesRpc<T>(functionName: string, body: Record<string, unknown>): Promise<T> {
+  if (!supabaseUrl || !supabaseKey) throw new Error('Gallery likes are not configured')
+  const response = await fetch(`${supabaseUrl}/rest/v1/rpc/${functionName}`, {
+    method: 'POST',
+    headers: { apikey: supabaseKey, Authorization: `Bearer ${supabaseKey}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  })
+  if (!response.ok) throw new Error(`Gallery likes request failed (${response.status})`)
+  return response.json() as Promise<T>
+}
+
 function readSavedCart(): CartLine[] {
   try {
     const value: unknown = JSON.parse(localStorage.getItem('peak-forms-cart') ?? '[]')
@@ -163,7 +188,7 @@ function setMeta(attribute: 'name' | 'property', key: string, content: string) {
 }
 
 export default function App() {
-  const [pieces, setPieces] = useState(initial)
+  const pieces = initial
   const [playsetSlots, setPlaysetSlots] = useState<PlaysetSlot[]>(readPlaysetSlots)
   const [draggedPyramid, setDraggedPyramid] = useState<string | null>(null)
   const [draggedFromSlot, setDraggedFromSlot] = useState<number | null>(null)
@@ -179,10 +204,14 @@ export default function App() {
   const [selected, setSelected] = useState<Piece | null>(() => pieceFromPath(window.location.pathname))
   const [heroSlide, setHeroSlide] = useState(0)
   const [copiedId, setCopiedId] = useState<number | null>(null)
+  const [likeVisitorId] = useState(() => supabaseUrl && supabaseKey ? getLikeVisitorId() : '')
+  const [galleryLikeStates, setGalleryLikeStates] = useState<Record<string, GalleryLikeState>>({})
+  const [likesLoaded, setLikesLoaded] = useState(false)
+  const [likesLoadFailed, setLikesLoadFailed] = useState(false)
+  const [likePendingKeys, setLikePendingKeys] = useState<Set<string>>(() => new Set())
   const [cart, setCart] = useState<CartLine[]>(readSavedCart)
   const [cartOpen, setCartOpen] = useState(false)
   const [paradiseCartPromptOpen, setParadiseCartPromptOpen] = useState(false)
-  const inputRef = useRef<HTMLInputElement>(null)
   const returnPath = useRef('/')
   const visible = useMemo(() => pieces.filter(p => (filter === 'All work' || p.category === filter) && `${p.title} ${p.medium}`.toLowerCase().includes(query.toLowerCase())), [pieces, filter, query])
   const playsetPieces = useMemo(() => pieces.filter(piece => !piece.image && !playsetSlots.some(slot => slot.key === cartKey(piece))), [pieces, playsetSlots])
@@ -211,8 +240,8 @@ export default function App() {
   const heroVideoSlides = (galleryConfig.heroGallery?.videos ?? []).map(video => ({ src: video.youtubeUrl, thumb: video.thumbnail ?? heroImages[0], alt: `${video.title} — video`, caption: <div className="gallery-caption"><span>{video.title}</span><div className="gallery-caption-actions">{musicLink(video.musicUrl)}<button onClick={event => { event.preventDefault(); event.stopPropagation(); loadParadiseLayout(video.paradiseUrl) }}><ArrowDown size={13} /> Load paradise</button></div></div> }))
   const gallerySlides = useMemo(() => {
     if (selected) return [
-      ...selected.images.map((src, index) => ({ src, thumb: src, alt: `${selected.title} — view ${index + 1}`, caption: <div className="gallery-caption"><span>{selected.title} · View {index + 1} of {selected.images.length}</span><div className="gallery-caption-actions">{galleryAction(selected)}{galleryShareActions(selected)}</div></div> })),
-      { src: selected.youtubeUrl, thumb: selected.images[0], alt: `${selected.title} — video`, caption: <div className="gallery-caption"><span>{selected.title} · Studio video</span><div className="gallery-caption-actions">{musicLink(selected.musicUrl)}{galleryAction(selected)}{galleryShareActions(selected)}</div></div> },
+      ...selected.images.map((src, index) => ({ src, thumb: src, alt: `${selected.title} — view ${index + 1}`, caption: <div className="gallery-caption"><span>{selected.title} · View {index + 1} of {selected.images.length}</span><div className="gallery-caption-actions">{galleryAction(selected)}{galleryLikeAction(selected)}{galleryShareActions(selected)}</div></div> })),
+      { src: selected.youtubeUrl, thumb: selected.images[0], alt: `${selected.title} — video`, caption: <div className="gallery-caption"><span>{selected.title} · Studio video</span><div className="gallery-caption-actions">{musicLink(selected.musicUrl)}{galleryAction(selected)}{galleryLikeAction(selected)}{galleryShareActions(selected)}</div></div> },
     ]
     if (heroGalleryOpen) return heroVideoSlides
     if (paradiseGalleryOpen) return playsetSlots.flatMap((slot, index) => {
@@ -221,7 +250,7 @@ export default function App() {
       return piece && src ? [{ src, thumb: src, alt: `${piece.title} — paradise placeholder ${index + 1}`, caption: <div className="gallery-caption"><span>{piece.title} · Placeholder {index + 1}</span>{galleryAction(piece)}</div> }] : []
     })
     return []
-  }, [selected, cart, heroGalleryOpen, paradiseGalleryOpen, heroVideoSlides, playsetSlots, pieces, copiedId])
+  }, [selected, cart, heroGalleryOpen, paradiseGalleryOpen, heroVideoSlides, playsetSlots, pieces, copiedId, galleryLikeStates, likesLoaded, likesLoadFailed, likePendingKeys])
 
   useEffect(() => {
     if (selected || heroImages.length < 2) return
@@ -238,6 +267,24 @@ export default function App() {
   useEffect(() => {
     localStorage.setItem('peak-forms-cart', JSON.stringify(cart))
   }, [cart])
+
+  useEffect(() => {
+    if (!supabaseUrl || !supabaseKey) {
+      setLikesLoaded(true)
+      return
+    }
+    let active = true
+    void callLikesRpc<Array<{ gallery_key: string; like_count: number; liked: boolean }>>('get_gallery_like_states', { p_visitor_id: likeVisitorId })
+      .then(rows => {
+        if (active) setGalleryLikeStates(Object.fromEntries(rows.map(row => [row.gallery_key, { count: Number(row.like_count), liked: row.liked }])))
+      })
+      .catch(error => {
+        console.error('Could not load gallery likes', error)
+        if (active) setLikesLoadFailed(true)
+      })
+      .finally(() => { if (active) setLikesLoaded(true) })
+    return () => { active = false }
+  }, [likeVisitorId])
 
   useEffect(() => setPyramidPage(1), [filter, query])
   useEffect(() => setAccessoryPage(1), [accessoryFilter])
@@ -336,6 +383,27 @@ export default function App() {
     </>
   }
 
+  function galleryLikeAction(piece: Piece) {
+    const key = cartKey(piece)
+    const state = galleryLikeStates[key] ?? { count: 0, liked: false }
+    const configured = Boolean(supabaseUrl && supabaseKey)
+    const disabled = !configured || !likesLoaded || likesLoadFailed || likePendingKeys.has(key)
+    const label = !configured ? 'Likes need setup' : likesLoadFailed ? 'Likes unavailable' : !likesLoaded ? 'Loading likes' : `${state.liked ? 'Liked' : 'Like'} · ${state.count}`
+    return <button type="button" className={`gallery-share-button gallery-like-button${state.liked ? ' is-liked' : ''}`} aria-label={`${state.liked ? 'Unlike' : 'Like'} ${piece.title} gallery, ${state.count} likes`} aria-pressed={state.liked} title={label} disabled={disabled} onClick={event => {
+      event.preventDefault()
+      event.stopPropagation()
+      if (disabled) return
+      setLikePendingKeys(current => new Set(current).add(key))
+      void callLikesRpc<Array<{ like_count: number; liked: boolean }>>('toggle_gallery_like', { p_gallery_key: key, p_visitor_id: likeVisitorId })
+        .then(rows => {
+          const result = rows[0]
+          if (result) setGalleryLikeStates(current => ({ ...current, [key]: { count: Number(result.like_count), liked: result.liked } }))
+        })
+        .catch(error => console.error('Could not save gallery like', error))
+        .finally(() => setLikePendingKeys(current => { const next = new Set(current); next.delete(key); return next }))
+    }}><Heart size={14} fill={state.liked ? 'currentColor' : 'none'} /><span>{label}</span></button>
+  }
+
   function addToCart(piece: Piece, openDrawer = true) {
     const key = cartKey(piece)
     setCart(current => {
@@ -352,16 +420,6 @@ export default function App() {
     setCart(current => quantity < 1
       ? current.filter(item => item.key !== key)
       : current.map(item => item.key === key ? { ...item, quantity } : item))
-  }
-
-  function addFiles(event: ChangeEvent<HTMLInputElement>) {
-    const files = Array.from(event.target.files ?? []).filter(f => f.type.startsWith('image/'))
-    const added = files.map((file, index): Piece => {
-      const imageUrl = URL.createObjectURL(file)
-      return { id: Date.now() + index, title: file.name.replace(/\.[^.]+$/, '').replace(/[-_]/g, ' '), year: String(new Date().getFullYear()), medium: 'Added to your collection', category: 'Study', image: imageUrl, art: null, images: [imageUrl, ...galleryConfig.pyramids[0].images.slice(1)], youtubeUrl: galleryConfig.defaultYoutubeUrl, galleryGroup: 'pyramids' }
-    })
-    setPieces(current => [...added, ...current])
-    event.target.value = ''
   }
 
   function placePlaysetPyramid(targetIndex: number) {
@@ -449,9 +507,7 @@ export default function App() {
     <header className="topbar">
       <a className="brand" href="#top"><span className="brand-mark"><i /><i /><i /></span><span>{site.brand}<span className="brand-light"> {site.brandSuffix}</span></span></a>
       <nav><a href="#collection">Pyramids</a><a href="#accessories">Accessories</a><a href="#about">About</a></nav>
-      <button className="add-button" onClick={() => inputRef.current?.click()}><ImagePlus size={16} strokeWidth={1.8} /> Add artwork</button>
       <button className="cart-button" onClick={() => setCartOpen(true)} aria-label={`Open shopping cart with ${cartCount} items`}><ShoppingBag size={17} /> <span>Cart</span>{cartCount > 0 && <b>{cartCount}</b>}</button>
-      <input ref={inputRef} className="visually-hidden" type="file" accept="image/*" multiple onChange={addFiles} />
     </header>
 
     <section className="hero hero-carousel" id="top" aria-label={`${featuredPiece?.title ?? 'Pyramid'} image slideshow`}>
