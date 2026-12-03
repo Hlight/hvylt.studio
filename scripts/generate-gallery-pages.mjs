@@ -14,12 +14,31 @@ function escapeHtml(value) {
   return String(value).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
 }
 
+async function getImageDimensions(imageUrl) {
+  const pathname = decodeURIComponent(new URL(imageUrl).pathname).replace(/^\/+/, '')
+  const publicDir = path.resolve(projectRoot, 'public')
+  const imagePath = path.resolve(publicDir, pathname)
+  if (!imagePath.startsWith(`${publicDir}${path.sep}`)) return {}
+
+  try {
+    const imageData = await readFile(imagePath)
+    const pngSignature = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])
+    if (imageData.subarray(0, 8).equals(pngSignature)) {
+      return { imageWidth: imageData.readUInt32BE(16), imageHeight: imageData.readUInt32BE(20) }
+    }
+  } catch {
+    // External or unsupported image files can still use the base Open Graph tags.
+  }
+
+  return {}
+}
+
 function gallerySlug(piece) {
   const title = piece.title.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
   return `${title}-${piece.id}`
 }
 
-function socialMetadata({ title, description, url, imageUrl, imageAlt, imageType, siteName }) {
+function socialMetadata({ title, description, url, imageUrl, imageAlt, imageType, imageWidth, imageHeight, siteName }) {
   return [
     `<link rel="canonical" href="${escapeHtml(url)}" />`,
     `<meta property="og:title" content="${escapeHtml(title)}" />`,
@@ -28,7 +47,10 @@ function socialMetadata({ title, description, url, imageUrl, imageAlt, imageType
     `<meta property="og:site_name" content="${escapeHtml(siteName)}" />`,
     `<meta property="og:description" content="${escapeHtml(description)}" />`,
     `<meta property="og:image" content="${escapeHtml(imageUrl)}" />`,
+    `<meta property="og:image:secure_url" content="${escapeHtml(imageUrl)}" />`,
     ...(imageType ? [`<meta property="og:image:type" content="${imageType}" />`] : []),
+    ...(imageWidth ? [`<meta property="og:image:width" content="${imageWidth}" />`] : []),
+    ...(imageHeight ? [`<meta property="og:image:height" content="${imageHeight}" />`] : []),
     `<meta property="og:image:alt" content="${escapeHtml(imageAlt)}" />`,
     '<meta name="twitter:card" content="summary_large_image" />',
     `<meta name="twitter:title" content="${escapeHtml(title)}" />`,
@@ -42,6 +64,7 @@ const homeDescription = galleryConfig.site.heroIntro
 const homeImage = galleryConfig.site.openGraphImage || galleryConfig.heroGallery?.images?.[0] || galleryConfig.pyramids[0]?.images[0]
 const homeImageUrl = new URL(homeImage, `${siteUrl}/`).href
 const homeImageType = ({ '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.gif': 'image/gif' })[path.extname(new URL(homeImageUrl).pathname).toLowerCase()]
+const homeImageDimensions = await getImageDimensions(homeImageUrl)
 const homeMetadata = socialMetadata({
   title: homeTitle,
   description: homeDescription,
@@ -49,6 +72,7 @@ const homeMetadata = socialMetadata({
   imageUrl: homeImageUrl,
   imageAlt: `${galleryConfig.site.brand} logo`,
   imageType: homeImageType,
+  ...homeImageDimensions,
   siteName: galleryConfig.site.brand,
 })
 const homeHtml = template
@@ -72,7 +96,8 @@ for (const piece of allGalleries) {
   const description = `${piece.title} (${piece.year}) · ${piece.medium}. View this gallery.`
   const imageAlt = `${piece.title} — featured artwork`
   const imageType = ({ '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.gif': 'image/gif' })[path.extname(new URL(imageUrl).pathname).toLowerCase()]
-  const metadata = socialMetadata({ title, description, url: canonicalUrl, imageUrl, imageAlt, imageType, siteName: galleryConfig.site.brand })
+  const imageDimensions = await getImageDimensions(imageUrl)
+  const metadata = socialMetadata({ title, description, url: canonicalUrl, imageUrl, imageAlt, imageType, ...imageDimensions, siteName: galleryConfig.site.brand })
 
   const html = template
     .replace(/<title>.*?<\/title>/s, `<title>${escapeHtml(title)}</title>`)
