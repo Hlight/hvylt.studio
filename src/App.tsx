@@ -122,12 +122,14 @@ function getLikeVisitorId() {
 
 async function callLikesRpc<T>(functionName: string, body: Record<string, unknown>): Promise<T> {
   if (!supabaseUrl || !supabaseKey) throw new Error('Gallery likes are not configured')
+  const headers = new Headers({ apikey: supabaseKey, 'Content-Type': 'application/json' })
+  if (!supabaseKey.startsWith('sb_publishable_')) headers.set('Authorization', `Bearer ${supabaseKey}`)
   const response = await fetch(`${supabaseUrl}/rest/v1/rpc/${functionName}`, {
     method: 'POST',
-    headers: { apikey: supabaseKey, Authorization: `Bearer ${supabaseKey}`, 'Content-Type': 'application/json' },
+    headers,
     body: JSON.stringify(body),
   })
-  if (!response.ok) throw new Error(`Gallery likes request failed (${response.status})`)
+  if (!response.ok) throw new Error(`Gallery likes request failed (${response.status}): ${await response.text()}`)
   return response.json() as Promise<T>
 }
 
