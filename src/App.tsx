@@ -247,20 +247,21 @@ export default function App() {
     const quantity = cart.find(item => item.key === cartKey(piece))?.quantity ?? 0
     return <button onClick={event => { event.preventDefault(); event.stopPropagation(); addToCart(piece, false) }} disabled={quantity > 0 && (piece.oneOfOne ?? true)}>{quantity > 0 && (piece.oneOfOne ?? true) ? 'One of a kind · in cart' : 'Add to cart'}{!(quantity > 0 && (piece.oneOfOne ?? true)) && <Plus size={13} />}</button>
   }
+  const heroImageSlides = heroImages.map((src, index) => ({ src, thumb: src, alt: `${featuredPiece?.title ?? 'Pyramid'} — hero image ${index + 1}`, caption: <div className="gallery-caption"><span>Hero image · {index + 1} of {heroImages.length}</span></div> }))
   const heroVideoSlides = (galleryConfig.heroGallery?.videos ?? []).map(video => ({ src: video.youtubeUrl, thumb: video.thumbnail ?? heroImages[0], alt: `${video.title} — video`, caption: <div className="gallery-caption"><span>{video.title}</span><div className="gallery-caption-actions">{musicLink(video.musicUrl)}<button onClick={event => { event.preventDefault(); event.stopPropagation(); loadParadiseLayout(video.paradiseUrl) }}><ArrowDown size={13} /> Load paradise</button></div></div> }))
   const gallerySlides = useMemo(() => {
     if (selected) return [
       ...selected.images.map((src, index) => ({ src, thumb: src, alt: `${selected.title} — view ${index + 1}`, caption: <div className="gallery-caption"><span>{selected.title} · View {index + 1} of {selected.images.length}</span><div className="gallery-caption-actions">{galleryAction(selected)}{galleryLikeAction(selected)}{galleryShareActions(selected)}</div></div> })),
       { src: selected.youtubeUrl, thumb: selected.images[0], alt: `${selected.title} — video`, caption: <div className="gallery-caption"><span>{selected.title} · Studio video</span><div className="gallery-caption-actions">{musicLink(selected.musicUrl)}{galleryAction(selected)}{galleryLikeAction(selected)}{galleryShareActions(selected)}</div></div> },
     ]
-    if (heroGalleryOpen) return heroVideoSlides
+    if (heroGalleryOpen) return [...heroImageSlides, ...heroVideoSlides]
     if (paradiseGalleryOpen) return playsetSlots.flatMap((slot, index) => {
       const piece = pieces.find(item => cartKey(item) === slot.key)
       const src = piece?.images[slot.imageIndex]
       return piece && src ? [{ src, thumb: src, alt: `${piece.title} — paradise placeholder ${index + 1}`, caption: <div className="gallery-caption"><span>{piece.title} · Placeholder {index + 1}</span>{galleryAction(piece)}</div> }] : []
     })
     return []
-  }, [selected, cart, heroGalleryOpen, paradiseGalleryOpen, heroVideoSlides, playsetSlots, pieces, copiedId, galleryLikeStates, likesLoaded, likesLoadFailed, likePendingKeys])
+  }, [selected, cart, heroGalleryOpen, paradiseGalleryOpen, heroImageSlides, heroVideoSlides, playsetSlots, pieces, copiedId, galleryLikeStates, likesLoaded, likesLoadFailed, likePendingKeys])
 
   useEffect(() => {
     if (selected || heroImages.length < 2) return
