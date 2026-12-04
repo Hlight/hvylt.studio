@@ -67,7 +67,8 @@ function parsePlaysetSlots(raw: string | null, fallback = defaultPlaysetSlots())
       const key = typeof value?.key === 'string' && initial.some(piece => cartKey(piece) === value.key) && !used.has(value.key) ? value.key : null
       if (key) used.add(key)
       const piece = key ? initial.find(item => cartKey(item) === key) : undefined
-      const imageIndex = Number.isInteger(value?.imageIndex) && value.imageIndex >= 0 && value.imageIndex < (piece?.images.length ?? 0) ? value.imageIndex : 0
+      const imageFromUrl = typeof value?.image === 'string' ? piece?.images.indexOf(value.image) ?? -1 : -1
+      const imageIndex = imageFromUrl >= 0 ? imageFromUrl : Number.isInteger(value?.imageIndex) && value.imageIndex >= 0 && value.imageIndex < (piece?.images.length ?? 0) ? value.imageIndex : 0
       return { key, imageIndex }
     })
   } catch {
@@ -89,6 +90,13 @@ function readPlaysetSlots(): PlaysetSlot[] {
     }
   }
   return defaultPlaysetSlots()
+}
+
+function playsetUrlSlots(slots: PlaysetSlot[]) {
+  return slots.map(slot => {
+    const piece = slot.key ? initial.find(item => cartKey(item) === slot.key) : undefined
+    return { key: slot.key, image: piece?.images[slot.imageIndex] ?? null }
+  })
 }
 
 const filters = ['All work', ...new Set(galleryConfig.pyramids.map(item => item.category))]
@@ -292,7 +300,7 @@ export default function App() {
   useEffect(() => setAccessoryPage(1), [accessoryFilter])
   useEffect(() => {
     const url = new URL(window.location.href)
-    url.searchParams.set('paradise', JSON.stringify(playsetSlots))
+    url.searchParams.set('paradise', JSON.stringify(playsetUrlSlots(playsetSlots)))
     window.history.replaceState(window.history.state, '', `${url.pathname}${url.search}${url.hash}`)
   }, [playsetSlots])
 
@@ -449,7 +457,7 @@ export default function App() {
 
   async function copyParadiseUrl() {
     const url = new URL(window.location.href)
-    url.searchParams.set('paradise', JSON.stringify(playsetSlots))
+    url.searchParams.set('paradise', JSON.stringify(playsetUrlSlots(playsetSlots)))
     try {
       await navigator.clipboard.writeText(url.href)
       setParadiseLinkCopied(true)
