@@ -26,180 +26,262 @@
   "defaultYoutubeUrl": "https://youtu.be/IUN664s7N-c",
   "pyramids": [
     {
-      "id": 1,
-      "title": "The Long Shadow",
-      "year": "2024",
-      "medium": "Pigment & plaster",
+      "id": 25,
+      "title": "Untitled Pyramid",
+      "year": "2026",
+      "medium": "Pyramid sculpture",
       "category": "Sculpture",
       "coverArt": 0,
       "images": [
-        "/artwork/gallery/IMG_7176.png",
-        "/artwork/gallery/IMG_7173.png",
-        "/artwork/gallery/IMG_7171.png",
-        "/artwork/gallery/IMG_7170.png"
+        "/artwork/pyramids/25-untitled-pyramid/01.svg",
+        "/artwork/pyramids/25-untitled-pyramid/02.svg",
+        "/artwork/pyramids/25-untitled-pyramid/03.svg",
+        "/artwork/pyramids/25-untitled-pyramid/04.svg"
       ],
-      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
     },
     {
-      "id": 2,
-      "title": "Quiet Geometry 1",
-      "year": "2023",
-      "medium": "Graphite study",
-      "category": "Study",
-      "coverArt": 1,
-      "images": [
-        "/artwork/IMG_6708.png",
-        "/artwork/gallery/view-2.svg",
-        "/artwork/gallery/view-3.svg",
-        "/artwork/gallery/view-4.svg"
-      ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
-    },
-    {
-      "id": 3,
-      "title": "Dusk Monument 1",
-      "year": "2024",
-      "medium": "Digital composition",
-      "category": "Digital",
-      "coverArt": 2,
-      "images": [
-        "/artwork/IMG_6736.png",
-        "/artwork/gallery/IMG_7173.png",
-        "/artwork/gallery/IMG_7171.png",
-        "/artwork/gallery/IMG_7170.png"
-      ],
-      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
-    },
-    {
-      "id": 4,
-      "title": "Desert Measure 1",
-      "year": "2022",
-      "medium": "Stoneware & glaze",
+      "id": 24,
+      "title": "Night Signal",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
       "category": "Sculpture",
-      "coverArt": 3,
+      "coverArt": 0,
+      "description": "A dark crown frames a layered, translucent interior, lit in shifting blue, green, and violet.",
       "images": [
-        "/artwork/IMG_7219.png",
-        "/artwork/gallery/view-2.svg",
-        "/artwork/gallery/view-3.svg",
-        "/artwork/gallery/view-4.svg"
+        "/artwork/pyramids/24-night-signal/01.png",
+        "/artwork/pyramids/24-night-signal/02.svg",
+        "/artwork/pyramids/24-night-signal/03.svg",
+        "/artwork/pyramids/24-night-signal/04.svg"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
     },
     {
-      "id": 5,
-      "title": "A Place Apart 1",
-      "year": "2023",
-      "medium": "Layered acrylic",
-      "category": "Study",
-      "coverArt": 4,
+      "id": 23,
+      "title": "Indigo Current",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "description": "A cobalt base meets a violet-lit crown, with cyan layers flowing through the pyramid like an underwater current.",
       "images": [
-        "/artwork/IMG_7227.png",
-        "/artwork/gallery/view-2.svg",
-        "/artwork/gallery/view-3.svg",
-        "/artwork/gallery/view-4.svg"
+        "/artwork/pyramids/23-indigo-current/01.png",
+        "/artwork/pyramids/23-indigo-current/02.png",
+        "/artwork/pyramids/23-indigo-current/03.png",
+        "/artwork/pyramids/23-indigo-current/04.png"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
     },
     {
-      "id": 6,
-      "title": "Golden Ratio 1",
-      "year": "2024",
-      "medium": "Digital composition",
-      "category": "Digital",
+      "id": 22,
+      "title": "Emerald Orbit",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
       "coverArt": 5,
+      "description": "A translucent emerald shell surrounds a suspended dark core and bright turquoise ring, like a small world held in orbit.",
       "images": [
-        "/artwork/IMG_7228.png",
-        "/artwork/gallery/view-2.svg",
-        "/artwork/gallery/view-3.svg",
-        "/artwork/gallery/view-4.svg"
+        "/artwork/pyramids/22-emerald-orbit/01.png",
+        "/artwork/pyramids/22-emerald-orbit/02.png",
+        "/artwork/pyramids/22-emerald-orbit/03.png",
+        "/artwork/pyramids/22-emerald-orbit/04.png"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
     },
     {
-      "id": 7,
-      "title": "The Long Shadow 2",
-      "year": "2024",
-      "medium": "Pigment & plaster",
+      "id": 21,
+      "title": "Midnight Grove",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
       "category": "Sculpture",
-      "coverArt": 0,
+      "coverArt": 4,
+      "description": "A midnight apex crowns a bright aqua pyramid filled with tiny violet forms and a vivid green ring, like a miniature grove under glass.",
       "images": [
-        "/artwork/gallery/IMG_7176.png",
-        "/artwork/gallery/IMG_7173.png",
-        "/artwork/gallery/IMG_7171.png",
-        "/artwork/gallery/IMG_7170.png"
+        "/artwork/pyramids/21-midnight-grove/01.png",
+        "/artwork/pyramids/21-midnight-grove/02.png",
+        "/artwork/pyramids/21-midnight-grove/03.png",
+        "/artwork/pyramids/21-midnight-grove/04.png"
       ],
-      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
     },
     {
-      "id": 8,
-      "title": "Quiet Geometry 2",
-      "year": "2023",
-      "medium": "Graphite study",
-      "category": "Study",
-      "coverArt": 1,
-      "images": [
-        "/artwork/IMG_6708.png",
-        "/artwork/gallery/view-2.svg",
-        "/artwork/gallery/view-3.svg",
-        "/artwork/gallery/view-4.svg"
-      ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
-    },
-    {
-      "id": 9,
-      "title": "Dusk Monument 2",
-      "year": "2024",
-      "medium": "Digital composition",
-      "category": "Digital",
-      "coverArt": 2,
-      "images": [
-        "/artwork/IMG_6736.png",
-        "/artwork/gallery/IMG_7173.png",
-        "/artwork/gallery/IMG_7171.png",
-        "/artwork/gallery/IMG_7170.png"
-      ],
-      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
-    },
-    {
-      "id": 10,
-      "title": "Desert Measure 2",
-      "year": "2022",
-      "medium": "Stoneware & glaze",
+      "id": 20,
+      "title": "Verdant Canopy",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
       "category": "Sculpture",
       "coverArt": 3,
+      "description": "A translucent lime pyramid surrounds a pale canopy-like form, with fine pink and white details suspended inside its green and amber glow.",
       "images": [
-        "/artwork/IMG_7219.png",
-        "/artwork/gallery/view-2.svg",
-        "/artwork/gallery/view-3.svg",
-        "/artwork/gallery/view-4.svg"
+        "/artwork/pyramids/20-verdant-canopy/01.png",
+        "/artwork/pyramids/20-verdant-canopy/02.png",
+        "/artwork/pyramids/20-verdant-canopy/03.png",
+        "/artwork/pyramids/20-verdant-canopy/04.png"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
     },
     {
-      "id": 11,
-      "title": "A Place Apart 2",
-      "year": "2023",
-      "medium": "Layered acrylic",
-      "category": "Study",
-      "coverArt": 4,
+      "id": 19,
+      "title": "Glacial Echo",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 2,
+      "description": "A pale aqua peak rises above a vivid cobalt base, with a soft yellow-green glow suspended near its center.",
       "images": [
-        "/artwork/IMG_7227.png",
-        "/artwork/gallery/view-2.svg",
-        "/artwork/gallery/view-3.svg",
-        "/artwork/gallery/view-4.svg"
+        "/artwork/pyramids/19-glacial-echo/01.png",
+        "/artwork/pyramids/19-glacial-echo/02.png",
+        "/artwork/pyramids/defaults/view-3.svg",
+        "/artwork/pyramids/defaults/view-4.svg"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 18,
+      "title": "Night Garden",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 1,
+      "description": "A deep blue summit shelters a transparent green body, where small vivid forms glow like a hidden garden.",
+      "images": [
+        "/artwork/pyramids/18-night-garden/01.png",
+        "/artwork/pyramids/18-night-garden/02.png",
+        "/artwork/pyramids/18-night-garden/03.png",
+        "/artwork/pyramids/18-night-garden/04.png"
+      ],
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 17,
+      "title": "Aurora Pulse",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "description": "A glowing turquoise form shifts from electric green to saturated blue and violet, its luminous base flowing like a current.",
+      "images": [
+        "/artwork/pyramids/17-aurora-pulse/01.png",
+        "/artwork/pyramids/17-aurora-pulse/02.png",
+        "/artwork/pyramids/17-aurora-pulse/03.png",
+        "/artwork/pyramids/17-aurora-pulse/04.png"
+      ],
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 16,
+      "title": "Tidal Halo",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "description": "A clear pyramid frames a bright blue core inside a turquoise band, with warm amber flecks suspended along its base.",
+      "images": [
+        "/artwork/pyramids/16-tidal-halo/01.png",
+        "/artwork/pyramids/16-tidal-halo/02.png",
+        "/artwork/pyramids/16-tidal-halo/03.png",
+        "/artwork/pyramids/16-tidal-halo/04.png"
+      ],
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 1014,
+      "title": "Jade Vortex",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "description": "A vivid jade-green pyramid holds a stormlike swirl of light within its translucent layers, shifting from deep teal to electric green as it turns.",
+      "images": [
+        "/artwork/pyramids/15-jade-vortex/01.png",
+        "/artwork/pyramids/15-jade-vortex/02.png",
+        "/artwork/pyramids/15-jade-vortex/03.png",
+        "/artwork/pyramids/15-jade-vortex/04.png"
+      ],
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 14,
+      "title": "Rose Beacon",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "description": "A translucent ivory pyramid holds a vivid rose-pink band and a dark vertical inclusion, revealing new details as it turns in the light.",
+      "images": [
+        "/artwork/pyramids/14-rose-beacon/01.png",
+        "/artwork/pyramids/14-rose-beacon/02.png",
+        "/artwork/pyramids/14-rose-beacon/03.png",
+        "/artwork/pyramids/14-rose-beacon/04.png"
+      ],
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 13,
+      "title": "Jade Stone",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "description": "A luminous jade pyramid catches a field of violet, blue, and green light, with a softly marbled interior that shifts from shadow to color.",
+      "images": [
+        "/artwork/pyramids/13-jade-stone/IMG_7150.png",
+        "/artwork/pyramids/13-jade-stone/IMG_7151.png",
+        "/artwork/pyramids/13-jade-stone/IMG_7152.png",
+        "/artwork/pyramids/13-jade-stone/IMG_7154.png"
+      ],
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
     },
     {
       "id": 12,
@@ -209,132 +291,338 @@
       "category": "Digital",
       "coverArt": 5,
       "images": [
-        "/artwork/IMG_7228.png",
-        "/artwork/gallery/view-2.svg",
-        "/artwork/gallery/view-3.svg",
-        "/artwork/gallery/view-4.svg"
+        "/artwork/pyramids/12-golden-ratio-2/01.png",
+        "/artwork/pyramids/defaults/view-2.svg",
+        "/artwork/pyramids/defaults/view-3.svg",
+        "/artwork/pyramids/defaults/view-4.svg"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 11,
+      "title": "A Place Apart 2",
+      "year": "2023",
+      "medium": "Layered acrylic",
+      "category": "Study",
+      "coverArt": 4,
+      "images": [
+        "/artwork/pyramids/11-a-place-apart-2/01.png",
+        "/artwork/pyramids/defaults/view-2.svg",
+        "/artwork/pyramids/defaults/view-3.svg",
+        "/artwork/pyramids/defaults/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 10,
+      "title": "Desert Measure 2",
+      "year": "2022",
+      "medium": "Stoneware & glaze",
+      "category": "Sculpture",
+      "coverArt": 3,
+      "images": [
+        "/artwork/pyramids/10-desert-measure-2/01.png",
+        "/artwork/pyramids/defaults/view-2.svg",
+        "/artwork/pyramids/defaults/view-3.svg",
+        "/artwork/pyramids/defaults/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 9,
+      "title": "Dusk Monument 2",
+      "year": "2024",
+      "medium": "Digital composition",
+      "category": "Digital",
+      "coverArt": 2,
+      "images": [
+        "/artwork/pyramids/9-dusk-monument-2/01.png",
+        "/artwork/pyramids/9-dusk-monument-2/02.png",
+        "/artwork/pyramids/9-dusk-monument-2/03.png",
+        "/artwork/pyramids/9-dusk-monument-2/04.png"
+      ],
+      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 8,
+      "title": "Quiet Geometry 2",
+      "year": "2023",
+      "medium": "Graphite study",
+      "category": "Study",
+      "coverArt": 1,
+      "images": [
+        "/artwork/pyramids/8-quiet-geometry-2/01.png",
+        "/artwork/pyramids/defaults/view-2.svg",
+        "/artwork/pyramids/defaults/view-3.svg",
+        "/artwork/pyramids/defaults/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 7,
+      "title": "The Long Shadow 2",
+      "year": "2024",
+      "medium": "Pigment & plaster",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "images": [
+        "/artwork/pyramids/7-the-long-shadow-2/01.png",
+        "/artwork/pyramids/7-the-long-shadow-2/02.png",
+        "/artwork/pyramids/7-the-long-shadow-2/03.png",
+        "/artwork/pyramids/7-the-long-shadow-2/04.png"
+      ],
+      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 6,
+      "title": "Golden Ratio 1",
+      "year": "2024",
+      "medium": "Digital composition",
+      "category": "Digital",
+      "coverArt": 5,
+      "images": [
+        "/artwork/pyramids/6-golden-ratio-1/01.png",
+        "/artwork/pyramids/defaults/view-2.svg",
+        "/artwork/pyramids/defaults/view-3.svg",
+        "/artwork/pyramids/defaults/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 5,
+      "title": "A Place Apart 1",
+      "year": "2023",
+      "medium": "Layered acrylic",
+      "category": "Study",
+      "coverArt": 4,
+      "images": [
+        "/artwork/pyramids/5-a-place-apart-1/01.png",
+        "/artwork/pyramids/defaults/view-2.svg",
+        "/artwork/pyramids/defaults/view-3.svg",
+        "/artwork/pyramids/defaults/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 4,
+      "title": "Desert Measure 1",
+      "year": "2022",
+      "medium": "Stoneware & glaze",
+      "category": "Sculpture",
+      "coverArt": 3,
+      "images": [
+        "/artwork/pyramids/4-desert-measure-1/01.png",
+        "/artwork/pyramids/defaults/view-2.svg",
+        "/artwork/pyramids/defaults/view-3.svg",
+        "/artwork/pyramids/defaults/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 3,
+      "title": "Dusk Monument 1",
+      "year": "2024",
+      "medium": "Digital composition",
+      "category": "Digital",
+      "coverArt": 2,
+      "images": [
+        "/artwork/pyramids/3-dusk-monument-1/01.png",
+        "/artwork/pyramids/3-dusk-monument-1/02.png",
+        "/artwork/pyramids/3-dusk-monument-1/03.png",
+        "/artwork/pyramids/3-dusk-monument-1/04.png"
+      ],
+      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 2,
+      "title": "Quiet Geometry 1",
+      "year": "2023",
+      "medium": "Graphite study",
+      "category": "Study",
+      "coverArt": 1,
+      "images": [
+        "/artwork/pyramids/2-quiet-geometry-1/01.png",
+        "/artwork/pyramids/defaults/view-2.svg",
+        "/artwork/pyramids/defaults/view-3.svg",
+        "/artwork/pyramids/defaults/view-4.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
+    },
+    {
+      "id": 1,
+      "title": "The Long Shadow",
+      "year": "2024",
+      "medium": "Pigment & plaster",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "images": [
+        "/artwork/pyramids/1-the-long-shadow/01.png",
+        "/artwork/pyramids/1-the-long-shadow/02.png",
+        "/artwork/pyramids/1-the-long-shadow/03.png",
+        "/artwork/pyramids/1-the-long-shadow/04.png"
+      ],
+      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "lightingImages": {
+        "blacklight": "",
+        "sunlight": "",
+        "lightStand": ""
+      }
     }
   ],
   "accessories": [
     {
-      "id": 101,
-      "title": "Coaster Stand 1",
-      "year": "2024",
-      "medium": "Wood, resin & pigment",
-      "category": "Coaster stands",
+      "id": 115,
+      "title": "Pagination Test 1",
+      "year": "2026",
+      "medium": "Temporary sample gallery for pagination testing",
+      "category": "Test accessories",
       "images": [
-        "/artwork/accessories/coaster-stand.svg",
-        "/artwork/accessories/detail-2.svg",
-        "/artwork/accessories/detail-3.svg",
-        "/artwork/accessories/detail-4.svg"
+        "/artwork/accessories/109-pocket-companions-3/01.svg",
+        "/artwork/accessories/109-pocket-companions-3/02.svg",
+        "/artwork/accessories/109-pocket-companions-3/03.svg",
+        "/artwork/accessories/109-pocket-companions-3/04.svg"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
       "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
     },
     {
-      "id": 102,
-      "title": "Resin Tray Stand 1",
-      "year": "2024",
-      "medium": "Hand-finished wood & resin",
-      "category": "Tray stands",
+      "id": 114,
+      "title": "Pagination Test 2",
+      "year": "2026",
+      "medium": "Temporary sample gallery for pagination testing",
+      "category": "Test accessories",
       "images": [
-        "/artwork/accessories/tray-stand.svg",
-        "/artwork/accessories/detail-2.svg",
-        "/artwork/accessories/detail-3.svg",
-        "/artwork/accessories/detail-4.svg"
+        "/artwork/accessories/108-resin-tray-stand-3/01.svg",
+        "/artwork/accessories/108-resin-tray-stand-3/02.svg",
+        "/artwork/accessories/108-resin-tray-stand-3/03.svg",
+        "/artwork/accessories/108-resin-tray-stand-3/04.svg"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
       "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
     },
     {
-      "id": 103,
-      "title": "Pocket Companions 1",
-      "year": "2024",
-      "medium": "Cast resin mini characters",
-      "category": "Mini characters",
+      "id": 113,
+      "title": "Pagination Test 3",
+      "year": "2026",
+      "medium": "Temporary sample gallery for pagination testing",
+      "category": "Test accessories",
       "images": [
-        "/artwork/accessories/mini-characters.svg",
-        "/artwork/accessories/detail-2.svg",
-        "/artwork/accessories/detail-3.svg",
-        "/artwork/accessories/detail-4.svg"
+        "/artwork/accessories/107-coaster-stand-3/01.svg",
+        "/artwork/accessories/107-coaster-stand-3/02.svg",
+        "/artwork/accessories/107-coaster-stand-3/03.svg",
+        "/artwork/accessories/107-coaster-stand-3/04.svg"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
       "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
     },
     {
-      "id": 104,
-      "title": "Coaster Stand 2",
-      "year": "2024",
-      "medium": "Wood, resin & pigment",
-      "category": "Coaster stands",
+      "id": 112,
+      "title": "Pagination Test 4",
+      "year": "2026",
+      "medium": "Temporary sample gallery for pagination testing",
+      "category": "Test accessories",
       "images": [
-        "/artwork/accessories/coaster-stand.svg",
-        "/artwork/accessories/detail-2.svg",
-        "/artwork/accessories/detail-3.svg",
-        "/artwork/accessories/detail-4.svg"
+        "/artwork/accessories/106-pocket-companions-2/01.svg",
+        "/artwork/accessories/106-pocket-companions-2/02.svg",
+        "/artwork/accessories/106-pocket-companions-2/03.svg",
+        "/artwork/accessories/106-pocket-companions-2/04.svg"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
       "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
     },
     {
-      "id": 105,
-      "title": "Resin Tray Stand 2",
-      "year": "2024",
-      "medium": "Hand-finished wood & resin",
-      "category": "Tray stands",
+      "id": 111,
+      "title": "Pagination Test 5",
+      "year": "2026",
+      "medium": "Temporary sample gallery for pagination testing",
+      "category": "Test accessories",
       "images": [
-        "/artwork/accessories/tray-stand.svg",
-        "/artwork/accessories/detail-2.svg",
-        "/artwork/accessories/detail-3.svg",
-        "/artwork/accessories/detail-4.svg"
+        "/artwork/accessories/105-resin-tray-stand-2/01.svg",
+        "/artwork/accessories/105-resin-tray-stand-2/02.svg",
+        "/artwork/accessories/105-resin-tray-stand-2/03.svg",
+        "/artwork/accessories/105-resin-tray-stand-2/04.svg"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
       "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
     },
     {
-      "id": 106,
-      "title": "Pocket Companions 2",
-      "year": "2024",
-      "medium": "Cast resin mini characters",
-      "category": "Mini characters",
+      "id": 110,
+      "title": "Pagination Test 6",
+      "year": "2026",
+      "medium": "Temporary sample gallery for pagination testing",
+      "category": "Test accessories",
       "images": [
-        "/artwork/accessories/mini-characters.svg",
-        "/artwork/accessories/detail-2.svg",
-        "/artwork/accessories/detail-3.svg",
-        "/artwork/accessories/detail-4.svg"
-      ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
-    },
-    {
-      "id": 107,
-      "title": "Coaster Stand 3",
-      "year": "2024",
-      "medium": "Wood, resin & pigment",
-      "category": "Coaster stands",
-      "images": [
-        "/artwork/accessories/coaster-stand.svg",
-        "/artwork/accessories/detail-2.svg",
-        "/artwork/accessories/detail-3.svg",
-        "/artwork/accessories/detail-4.svg"
-      ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
-    },
-    {
-      "id": 108,
-      "title": "Resin Tray Stand 3",
-      "year": "2024",
-      "medium": "Hand-finished wood & resin",
-      "category": "Tray stands",
-      "images": [
-        "/artwork/accessories/tray-stand.svg",
-        "/artwork/accessories/detail-2.svg",
-        "/artwork/accessories/detail-3.svg",
-        "/artwork/accessories/detail-4.svg"
+        "/artwork/accessories/104-coaster-stand-2/01.svg",
+        "/artwork/accessories/104-coaster-stand-2/02.svg",
+        "/artwork/accessories/104-coaster-stand-2/03.svg",
+        "/artwork/accessories/104-coaster-stand-2/04.svg"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
       "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
@@ -346,10 +634,130 @@
       "medium": "Cast resin mini characters",
       "category": "Mini characters",
       "images": [
-        "/artwork/accessories/mini-characters.svg",
-        "/artwork/accessories/detail-2.svg",
-        "/artwork/accessories/detail-3.svg",
-        "/artwork/accessories/detail-4.svg"
+        "/artwork/accessories/109-pocket-companions-3/01.svg",
+        "/artwork/accessories/109-pocket-companions-3/02.svg",
+        "/artwork/accessories/109-pocket-companions-3/03.svg",
+        "/artwork/accessories/109-pocket-companions-3/04.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 108,
+      "title": "Resin Tray Stand 3",
+      "year": "2024",
+      "medium": "Hand-finished wood & resin",
+      "category": "Tray stands",
+      "images": [
+        "/artwork/accessories/108-resin-tray-stand-3/01.svg",
+        "/artwork/accessories/108-resin-tray-stand-3/02.svg",
+        "/artwork/accessories/108-resin-tray-stand-3/03.svg",
+        "/artwork/accessories/108-resin-tray-stand-3/04.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 107,
+      "title": "Coaster Stand 3",
+      "year": "2024",
+      "medium": "Wood, resin & pigment",
+      "category": "Coaster stands",
+      "images": [
+        "/artwork/accessories/107-coaster-stand-3/01.svg",
+        "/artwork/accessories/107-coaster-stand-3/02.svg",
+        "/artwork/accessories/107-coaster-stand-3/03.svg",
+        "/artwork/accessories/107-coaster-stand-3/04.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 106,
+      "title": "Pocket Companions 2",
+      "year": "2024",
+      "medium": "Cast resin mini characters",
+      "category": "Mini characters",
+      "images": [
+        "/artwork/accessories/106-pocket-companions-2/01.svg",
+        "/artwork/accessories/106-pocket-companions-2/02.svg",
+        "/artwork/accessories/106-pocket-companions-2/03.svg",
+        "/artwork/accessories/106-pocket-companions-2/04.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 105,
+      "title": "Resin Tray Stand 2",
+      "year": "2024",
+      "medium": "Hand-finished wood & resin",
+      "category": "Tray stands",
+      "images": [
+        "/artwork/accessories/105-resin-tray-stand-2/01.svg",
+        "/artwork/accessories/105-resin-tray-stand-2/02.svg",
+        "/artwork/accessories/105-resin-tray-stand-2/03.svg",
+        "/artwork/accessories/105-resin-tray-stand-2/04.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 104,
+      "title": "Coaster Stand 2",
+      "year": "2024",
+      "medium": "Wood, resin & pigment",
+      "category": "Coaster stands",
+      "images": [
+        "/artwork/accessories/104-coaster-stand-2/01.svg",
+        "/artwork/accessories/104-coaster-stand-2/02.svg",
+        "/artwork/accessories/104-coaster-stand-2/03.svg",
+        "/artwork/accessories/104-coaster-stand-2/04.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 103,
+      "title": "Pocket Companions 1",
+      "year": "2024",
+      "medium": "Cast resin mini characters",
+      "category": "Mini characters",
+      "images": [
+        "/artwork/accessories/103-pocket-companions-1/01.svg",
+        "/artwork/accessories/103-pocket-companions-1/02.svg",
+        "/artwork/accessories/103-pocket-companions-1/03.svg",
+        "/artwork/accessories/103-pocket-companions-1/04.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 102,
+      "title": "Resin Tray Stand 1",
+      "year": "2024",
+      "medium": "Hand-finished wood & resin",
+      "category": "Tray stands",
+      "images": [
+        "/artwork/accessories/102-resin-tray-stand-1/01.svg",
+        "/artwork/accessories/102-resin-tray-stand-1/02.svg",
+        "/artwork/accessories/102-resin-tray-stand-1/03.svg",
+        "/artwork/accessories/102-resin-tray-stand-1/04.svg"
+      ],
+      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+    },
+    {
+      "id": 101,
+      "title": "Coaster Stand 1",
+      "year": "2024",
+      "medium": "Wood, resin & pigment",
+      "category": "Coaster stands",
+      "images": [
+        "/artwork/accessories/101-coaster-stand-1/01.svg",
+        "/artwork/accessories/101-coaster-stand-1/02.svg",
+        "/artwork/accessories/101-coaster-stand-1/03.svg",
+        "/artwork/accessories/101-coaster-stand-1/04.svg"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
       "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"

@@ -9,7 +9,9 @@ import 'lightgallery/css/lg-video.css'
 import 'lightgallery/css/lg-thumbnail.css'
 import galleryConfig from './data/gallery.json'
 
-type Piece = { id: number; title: string; year: string; medium: string; category: string; art: ReactNode; image?: string; images: string[]; youtubeUrl: string; musicUrl?: string; coverArt?: number; galleryGroup: 'pyramids' | 'accessories'; priceUsd?: number | null; oneOfOne?: boolean }
+type LightingCondition = 'blacklight' | 'sunlight' | 'lightStand'
+type LightingFilter = 'all' | LightingCondition
+type Piece = { id: number; title: string; year: string; medium: string; category: string; art: ReactNode; image?: string; images: string[]; youtubeUrl?: string; musicUrl?: string; description?: string; coverArt?: number; lightingImages?: Partial<Record<LightingCondition, string>>; galleryGroup: 'pyramids' | 'accessories'; priceUsd?: number | null; oneOfOne?: boolean }
 type CartLine = { key: string; quantity: number }
 type PlaysetSlot = { key: string | null; imageIndex: number }
 
@@ -42,7 +44,7 @@ function PyramidArt({ index }: { index: number }) {
 
 const initial: Piece[] = galleryConfig.pyramids.map(item => ({
   ...item,
-  art: <PyramidArt index={item.coverArt} />,
+  art: <PyramidArt index={item.coverArt ?? 0} />,
   galleryGroup: 'pyramids' as const,
 }))
 const accessories: Piece[] = galleryConfig.accessories.map(item => ({
@@ -54,7 +56,7 @@ const allConfiguredPieces = [...initial, ...accessories]
 const site = galleryConfig.site
 
 function defaultPlaysetSlots(): PlaysetSlot[] {
-  return Array.from({ length: 9 }, (_, index) => ({ key: index < 3 ? cartKey(initial[index]) : null, imageIndex: 0 }))
+  return Array.from({ length: 9 }, () => ({ key: null, imageIndex: 0 }))
 }
 
 function parsePlaysetSlots(raw: string | null, fallback = defaultPlaysetSlots()): PlaysetSlot[] {
@@ -64,9 +66,9 @@ function parsePlaysetSlots(raw: string | null, fallback = defaultPlaysetSlots())
     if (!Array.isArray(parsed) || parsed.length !== 9) return fallback
     const used = new Set<string>()
     return parsed.map((value): PlaysetSlot => {
-      const key = typeof value?.key === 'string' && initial.some(piece => cartKey(piece) === value.key) && !used.has(value.key) ? value.key : null
+      const key = typeof value?.key === 'string' && allConfiguredPieces.some(piece => cartKey(piece) === value.key) && !used.has(value.key) ? value.key : null
       if (key) used.add(key)
-      const piece = key ? initial.find(item => cartKey(item) === key) : undefined
+      const piece = key ? allConfiguredPieces.find(item => cartKey(item) === key) : undefined
       const imageFromUrl = typeof value?.image === 'string' ? piece?.images.indexOf(value.image) ?? -1 : -1
       const imageIndex = imageFromUrl >= 0 ? imageFromUrl : Number.isInteger(value?.imageIndex) && value.imageIndex >= 0 && value.imageIndex < (piece?.images.length ?? 0) ? value.imageIndex : 0
       return { key, imageIndex }
@@ -79,30 +81,26 @@ function parsePlaysetSlots(raw: string | null, fallback = defaultPlaysetSlots())
 function readPlaysetSlots(): PlaysetSlot[] {
   const currentParams = new URLSearchParams(window.location.search)
   if (currentParams.has('paradise')) return parsePlaysetSlots(currentParams.get('paradise'))
-  const defaultHeroLayout = galleryConfig.heroGallery?.videos?.[0]?.paradiseUrl
-  if (defaultHeroLayout) {
-    try {
-      const heroUrl = new URL(defaultHeroLayout, window.location.origin)
-      const configuredLayout = heroUrl.searchParams.get('paradise')
-      if (configuredLayout) return parsePlaysetSlots(configuredLayout)
-    } catch {
-      // An invalid optional hero layout falls back to the starter arrangement.
-    }
-  }
   return defaultPlaysetSlots()
 }
 
 function playsetUrlSlots(slots: PlaysetSlot[]) {
   return slots.map(slot => {
-    const piece = slot.key ? initial.find(item => cartKey(item) === slot.key) : undefined
+    const piece = slot.key ? allConfiguredPieces.find(item => cartKey(item) === slot.key) : undefined
     return { key: slot.key, image: piece?.images[slot.imageIndex] ?? null }
   })
 }
 
 const filters = ['All work', ...new Set(galleryConfig.pyramids.map(item => item.category))]
+const lightingConditions: { value: LightingFilter; label: string }[] = [
+  { value: 'all', label: 'All lighting' },
+  { value: 'blacklight', label: 'Blacklight' },
+  { value: 'sunlight', label: 'Sunlight' },
+  { value: 'lightStand', label: 'Light stand' },
+]
 const accessoryFilters = ['All accessories', ...new Set(galleryConfig.accessories.map(item => item.category))]
-const pageSize = 6
-const accessoryPageSize = 6
+const pageSize = 12
+const accessoryPageSize = 12
 
 function galleryPath(piece: Piece) {
   const slug = piece.title.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
@@ -163,10 +161,10 @@ function pieceFromPath(pathname: string) {
   return allConfiguredPieces.find(piece => galleryPath(piece) === normalizedPath) ?? null
 }
 
-function GalleryCard({ piece, index, copiedId, cartQuantity, onOpen, onShare, onAdd }: { piece: Piece; index: number; copiedId: number | null; cartQuantity: number; onOpen: (piece: Piece) => void; onShare: (piece: Piece) => void; onAdd: (piece: Piece) => void }) {
+function GalleryCard({ piece, index, copiedId, cartQuantity, onOpen, onShare, onAdd, thumbnailImage }: { piece: Piece; index: number; copiedId: number | null; cartQuantity: number; onOpen: (piece: Piece) => void; onShare: (piece: Piece) => void; onAdd: (piece: Piece) => void; thumbnailImage?: string }) {
   const oneOfOne = piece.oneOfOne ?? true
   return <article className="piece">
-    <div className="piece-visual"><button className="piece-image piece-trigger" onClick={() => onOpen(piece)} aria-label={`Open ${piece.title} gallery with four images and one video`}>{piece.images[0] ? <img src={piece.images[0]} alt={piece.title} /> : piece.art}<span className="piece-open"><ArrowUpRight size={17} /></span><span className="piece-number">{String(index + 1).padStart(2, '0')}</span><span className="piece-media-count">4 IMAGES <i /> <Play size={10} fill="currentColor" /> VIDEO</span></button>{!piece.image && <button className="piece-share" onClick={() => onShare(piece)} aria-label={`Share ${piece.title} gallery`} title="Share this gallery">{copiedId === piece.id ? <Check size={15} /> : <Share2 size={15} />}</button>}</div>
+    <div className="piece-visual"><button className="piece-image piece-trigger" onClick={() => onOpen(piece)} aria-label={`Open ${piece.title} gallery with four images and one video`}>{piece.images[0] ? <img src={thumbnailImage ?? piece.images[0]} alt={piece.title} /> : piece.art}<span className="piece-open"><ArrowUpRight size={17} /></span><span className="piece-number">{String(index + 1).padStart(2, '0')}</span><span className="piece-media-count">4 IMAGES <i /> <Play size={10} fill="currentColor" /> VIDEO</span></button>{!piece.image && <button className="piece-share" onClick={() => onShare(piece)} aria-label={`Share ${piece.title} gallery`} title="Share this gallery">{copiedId === piece.id ? <Check size={15} /> : <Share2 size={15} />}</button>}</div>
     <div className="piece-meta"><div><h3>{piece.title}</h3><p>{piece.medium}</p></div><div className="piece-side"><span className="piece-year">{piece.year}</span><span className="piece-price">{piece.priceUsd == null ? 'Price pending' : formatPrice(piece.priceUsd)}</span></div></div>
     {!piece.image && <button className="purchase-add" onClick={() => onAdd(piece)} disabled={oneOfOne && cartQuantity > 0}>{oneOfOne && cartQuantity > 0 ? 'One of a kind · in cart' : cartQuantity > 0 ? `Add another · ${cartQuantity} in cart` : 'Add to cart'}{!(oneOfOne && cartQuantity > 0) && <Plus size={13} />}</button>}
   </article>
@@ -200,6 +198,10 @@ function setMeta(attribute: 'name' | 'property', key: string, content: string) {
 export default function App() {
   const pieces = initial
   const [playsetSlots, setPlaysetSlots] = useState<PlaysetSlot[]>(readPlaysetSlots)
+  const [playsetTrayPage, setPlaysetTrayPage] = useState(1)
+  const [playsetTrayColumns, setPlaysetTrayColumns] = useState(4)
+  const [playsetTrayType, setPlaysetTrayType] = useState<'pyramids' | 'accessories'>('pyramids')
+  const playsetTrayItemsRef = useRef<HTMLDivElement>(null)
   const [draggedPyramid, setDraggedPyramid] = useState<string | null>(null)
   const [draggedFromSlot, setDraggedFromSlot] = useState<number | null>(null)
   const [paradiseLinkCopied, setParadiseLinkCopied] = useState(false)
@@ -207,6 +209,7 @@ export default function App() {
   const [heroGalleryOpen, setHeroGalleryOpen] = useState(false)
   const [paradiseGalleryOpen, setParadiseGalleryOpen] = useState(false)
   const [filter, setFilter] = useState('All work')
+  const [lightingFilter, setLightingFilter] = useState<LightingFilter>('all')
   const [accessoryFilter, setAccessoryFilter] = useState('All accessories')
   const [pyramidPage, setPyramidPage] = useState(1)
   const [accessoryPage, setAccessoryPage] = useState(1)
@@ -223,10 +226,15 @@ export default function App() {
   const [cartOpen, setCartOpen] = useState(false)
   const [paradiseCartPromptOpen, setParadiseCartPromptOpen] = useState(false)
   const returnPath = useRef('/')
-  const visible = useMemo(() => pieces.filter(p => (filter === 'All work' || p.category === filter) && `${p.title} ${p.medium}`.toLowerCase().includes(query.toLowerCase())), [pieces, filter, query])
-  const playsetPieces = useMemo(() => pieces.filter(piece => !piece.image && !playsetSlots.some(slot => slot.key === cartKey(piece))), [pieces, playsetSlots])
+  const visible = useMemo(() => pieces.filter(p => (filter === 'All work' || p.category === filter) && `${p.title} ${p.medium}`.toLowerCase().includes(query.toLowerCase()) && (lightingFilter === 'all' || Boolean(p.lightingImages?.[lightingFilter]))), [pieces, filter, lightingFilter, query])
+  const playsetTrayItems = (playsetTrayType === 'pyramids' ? pieces : accessories).slice().reverse()
+  const playsetPieces = useMemo(() => playsetTrayItems.filter(piece => !piece.image && !playsetSlots.some(slot => slot.key === cartKey(piece))), [playsetTrayItems, playsetSlots])
+  const playsetTrayPageSize = playsetTrayColumns * 5
+  const playsetTrayPageCount = Math.max(1, Math.ceil(playsetPieces.length / playsetTrayPageSize))
+  const currentPlaysetTrayPage = Math.min(playsetTrayPage, playsetTrayPageCount)
+  const paginatedPlaysetPieces = playsetPieces.slice((currentPlaysetTrayPage - 1) * playsetTrayPageSize, currentPlaysetTrayPage * playsetTrayPageSize)
   const placedPlaysetCount = playsetSlots.filter(slot => slot.key).length
-  const visibleAccessories = useMemo(() => accessories.filter(item => accessoryFilter === 'All accessories' || item.category === accessoryFilter), [accessoryFilter])
+  const visibleAccessories = useMemo(() => accessories.filter(item => accessoryFilter === 'All accessories' || item.category === accessoryFilter).slice().reverse(), [accessoryFilter])
   const paginatedPieces = visible.slice((pyramidPage - 1) * pageSize, pyramidPage * pageSize)
   const paginatedAccessories = visibleAccessories.slice((accessoryPage - 1) * accessoryPageSize, accessoryPage * accessoryPageSize)
   const cartItems = useMemo(() => cart.flatMap(line => {
@@ -238,6 +246,29 @@ export default function App() {
     ? cartItems.reduce((total, item) => total + (item.piece.priceUsd ?? 0) * item.quantity, 0)
     : null
   const featuredPiece = initial[0]
+  useEffect(() => {
+    const tray = playsetTrayItemsRef.current
+    if (!tray) return
+    const updateColumns = () => {
+      const columns = window.matchMedia('(max-width: 650px)').matches
+        ? 4
+        : Math.max(4, Math.floor((tray.clientWidth + 12) / 88))
+      setPlaysetTrayColumns(columns)
+    }
+    updateColumns()
+    const observer = new ResizeObserver(updateColumns)
+    observer.observe(tray)
+    return () => observer.disconnect()
+  }, [])
+  useEffect(() => {
+    if (window.location.pathname.startsWith('/gallery/')) return
+    const hasParadiseConfig = new URLSearchParams(window.location.search).has('paradise')
+    const timer = window.setTimeout(() => {
+      if (hasParadiseConfig) document.querySelector('.pyramid-playset')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      else if (!window.location.hash) window.scrollTo(0, 0)
+    }, 100)
+    return () => window.clearTimeout(timer)
+  }, [])
   const heroImages = galleryConfig.heroGallery?.images?.length ? galleryConfig.heroGallery.images : featuredPiece?.images ?? []
   function musicLink(url?: string) {
     return url ? <a className="gallery-caption-link" href={url} target="_blank" rel="noreferrer" onClick={event => event.stopPropagation()}><Music2 size={13} /> Listen to the music <ArrowUpRight size={12} /></a> : null
@@ -251,12 +282,12 @@ export default function App() {
   const heroVideoSlides = (galleryConfig.heroGallery?.videos ?? []).map(video => ({ src: video.youtubeUrl, thumb: video.thumbnail ?? heroImages[0], alt: `${video.title} — video`, caption: <div className="gallery-caption"><span>{video.title}</span><div className="gallery-caption-actions">{musicLink(video.musicUrl)}<button onClick={event => { event.preventDefault(); event.stopPropagation(); loadParadiseLayout(video.paradiseUrl) }}><ArrowDown size={13} /> Load paradise</button></div></div> }))
   const gallerySlides = useMemo(() => {
     if (selected) return [
-      ...selected.images.map((src, index) => ({ src, thumb: src, alt: `${selected.title} — view ${index + 1}`, caption: <div className="gallery-caption"><span>{selected.title} · View {index + 1} of {selected.images.length}</span><div className="gallery-caption-actions">{galleryAction(selected)}{galleryLikeAction(selected)}{galleryShareActions(selected)}</div></div> })),
-      { src: selected.youtubeUrl, thumb: selected.images[0], alt: `${selected.title} — video`, caption: <div className="gallery-caption"><span>{selected.title} · Studio video</span><div className="gallery-caption-actions">{musicLink(selected.musicUrl)}{galleryAction(selected)}{galleryLikeAction(selected)}{galleryShareActions(selected)}</div></div> },
+      ...selected.images.map((src, index) => ({ src, thumb: src, alt: `${selected.title} — view ${index + 1}`, caption: <div className="gallery-caption"><div className="gallery-caption-info"><span>{selected.title} · View {index + 1} of {selected.images.length}</span>{selected.description && <p>{selected.description}</p>}</div><div className="gallery-caption-actions">{galleryAction(selected)}{galleryLikeAction(selected)}{galleryShareActions(selected)}</div></div> })),
+      ...(selected.youtubeUrl ? [{ src: selected.youtubeUrl, thumb: selected.images[0], alt: `${selected.title} — video`, caption: <div className="gallery-caption"><div className="gallery-caption-info"><span>{selected.title} · Studio video</span>{selected.description && <p>{selected.description}</p>}</div><div className="gallery-caption-actions">{musicLink(selected.musicUrl)}{galleryAction(selected)}{galleryLikeAction(selected)}{galleryShareActions(selected)}</div></div> }] : []),
     ]
     if (heroGalleryOpen) return [...heroImageSlides, ...heroVideoSlides]
     if (paradiseGalleryOpen) return playsetSlots.flatMap((slot, index) => {
-      const piece = pieces.find(item => cartKey(item) === slot.key)
+      const piece = allConfiguredPieces.find(item => cartKey(item) === slot.key)
       const src = piece?.images[slot.imageIndex]
       return piece && src ? [{ src, thumb: src, alt: `${piece.title} — paradise placeholder ${index + 1}`, caption: <div className="gallery-caption"><span>{piece.title} · Placeholder {index + 1}</span>{galleryAction(piece)}</div> }] : []
     })
@@ -297,10 +328,11 @@ export default function App() {
     return () => { active = false }
   }, [likeVisitorId])
 
-  useEffect(() => setPyramidPage(1), [filter, query])
+  useEffect(() => setPyramidPage(1), [filter, lightingFilter, query])
   useEffect(() => setAccessoryPage(1), [accessoryFilter])
   useEffect(() => {
     const url = new URL(window.location.href)
+    if (!url.searchParams.has('paradise')) return
     url.searchParams.set('paradise', JSON.stringify(playsetUrlSlots(playsetSlots)))
     window.history.replaceState(window.history.state, '', `${url.pathname}${url.search}${url.hash}`)
   }, [playsetSlots])
@@ -433,6 +465,10 @@ export default function App() {
       : current.map(item => item.key === key ? { ...item, quantity } : item))
   }
 
+  function scrollToPlayset() {
+    window.setTimeout(() => document.querySelector('.pyramid-playset')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50)
+  }
+
   function placePlaysetPyramid(targetIndex: number) {
     if (!draggedPyramid) return
     setPlaysetSlots(current => {
@@ -448,6 +484,7 @@ export default function App() {
     })
     setDraggedPyramid(null)
     setDraggedFromSlot(null)
+    scrollToPlayset()
   }
 
   function returnPlaysetPyramidToTray() {
@@ -476,6 +513,7 @@ export default function App() {
     const targetIndex = playsetSlots.findIndex(slot => slot.key === null)
     if (targetIndex < 0) return
     setPlaysetSlots(current => current.map((slot, index) => index === targetIndex ? { key: cartKey(piece), imageIndex: 0 } : slot))
+    scrollToPlayset()
   }
 
   function movePlaysetPyramid(fromIndex: number, toIndex: number) {
@@ -499,7 +537,7 @@ export default function App() {
 
   function addParadiseToCart(replaceCart: boolean) {
     const items = playsetSlots.flatMap(slot => {
-      const piece = slot.key ? initial.find(item => cartKey(item) === slot.key) : undefined
+      const piece = slot.key ? allConfiguredPieces.find(item => cartKey(item) === slot.key) : undefined
       return piece ? [piece] : []
     })
     setCart(current => {
@@ -539,25 +577,27 @@ export default function App() {
         return <div key={start} className={`playset-grid ${rowIndex === 0 ? 'playset-grid-large' : 'playset-grid-small'}`} aria-label={rowIndex === 0 ? 'Three large pyramid display spaces' : 'Six small pyramid display spaces'}>
           {playsetSlots.slice(start, start + count).map((slot, offset) => {
             const index = start + offset
-            const piece = pieces.find(item => cartKey(item) === slot.key)
+            const piece = allConfiguredPieces.find(item => cartKey(item) === slot.key)
             return <div key={`slot-${index}`} className={`playset-slot${piece ? ' is-filled' : ' is-empty'}`} onDragOver={event => event.preventDefault()} onDrop={event => { event.preventDefault(); placePlaysetPyramid(index) }}>
               {piece ? <article className={`playset-tile${draggedPyramid === cartKey(piece) ? ' is-dragging' : ''}`} draggable onDragStart={event => { const pieceKey = cartKey(piece); setDraggedPyramid(pieceKey); setDraggedFromSlot(index); event.dataTransfer.effectAllowed = 'move'; event.dataTransfer.setData('text/plain', pieceKey) }} onDragEnd={() => { setDraggedPyramid(null); setDraggedFromSlot(null) }}>
                 <button className="playset-image" onClick={() => openGallery(piece)} aria-label={`Open ${piece.title} gallery`}><img src={piece.images[slot.imageIndex] ?? piece.images[0]} alt={`${piece.title} image ${slot.imageIndex + 1}`} /><span className="playset-index">{String(index + 1).padStart(2, '0')}</span></button>
+                <button type="button" className="playset-slot-quick-remove" aria-label={`Remove ${piece.title} from paradise`} title={`Remove ${piece.title} from paradise`} onPointerDown={event => event.stopPropagation()} onClick={event => { event.preventDefault(); event.stopPropagation(); removePlaysetPyramid(index) }}><Trash2 size={14} /></button>
                 {showPlaysetControls && <><div className="playset-image-dots" role="radiogroup" aria-label={`Choose image for ${piece.title}`}>{piece.images.map((_, imageIndex) => <button key={imageIndex} type="button" role="radio" aria-checked={slot.imageIndex === imageIndex} aria-label={`Show image ${imageIndex + 1} of ${piece.title}`} title={`Image ${imageIndex + 1}`} className={slot.imageIndex === imageIndex ? 'playset-image-dot active' : 'playset-image-dot'} onClick={event => { event.stopPropagation(); selectPlaysetImage(index, imageIndex) }} />)}</div>
-                  <div className="playset-slot-controls"><label><span className="visually-hidden">Move {piece.title} to another placeholder</span><select value="" onChange={event => { const target = Number(event.target.value); if (Number.isInteger(target)) movePlaysetPyramid(index, target) }} aria-label={`Move ${piece.title} to another placeholder`}><option value="" disabled>Move to…</option>{playsetSlots.map((_, targetIndex) => targetIndex !== index && <option key={targetIndex} value={targetIndex}>Placeholder {targetIndex + 1}</option>)}</select></label><button type="button" onClick={() => removePlaysetPyramid(index)} aria-label={`Remove ${piece.title} from display`}><Trash2 size={12} /> Remove</button></div></>}
+                  <div className="playset-slot-controls"><label><span className="visually-hidden">Move {piece.title} to another placeholder</span><select value="" onChange={event => { const target = Number(event.target.value); if (Number.isInteger(target)) movePlaysetPyramid(index, target) }} aria-label={`Move ${piece.title} to another placeholder`}><option value="" disabled>Move to…</option>{playsetSlots.map((_, targetIndex) => targetIndex !== index && <option key={targetIndex} value={targetIndex}>Placeholder {targetIndex + 1}</option>)}</select></label></div></>}
               </article> : <div className="playset-empty"><span>+</span><i>DROP HERE</i><small>{String(index + 1).padStart(2, '0')}</small></div>}
             </div>
           })}
         </div>
       })}
       <div className="playset-tray" onDragOver={event => event.preventDefault()} onDrop={event => { event.preventDefault(); returnPlaysetPyramidToTray() }}>
-        <div className="playset-tray-heading"><span>PYRAMID TRAY</span><i>{playsetPieces.length} AVAILABLE · DRAG OR TAP PLACE</i></div>
-        <div className="playset-tray-items">{playsetPieces.map((piece, index) => {
+        <div className="playset-tray-heading"><span>{playsetTrayType === 'pyramids' ? 'PYRAMID TRAY' : 'ACCESSORY TRAY'}</span><div className="playset-tray-options" role="tablist" aria-label="Choose unplaced item type"><button type="button" role="tab" aria-selected={playsetTrayType === 'pyramids'} className={playsetTrayType === 'pyramids' ? 'active' : ''} onClick={() => { setPlaysetTrayType('pyramids'); setPlaysetTrayPage(1) }}>Pyramids</button><button type="button" role="tab" aria-selected={playsetTrayType === 'accessories'} className={playsetTrayType === 'accessories' ? 'active' : ''} onClick={() => { setPlaysetTrayType('accessories'); setPlaysetTrayPage(1) }}>Accessories</button></div><i>{playsetPieces.length} AVAILABLE · DRAG OR TAP PLACE</i></div>
+        <div className="playset-tray-items" ref={playsetTrayItemsRef} style={{ gridTemplateColumns: `repeat(${playsetTrayColumns}, minmax(0, 1fr))` }}>{paginatedPlaysetPieces.map((piece, index) => {
           const key = cartKey(piece)
           return <article key={key} className={`playset-tile${draggedPyramid === key ? ' is-dragging' : ''}`} draggable onDragStart={event => { setDraggedPyramid(key); setDraggedFromSlot(null); event.dataTransfer.effectAllowed = 'move'; event.dataTransfer.setData('text/plain', key) }} onDragEnd={() => { setDraggedPyramid(null); setDraggedFromSlot(null) }} onDragOver={event => event.preventDefault()} onDrop={event => { event.preventDefault(); event.stopPropagation(); returnPlaysetPyramidToTray() }}>
-            <button className="playset-image" onClick={() => openGallery(piece)} aria-label={`Open ${piece.title} gallery`}><img src={piece.images[0]} alt={`${piece.title} thumbnail`} /><span className="playset-index">{String(index + 1).padStart(2, '0')}</span></button><span className="playset-title">{piece.title}</span><button type="button" className="playset-place-button" onClick={() => addPyramidToFirstOpenSlot(piece)} disabled={playsetSlots.every(slot => slot.key !== null)}><Plus size={12} /> Place</button>
+            <button className="playset-image" onClick={() => openGallery(piece)} aria-label={`Open ${piece.title} gallery`}><img src={piece.images[0]} alt={`${piece.title} thumbnail`} /><span className="playset-index">{String((currentPlaysetTrayPage - 1) * playsetTrayPageSize + index + 1).padStart(2, '0')}</span></button><span className="playset-title">{piece.title}</span><button type="button" className="playset-place-button" onClick={() => addPyramidToFirstOpenSlot(piece)} disabled={playsetSlots.every(slot => slot.key !== null)}><Plus size={12} /> Place</button>
           </article>
         })}</div>
+        {playsetPieces.length > playsetTrayPageSize && <nav className="playset-tray-pagination" aria-label="Unplaced item pages"><button type="button" onClick={() => setPlaysetTrayPage(currentPlaysetTrayPage - 1)} disabled={currentPlaysetTrayPage === 1} aria-label="Previous unplaced items"><ArrowLeft size={14} /> Previous</button><span>PAGE {currentPlaysetTrayPage} / {playsetTrayPageCount}</span><button type="button" onClick={() => setPlaysetTrayPage(currentPlaysetTrayPage + 1)} disabled={currentPlaysetTrayPage === playsetTrayPageCount} aria-label="Next unplaced items">Next <ArrowRight size={14} /></button></nav>}
       </div>
     </section>
 
@@ -565,10 +605,12 @@ export default function App() {
     <section className="collection pyramid-collection">
       <div className="section-heading"><div><div className="eyebrow"><span className="eyebrow-line" /> {site.collectionEyebrow}</div><h2>{site.collectionTitle}<span className="period">.</span></h2></div><div className="collection-count">{String(visible.length).padStart(2, '0')} <span>WORKS</span></div></div>
       <div className="toolbar"><div className="filters" role="tablist" aria-label="Filter artworks">{filters.map(item => <button key={item} role="tab" aria-selected={filter === item} className={filter === item ? 'filter active' : 'filter'} onClick={() => setFilter(item)}>{item}</button>)}</div><label className="search"><Search size={15} /><input placeholder="Find a work" value={query} onChange={e => setQuery(e.target.value)} aria-label="Search works" /><kbd>⌘ K</kbd></label></div>
+      <div className="lighting-filter-row"><span>LIGHTING CONDITIONS</span><div className="filters" role="tablist" aria-label="Filter by lighting condition">{lightingConditions.map(condition => <button key={condition.value} type="button" role="tab" aria-selected={lightingFilter === condition.value} className={lightingFilter === condition.value ? 'filter active' : 'filter'} onClick={() => setLightingFilter(condition.value)}>{condition.label}</button>)}</div></div>
           <GalleryPagination page={pyramidPage} total={visible.length} pageSize={pageSize} onChange={setPyramidPage} label="Pyramid gallery" />
-      <div className="art-grid">{paginatedPieces.map((piece, i) => <GalleryCard key={piece.id} piece={piece} index={(pyramidPage - 1) * pageSize + i} copiedId={copiedId} cartQuantity={cart.find(item => item.key === cartKey(piece))?.quantity ?? 0} onOpen={openGallery} onShare={shareGallery} onAdd={addToCart} />)}</div>
-      {visible.length === 0 && <div className="empty">No works found. Try another search or add a new artwork.</div>}
+      <div className="art-grid">{paginatedPieces.map((piece, i) => <GalleryCard key={piece.id} piece={piece} index={(pyramidPage - 1) * pageSize + i} copiedId={copiedId} cartQuantity={cart.find(item => item.key === cartKey(piece))?.quantity ?? 0} onOpen={openGallery} onShare={shareGallery} onAdd={addToCart} thumbnailImage={lightingFilter === 'all' ? undefined : piece.lightingImages?.[lightingFilter]} />)}</div>
+      {visible.length === 0 && <div className="empty">{lightingFilter === 'all' ? 'No works found. Try another search or add a new artwork.' : `No pyramids have a ${lightingConditions.find(item => item.value === lightingFilter)?.label.toLowerCase()} still configured yet. Add its image path to lightingImages in gallery.json.`}</div>}
       <div className="archive-note"><span>ARCHIVE IN PROGRESS</span><span>MORE FORMS TO COME <span className="note-dot">✳</span></span></div>
+      <GalleryPagination page={pyramidPage} total={visible.length} pageSize={pageSize} onChange={page => { setPyramidPage(page); document.querySelector('.pyramid-collection')?.scrollIntoView({ behavior: 'smooth', block: 'start' }) }} label="Pyramid gallery bottom" />
     </section>
 
     <section className="collection accessories-collection" id="accessories">
@@ -577,6 +619,7 @@ export default function App() {
       <GalleryPagination page={accessoryPage} total={visibleAccessories.length} pageSize={accessoryPageSize} onChange={setAccessoryPage} label="Accessories gallery" />
       <div className="art-grid">{paginatedAccessories.map((piece, i) => <GalleryCard key={piece.id} piece={piece} index={(accessoryPage - 1) * accessoryPageSize + i} copiedId={copiedId} cartQuantity={cart.find(item => item.key === cartKey(piece))?.quantity ?? 0} onOpen={openGallery} onShare={shareGallery} onAdd={addToCart} />)}</div>
       <div className="archive-note"><span>SMALL OBJECTS, MADE WITH CARE</span><span>ACCESSORY STUDIES <span className="note-dot">✳</span></span></div>
+      <GalleryPagination page={accessoryPage} total={visibleAccessories.length} pageSize={accessoryPageSize} onChange={page => { setAccessoryPage(page); document.querySelector('.accessories-collection')?.scrollIntoView({ behavior: 'smooth', block: 'start' }) }} label="Accessories gallery bottom" />
     </section>
     </section>
 
@@ -602,6 +645,7 @@ export default function App() {
         </>}
       </aside>
     </div>}
+    {(Boolean(selected) || heroGalleryOpen || paradiseGalleryOpen) && <button type="button" className="gallery-mobile-close" aria-label="Close gallery" onClick={closeGallery}><X size={22} /></button>}
     <LightGallery slides={gallerySlides} open={Boolean(selected) || heroGalleryOpen || paradiseGalleryOpen} onClose={closeGallery} plugins={[Thumbnail, Video]} thumbnail={{ thumbWidth: 72, thumbHeight: '56px' }} video={{ autoplayFirstVideo: false }} loop />
   </main>
 }
