@@ -56,7 +56,12 @@ const allConfiguredPieces = [...initial, ...accessories]
 const site = galleryConfig.site
 
 function defaultPlaysetSlots(): PlaysetSlot[] {
-  return Array.from({ length: 9 }, () => ({ key: null, imageIndex: 0 }))
+  const shuffled = [...initial]
+  for (let index = shuffled.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1))
+    ;[shuffled[index], shuffled[swapIndex]] = [shuffled[swapIndex], shuffled[index]]
+  }
+  return Array.from({ length: 9 }, (_, index) => ({ key: shuffled[index] ? cartKey(shuffled[index]) : null, imageIndex: 0 }))
 }
 
 function parsePlaysetSlots(raw: string | null, fallback = defaultPlaysetSlots()): PlaysetSlot[] {
