@@ -404,7 +404,7 @@ export default function App() {
     const image = selected?.openGraphImage ?? selected?.images.find(src => !/\.svg(?:[?#].*)?$/i.test(src)) ?? (paradiseItem ? paradiseItem.openGraphImage ?? (paradiseItem.type === 'video' ? paradiseItem.thumbnail : paradiseItem.thumbnail ?? paradiseItem.images?.[0] ?? paradiseItem.src) : undefined) ?? site.openGraphImage ?? initial[0]?.images.find(src => !/\.svg(?:[?#].*)?$/i.test(src)) ?? ''
     const pageUrl = new URL(selected ? galleryPath(selected) : paradiseEntry ? paradiseGalleryPath(paradiseEntry.item, paradiseEntry.itemIndex) : '/', window.location.origin).href
     const imageUrl = image ? new URL(image, window.location.origin).href : ''
-    const imageType = ({ '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/png', '.gif': 'image/gif', '.webp': 'image/webp' } as Record<string, string>)[image ? image.slice(image.lastIndexOf('.')).toLowerCase() : '']
+    const imageType = ({ '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.gif': 'image/gif', '.webp': 'image/webp' } as Record<string, string>)[image ? image.slice(image.lastIndexOf('.')).toLowerCase() : '']
     document.title = title
     setMeta('name', 'description', description)
     setMeta('property', 'og:title', title)
