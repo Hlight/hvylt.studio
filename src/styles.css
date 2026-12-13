@@ -104,3 +104,25 @@
 .lighting-filter-row>span{flex:0 0 auto;color:#89867d;font:8px 'DM Mono',monospace;letter-spacing:.1em}
 .lighting-filter-row .filters{flex-wrap:wrap;gap:20px}
 @media(max-width:650px){.lighting-filter-row{align-items:flex-start;flex-direction:column;gap:10px}.lighting-filter-row .filters{gap:14px}}
+
+.gallery-section{padding:62px 7% 68px;background:#eeece5;border-top:1px solid var(--line)}
+.gallery-section .section-heading{margin-bottom:28px}
+.gallery-section-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.gallery-section-card{position:relative;display:block;min-width:0;padding:0;border:1px solid #d8d5cc;background:var(--paper);text-align:left;cursor:pointer;overflow:hidden}
+.gallery-section-card>img,.gallery-section-placeholder{display:grid;width:100%;aspect-ratio:4/3;place-items:center;object-fit:cover;background:#d8d5cc;color:#77756d;transition:transform .3s}
+.gallery-section-card:hover>img{transform:scale(1.035)}
+.gallery-section-media-type{position:absolute;top:12px;left:12px;display:inline-flex;align-items:center;gap:6px;padding:6px 8px;background:#272721b8;color:white;font:8px 'DM Mono',monospace;letter-spacing:.08em}
+.gallery-section-card-title{display:inline-block;padding:14px 16px;color:var(--ink);font:500 14px 'Playfair Display',serif}
+.gallery-section-card-open{position:absolute;right:14px;bottom:14px;color:var(--orange)}
+.gallery-section-empty{margin:0;padding:22px;border:1px dashed #c9c4b8;color:#77756d;font-size:12px;line-height:1.7}
+.gallery-section-empty code{color:var(--ink);font-family:'DM Mono',monospace;font-size:.95em}
+@media(max-width:900px){.gallery-section-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.gallery-section{padding:48px 6% 53px}.gallery-section-grid{grid-template-columns:1fr;gap:14px}.gallery-section-card-title{padding:12px}}
+
+.gallery-section-grid{display:flex;flex-wrap:nowrap;gap:20px;overflow-x:auto;padding:0 2px 14px;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-inline:contain;scrollbar-width:thin;scrollbar-color:#aaa69b #dedbd3}
+.gallery-section-card{flex:0 0 min(32%,360px);scroll-snap-align:start}
+.gallery-section-grid::-webkit-scrollbar{height:8px}
+.gallery-section-grid::-webkit-scrollbar-track{background:#dedbd3}
+.gallery-section-grid::-webkit-scrollbar-thumb{background:#aaa69b;border-radius:8px}
+@media(max-width:900px){.gallery-section-card{flex-basis:46%}}
+@media(max-width:650px){.gallery-section-grid{gap:14px}.gallery-section-card{flex-basis:84%}}

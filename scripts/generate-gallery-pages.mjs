@@ -38,6 +38,14 @@ function gallerySlug(piece) {
   return `${title}-${piece.id}`
 }
 
+function shareImage(piece) {
+  return piece.openGraphImage
+    || piece.images?.find(image => !/\.svg(?:[?#].*)?$/i.test(image))
+    || piece.images?.[0]
+    || galleryConfig.site.openGraphImage
+    || '/HVYLT-LOGO-square1b.webp'
+}
+
 function socialMetadata({ title, description, url, imageUrl, imageAlt, imageType, imageWidth, imageHeight, siteName }) {
   return [
     `<link rel="canonical" href="${escapeHtml(url)}" />`,
@@ -61,9 +69,9 @@ function socialMetadata({ title, description, url, imageUrl, imageAlt, imageType
 
 const homeTitle = `${galleryConfig.site.brand} ${galleryConfig.site.brandSuffix} — Pyramid Art`.replace(/\s+/g, ' ').trim()
 const homeDescription = galleryConfig.site.heroIntro
-const homeImage = galleryConfig.site.openGraphImage || galleryConfig.heroGallery?.images?.[0] || galleryConfig.pyramids[0]?.images[0]
+const homeImage = galleryConfig.site.openGraphImage || galleryConfig.heroGallery?.images?.[0]?.openGraphImage || galleryConfig.heroGallery?.images?.[0]?.src || galleryConfig.pyramids[0]?.openGraphImage || galleryConfig.pyramids[0]?.images[0]
 const homeImageUrl = new URL(homeImage, `${siteUrl}/`).href
-const homeImageType = ({ '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.gif': 'image/gif' })[path.extname(new URL(homeImageUrl).pathname).toLowerCase()]
+const homeImageType = ({ '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/png', '.gif': 'image/gif' })[path.extname(new URL(homeImageUrl).pathname).toLowerCase()]
 const homeImageDimensions = await getImageDimensions(homeImageUrl)
 const homeMetadata = socialMetadata({
   title: homeTitle,
@@ -91,11 +99,11 @@ for (const piece of allGalleries) {
     ? `/gallery/accessories/${gallerySlug(piece)}/`
     : `/gallery/${gallerySlug(piece)}/`
   const canonicalUrl = `${siteUrl}${route}`
-  const imageUrl = new URL(piece.images[0], `${siteUrl}/`).href
+  const imageUrl = new URL(shareImage(piece), `${siteUrl}/`).href
   const title = `${piece.title} — ${galleryConfig.site.brand}`
   const description = `${piece.title} (${piece.year}) · ${piece.medium}. View this gallery.`
   const imageAlt = `${piece.title} — featured artwork`
-  const imageType = ({ '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.gif': 'image/gif' })[path.extname(new URL(imageUrl).pathname).toLowerCase()]
+  const imageType = ({ '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/png', '.gif': 'image/gif' })[path.extname(new URL(imageUrl).pathname).toLowerCase()]
   const imageDimensions = await getImageDimensions(imageUrl)
   const metadata = socialMetadata({ title, description, url: canonicalUrl, imageUrl, imageAlt, imageType, ...imageDimensions, siteName: galleryConfig.site.brand })
 
@@ -110,3 +118,32 @@ for (const piece of allGalleries) {
 }
 
 console.log(`Generated ${allGalleries.length} shareable gallery pages using ${siteUrl}`)
+
+const paradiseGalleries = (galleryConfig.gallerySection?.items ?? [])
+  .map((item, index) => ({ item, index }))
+  .filter(({ item }) => item.type === 'video' ? Boolean(item.youtubeUrl) : Boolean(item.src || item.images?.length))
+
+for (const { item, index } of paradiseGalleries) {
+  const id = item.id || `${item.title.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}-${index + 1}`
+  const route = `/gallery/paradise/${encodeURIComponent(id)}/`
+  const canonicalUrl = `${siteUrl}${route}`
+  const previewImage = item.openGraphImage || (item.type === 'video' ? item.thumbnail || homeImage : item.thumbnail || item.images?.[0] || item.src || homeImage)
+  const imageUrl = new URL(previewImage, `${siteUrl}/`).href
+  const title = `${item.title} — ${galleryConfig.site.brand}`
+  const description = `${item.title} — a multi-item Pyramid Paradise gallery.`
+  const imageAlt = `${item.title} — paradise gallery preview`
+  const imageType = ({ '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/png', '.gif': 'image/gif', '.webp': 'image/webp' })[path.extname(new URL(imageUrl).pathname).toLowerCase()]
+  const imageDimensions = await getImageDimensions(imageUrl)
+  const metadata = socialMetadata({ title, description, url: canonicalUrl, imageUrl, imageAlt, imageType, ...imageDimensions, siteName: galleryConfig.site.brand })
+
+  const html = template
+    .replace(/<title>.*?<\/title>/s, `<title>${escapeHtml(title)}</title>`)
+    .replace(/<meta name="description"[^>]*\/?\s*>/i, `<meta name="description" content="${escapeHtml(description)}" />`)
+    .replace('</head>', `    ${metadata}\n  </head>`)
+
+  const output = path.join(distRoot, route, 'index.html')
+  await mkdir(path.dirname(output), { recursive: true })
+  await writeFile(output, html)
+}
+
+console.log(`Generated ${paradiseGalleries.length} paradise gallery pages with unique share previews`)

@@ -3,8 +3,8 @@
     "brand": "PEAK",
     "brandSuffix": "/ FORMS",
     "siteUrl": "https://hvylt.studio",
-    "openGraphImage": "/HVYLT-LOGO-square1b.png",
-    "logoImage": "/HVYLT-LOGO-square1b.png",
+    "openGraphImage": "/HVYLT-LOGO-square1b-og.jpg",
+    "logoImage": "/HVYLT-LOGO-square1b.webp",
     "heroEyebrow": "A STUDY IN FORM",
     "established": "EST. 2022",
     "heroLineOne": "Stillness",
@@ -26,23 +26,571 @@
   "defaultYoutubeUrl": "https://youtu.be/IUN664s7N-c",
   "pyramids": [
     {
+      "id": 52,
+      "title": "Sea Rising",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 4,
+      "images": [
+        "/artwork/optimized/slides/pyramids/52-sea-rising/_C090194.webp"
+      ],
+      "sourceImages": [
+        "/artwork/pyramids/52-sea-rising/_C090194.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/52-sea-rising/_C090194.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/52-sea-rising/_C090194.jpg"
+    },
+    {
+      "id": 51,
+      "title": "Red Plasma Vector",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/51-red-plasma-vector/IMG_7490.webp",
+        "/artwork/optimized/slides/pyramids/51-red-plasma-vector/IMG_7492.webp",
+        "/artwork/optimized/slides/pyramids/51-red-plasma-vector/IMG_7495.webp"
+      ],
+      "coverArt": 3,
+      "sourceImages": [
+        "/artwork/pyramids/51-red-plasma-vector/IMG_7490.jpg",
+        "/artwork/pyramids/51-red-plasma-vector/IMG_7492.jpg",
+        "/artwork/pyramids/51-red-plasma-vector/IMG_7495.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/51-red-plasma-vector/IMG_7490.webp",
+        "/artwork/optimized/thumbnails/pyramids/51-red-plasma-vector/IMG_7492.webp",
+        "/artwork/optimized/thumbnails/pyramids/51-red-plasma-vector/IMG_7495.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/51-red-plasma-vector/IMG_7490.jpg"
+    },
+    {
+      "id": 50,
+      "title": "Solid Shungite Calcium",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/50-solid-shungnite-calcium/IMG_7489.webp"
+      ],
+      "coverArt": 2,
+      "sourceImages": [
+        "/artwork/pyramids/50-solid-shungnite-calcium/IMG_7489.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/50-solid-shungnite-calcium/IMG_7489.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/50-solid-shungnite-calcium/IMG_7489.jpg"
+    },
+    {
+      "id": 47,
+      "title": "Broken Blue Inner",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/47-broken-blueinner/IMG_7578.webp",
+        "/artwork/optimized/slides/pyramids/47-broken-blueinner/IMG_7579.webp"
+      ],
+      "coverArt": 5,
+      "sourceImages": [
+        "/artwork/pyramids/47-broken-blueinner/IMG_7578.jpg",
+        "/artwork/pyramids/47-broken-blueinner/IMG_7579.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/47-broken-blueinner/IMG_7578.webp",
+        "/artwork/optimized/thumbnails/pyramids/47-broken-blueinner/IMG_7579.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/47-broken-blueinner/IMG_7578.jpg"
+    },
+    {
+      "id": 46,
+      "title": "Alien Lifeforms",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/46-alien-lifeforms/IMG_7689.webp",
+        "/artwork/optimized/slides/pyramids/46-alien-lifeforms/IMG_7690.webp",
+        "/artwork/optimized/slides/pyramids/46-alien-lifeforms/IMG_7691.webp",
+        "/artwork/optimized/slides/pyramids/46-alien-lifeforms/IMG_7692.webp"
+      ],
+      "coverArt": 4,
+      "sourceImages": [
+        "/artwork/pyramids/46-alien-lifeforms/IMG_7689.jpg",
+        "/artwork/pyramids/46-alien-lifeforms/IMG_7690.jpg",
+        "/artwork/pyramids/46-alien-lifeforms/IMG_7691.jpg",
+        "/artwork/pyramids/46-alien-lifeforms/IMG_7692.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/46-alien-lifeforms/IMG_7689.webp",
+        "/artwork/optimized/thumbnails/pyramids/46-alien-lifeforms/IMG_7690.webp",
+        "/artwork/optimized/thumbnails/pyramids/46-alien-lifeforms/IMG_7691.webp",
+        "/artwork/optimized/thumbnails/pyramids/46-alien-lifeforms/IMG_7692.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/46-alien-lifeforms/IMG_7689.jpg"
+    },
+    {
+      "id": 45,
+      "title": "Pink Inversion",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/45-pink-inversion/IMG_7622.webp",
+        "/artwork/optimized/slides/pyramids/45-pink-inversion/IMG_7623.webp",
+        "/artwork/optimized/slides/pyramids/45-pink-inversion/IMG_7624.webp",
+        "/artwork/optimized/slides/pyramids/45-pink-inversion/IMG_7632.webp"
+      ],
+      "coverArt": 3,
+      "sourceImages": [
+        "/artwork/pyramids/45-pink-inversion/IMG_7622.jpg",
+        "/artwork/pyramids/45-pink-inversion/IMG_7623.jpg",
+        "/artwork/pyramids/45-pink-inversion/IMG_7624.jpg",
+        "/artwork/pyramids/45-pink-inversion/IMG_7632.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/45-pink-inversion/IMG_7622.webp",
+        "/artwork/optimized/thumbnails/pyramids/45-pink-inversion/IMG_7623.webp",
+        "/artwork/optimized/thumbnails/pyramids/45-pink-inversion/IMG_7624.webp",
+        "/artwork/optimized/thumbnails/pyramids/45-pink-inversion/IMG_7632.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/45-pink-inversion/IMG_7622.jpg"
+    },
+    {
+      "id": 44,
+      "title": "Temporal Parts",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/44-temporal-parts/IMG_7317.webp",
+        "/artwork/optimized/slides/pyramids/44-temporal-parts/IMG_7635.webp",
+        "/artwork/optimized/slides/pyramids/44-temporal-parts/IMG_7637.webp",
+        "/artwork/optimized/slides/pyramids/44-temporal-parts/IMG_7638.webp"
+      ],
+      "coverArt": 2,
+      "sourceImages": [
+        "/artwork/pyramids/44-temporal-parts/IMG_7317.jpg",
+        "/artwork/pyramids/44-temporal-parts/IMG_7635.jpg",
+        "/artwork/pyramids/44-temporal-parts/IMG_7637.jpg",
+        "/artwork/pyramids/44-temporal-parts/IMG_7638.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/44-temporal-parts/IMG_7317.webp",
+        "/artwork/optimized/thumbnails/pyramids/44-temporal-parts/IMG_7635.webp",
+        "/artwork/optimized/thumbnails/pyramids/44-temporal-parts/IMG_7637.webp",
+        "/artwork/optimized/thumbnails/pyramids/44-temporal-parts/IMG_7638.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/44-temporal-parts/IMG_7317.jpg"
+    },
+    {
+      "id": 43,
+      "title": "Dreamscape",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/43-dreamscape/IMG_7316.webp"
+      ],
+      "coverArt": 1,
+      "sourceImages": [
+        "/artwork/pyramids/43-dreamscape/IMG_7316.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/43-dreamscape/IMG_7316.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/43-dreamscape/IMG_7316.jpg"
+    },
+    {
+      "id": 42,
+      "title": "Pinecone Cylinder",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/42-pinecone-cynlinder/IMG_7580.webp"
+      ],
+      "coverArt": 0,
+      "sourceImages": [
+        "/artwork/pyramids/42-pinecone-cynlinder/IMG_7580.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/42-pinecone-cynlinder/IMG_7580.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/42-pinecone-cynlinder/IMG_7580.jpg"
+    },
+    {
+      "id": 41,
+      "title": "Midnight Castle",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/41-midnight-castle/IMG_7616.webp",
+        "/artwork/optimized/slides/pyramids/41-midnight-castle/IMG_7617.webp",
+        "/artwork/optimized/slides/pyramids/41-midnight-castle/IMG_7618.webp",
+        "/artwork/optimized/slides/pyramids/41-midnight-castle/IMG_7619.webp"
+      ],
+      "coverArt": 5,
+      "sourceImages": [
+        "/artwork/pyramids/41-midnight-castle/IMG_7616.jpg",
+        "/artwork/pyramids/41-midnight-castle/IMG_7617.jpg",
+        "/artwork/pyramids/41-midnight-castle/IMG_7618.jpg",
+        "/artwork/pyramids/41-midnight-castle/IMG_7619.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/41-midnight-castle/IMG_7616.webp",
+        "/artwork/optimized/thumbnails/pyramids/41-midnight-castle/IMG_7617.webp",
+        "/artwork/optimized/thumbnails/pyramids/41-midnight-castle/IMG_7618.webp",
+        "/artwork/optimized/thumbnails/pyramids/41-midnight-castle/IMG_7619.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/41-midnight-castle/IMG_7616.jpg"
+    },
+    {
+      "id": 40,
+      "title": "Moon Landing",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/40-mooon-landing/IMG_7242-(1).webp",
+        "/artwork/optimized/slides/pyramids/40-mooon-landing/IMG_7243.webp",
+        "/artwork/optimized/slides/pyramids/40-mooon-landing/IMG_7244.webp"
+      ],
+      "coverArt": 4,
+      "sourceImages": [
+        "/artwork/pyramids/40-mooon-landing/IMG_7242-(1).jpg",
+        "/artwork/pyramids/40-mooon-landing/IMG_7243.jpg",
+        "/artwork/pyramids/40-mooon-landing/IMG_7244.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/40-mooon-landing/IMG_7242-(1).webp",
+        "/artwork/optimized/thumbnails/pyramids/40-mooon-landing/IMG_7243.webp",
+        "/artwork/optimized/thumbnails/pyramids/40-mooon-landing/IMG_7244.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/40-mooon-landing/IMG_7242-(1).jpg"
+    },
+    {
+      "id": 39,
+      "title": "Large Underwater Energy",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/39-large-underwater-energy/PB231415.webp"
+      ],
+      "coverArt": 3,
+      "sourceImages": [
+        "/artwork/pyramids/39-large-underwater-energy/PB231415.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/39-large-underwater-energy/PB231415.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/39-large-underwater-energy/PB231415.jpg"
+    },
+    {
+      "id": 38,
+      "title": "1980 Ski Team",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/38-1980SkiTeam/IMG_7706.webp",
+        "/artwork/optimized/slides/pyramids/38-1980SkiTeam/IMG_7707.webp",
+        "/artwork/optimized/slides/pyramids/38-1980SkiTeam/IMG_7717.webp"
+      ],
+      "coverArt": 2,
+      "sourceImages": [
+        "/artwork/pyramids/38-1980SkiTeam/IMG_7706.jpg",
+        "/artwork/pyramids/38-1980SkiTeam/IMG_7707.jpg",
+        "/artwork/pyramids/38-1980SkiTeam/IMG_7717.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/38-1980SkiTeam/IMG_7706.webp",
+        "/artwork/optimized/thumbnails/pyramids/38-1980SkiTeam/IMG_7707.webp",
+        "/artwork/optimized/thumbnails/pyramids/38-1980SkiTeam/IMG_7717.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/38-1980SkiTeam/IMG_7706.jpg"
+    },
+    {
+      "id": 37,
+      "title": "Arctic Underworld",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/37-artic-underworld/IMG_7229.webp",
+        "/artwork/optimized/slides/pyramids/37-artic-underworld/IMG_7556.webp",
+        "/artwork/optimized/slides/pyramids/37-artic-underworld/IMG_7557.webp"
+      ],
+      "coverArt": 1,
+      "sourceImages": [
+        "/artwork/pyramids/37-artic-underworld/IMG_7229.jpg",
+        "/artwork/pyramids/37-artic-underworld/IMG_7556.jpg",
+        "/artwork/pyramids/37-artic-underworld/IMG_7557.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/37-artic-underworld/IMG_7229.webp",
+        "/artwork/optimized/thumbnails/pyramids/37-artic-underworld/IMG_7556.webp",
+        "/artwork/optimized/thumbnails/pyramids/37-artic-underworld/IMG_7557.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/37-artic-underworld/IMG_7229.jpg"
+    },
+    {
+      "id": 36,
+      "title": "Energy Goddess",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/36-energy-goddess/IMG_6731.webp",
+        "/artwork/optimized/slides/pyramids/36-energy-goddess/IMG_7670.webp",
+        "/artwork/optimized/slides/pyramids/36-energy-goddess/IMG_7672.webp",
+        "/artwork/optimized/slides/pyramids/36-energy-goddess/IMG_7673.webp",
+        "/artwork/optimized/slides/pyramids/36-energy-goddess/IMG_7677.webp"
+      ],
+      "coverArt": 0,
+      "sourceImages": [
+        "/artwork/pyramids/36-energy-goddess/IMG_6731.jpg",
+        "/artwork/pyramids/36-energy-goddess/IMG_7670.jpg",
+        "/artwork/pyramids/36-energy-goddess/IMG_7672.jpg",
+        "/artwork/pyramids/36-energy-goddess/IMG_7673.jpg",
+        "/artwork/pyramids/36-energy-goddess/IMG_7677.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/36-energy-goddess/IMG_6731.webp",
+        "/artwork/optimized/thumbnails/pyramids/36-energy-goddess/IMG_7670.webp",
+        "/artwork/optimized/thumbnails/pyramids/36-energy-goddess/IMG_7672.webp",
+        "/artwork/optimized/thumbnails/pyramids/36-energy-goddess/IMG_7673.webp",
+        "/artwork/optimized/thumbnails/pyramids/36-energy-goddess/IMG_7677.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/36-energy-goddess/IMG_6731.jpg"
+    },
+    {
+      "id": 35,
+      "title": "Broken Inversion Green",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/35-broken-inversion-green/IMG_7663.webp",
+        "/artwork/optimized/slides/pyramids/35-broken-inversion-green/IMG_7664.webp",
+        "/artwork/optimized/slides/pyramids/35-broken-inversion-green/IMG_7667.webp",
+        "/artwork/optimized/slides/pyramids/35-broken-inversion-green/IMG_7668.webp"
+      ],
+      "coverArt": 5,
+      "sourceImages": [
+        "/artwork/pyramids/35-broken-inversion-green/IMG_7663.jpg",
+        "/artwork/pyramids/35-broken-inversion-green/IMG_7664.jpg",
+        "/artwork/pyramids/35-broken-inversion-green/IMG_7667.jpg",
+        "/artwork/pyramids/35-broken-inversion-green/IMG_7668.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/35-broken-inversion-green/IMG_7663.webp",
+        "/artwork/optimized/thumbnails/pyramids/35-broken-inversion-green/IMG_7664.webp",
+        "/artwork/optimized/thumbnails/pyramids/35-broken-inversion-green/IMG_7667.webp",
+        "/artwork/optimized/thumbnails/pyramids/35-broken-inversion-green/IMG_7668.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/35-broken-inversion-green/IMG_7663.jpg"
+    },
+    {
+      "id": 34,
+      "title": "Impact Mountain",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/34-impact-mountain/IMG_7585.webp",
+        "/artwork/optimized/slides/pyramids/34-impact-mountain/IMG_7586.webp",
+        "/artwork/optimized/slides/pyramids/34-impact-mountain/IMG_7611.webp",
+        "/artwork/optimized/slides/pyramids/34-impact-mountain/IMG_7612.webp"
+      ],
+      "coverArt": 4,
+      "sourceImages": [
+        "/artwork/pyramids/34-impact-mountain/IMG_7585.jpg",
+        "/artwork/pyramids/34-impact-mountain/IMG_7586.jpg",
+        "/artwork/pyramids/34-impact-mountain/IMG_7611.jpg",
+        "/artwork/pyramids/34-impact-mountain/IMG_7612.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/34-impact-mountain/IMG_7585.webp",
+        "/artwork/optimized/thumbnails/pyramids/34-impact-mountain/IMG_7586.webp",
+        "/artwork/optimized/thumbnails/pyramids/34-impact-mountain/IMG_7611.webp",
+        "/artwork/optimized/thumbnails/pyramids/34-impact-mountain/IMG_7612.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/34-impact-mountain/IMG_7585.jpg"
+    },
+    {
+      "id": 33,
+      "title": "Splash Down",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/33-splash-down/IMG_7430.webp",
+        "/artwork/optimized/slides/pyramids/33-splash-down/IMG_7432.webp",
+        "/artwork/optimized/slides/pyramids/33-splash-down/IMG_7436.webp",
+        "/artwork/optimized/slides/pyramids/33-splash-down/IMG_7438.webp"
+      ],
+      "coverArt": 3,
+      "sourceImages": [
+        "/artwork/pyramids/33-splash-down/IMG_7430.jpg",
+        "/artwork/pyramids/33-splash-down/IMG_7432.jpg",
+        "/artwork/pyramids/33-splash-down/IMG_7436.jpg",
+        "/artwork/pyramids/33-splash-down/IMG_7438.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/33-splash-down/IMG_7430.webp",
+        "/artwork/optimized/thumbnails/pyramids/33-splash-down/IMG_7432.webp",
+        "/artwork/optimized/thumbnails/pyramids/33-splash-down/IMG_7436.webp",
+        "/artwork/optimized/thumbnails/pyramids/33-splash-down/IMG_7438.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/33-splash-down/IMG_7430.jpg"
+    },
+    {
+      "id": 32,
+      "title": "Ivory Stone",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/32-ivory-stone/_C080044.webp"
+      ],
+      "coverArt": 2,
+      "sourceImages": [
+        "/artwork/pyramids/32-ivory-stone/_C080044.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/32-ivory-stone/_C080044.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/32-ivory-stone/_C080044.jpg"
+    },
+    {
+      "id": 31,
+      "title": "Heavylight",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/31-heavylight/_C080021.webp",
+        "/artwork/optimized/slides/pyramids/31-heavylight/_C080022.webp",
+        "/artwork/optimized/slides/pyramids/31-heavylight/_C080023.webp",
+        "/artwork/optimized/slides/pyramids/31-heavylight/_C080026.webp",
+        "/artwork/optimized/slides/pyramids/31-heavylight/_C100207.webp"
+      ],
+      "coverArt": 1,
+      "sourceImages": [
+        "/artwork/pyramids/31-heavylight/_C080021.jpg",
+        "/artwork/pyramids/31-heavylight/_C080022.jpg",
+        "/artwork/pyramids/31-heavylight/_C080023.jpg",
+        "/artwork/pyramids/31-heavylight/_C080026.jpg",
+        "/artwork/pyramids/31-heavylight/_C100207.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/31-heavylight/_C080021.webp",
+        "/artwork/optimized/thumbnails/pyramids/31-heavylight/_C080022.webp",
+        "/artwork/optimized/thumbnails/pyramids/31-heavylight/_C080023.webp",
+        "/artwork/optimized/thumbnails/pyramids/31-heavylight/_C080026.webp",
+        "/artwork/optimized/thumbnails/pyramids/31-heavylight/_C100207.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/31-heavylight/_C080021.jpg"
+    },
+    {
+      "id": 30,
+      "title": "Technetium",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/30-technetium/IMG_7595.webp",
+        "/artwork/optimized/slides/pyramids/30-technetium/_C080015.webp",
+        "/artwork/optimized/slides/pyramids/30-technetium/_C080017.webp",
+        "/artwork/optimized/slides/pyramids/30-technetium/_C080019.webp"
+      ],
+      "coverArt": 0,
+      "sourceImages": [
+        "/artwork/pyramids/30-technetium/IMG_7595.jpg",
+        "/artwork/pyramids/30-technetium/_C080015.jpg",
+        "/artwork/pyramids/30-technetium/_C080017.jpg",
+        "/artwork/pyramids/30-technetium/_C080019.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/30-technetium/IMG_7595.webp",
+        "/artwork/optimized/thumbnails/pyramids/30-technetium/_C080015.webp",
+        "/artwork/optimized/thumbnails/pyramids/30-technetium/_C080017.webp",
+        "/artwork/optimized/thumbnails/pyramids/30-technetium/_C080019.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/30-technetium/IMG_7595.jpg"
+    },
+    {
+      "id": 29,
+      "title": "Dreadnaught",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "images": [
+        "/artwork/optimized/slides/pyramids/29-dreadnaught/IMG_7600.webp",
+        "/artwork/optimized/slides/pyramids/29-dreadnaught/_C080012.webp",
+        "/artwork/optimized/slides/pyramids/29-dreadnaught/_C080013.webp"
+      ],
+      "coverArt": 5,
+      "sourceImages": [
+        "/artwork/pyramids/29-dreadnaught/IMG_7600.jpg",
+        "/artwork/pyramids/29-dreadnaught/_C080012.jpg",
+        "/artwork/pyramids/29-dreadnaught/_C080013.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/29-dreadnaught/IMG_7600.webp",
+        "/artwork/optimized/thumbnails/pyramids/29-dreadnaught/_C080012.webp",
+        "/artwork/optimized/thumbnails/pyramids/29-dreadnaught/_C080013.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/29-dreadnaught/IMG_7600.jpg"
+    },
+    {
+      "id": 26,
+      "title": "Copper Halo",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "images": [
+        "/artwork/optimized/slides/pyramids/26-copper-halo/IMG_7446.webp",
+        "/artwork/optimized/slides/pyramids/26-copper-halo/IMG_7447.webp"
+      ],
+      "sourceImages": [
+        "/artwork/pyramids/26-copper-halo/IMG_7446.jpg",
+        "/artwork/pyramids/26-copper-halo/IMG_7447.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/26-copper-halo/IMG_7446.webp",
+        "/artwork/optimized/thumbnails/pyramids/26-copper-halo/IMG_7447.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/26-copper-halo/IMG_7446.jpg"
+    },
+    {
       "id": 25,
-      "title": "Untitled Pyramid",
+      "title": "Paradise Quake Pyramid",
       "year": "2026",
       "medium": "Pyramid sculpture",
       "category": "Sculpture",
       "coverArt": 0,
       "images": [
-        "/artwork/pyramids/25-untitled-pyramid/01.svg",
-        "/artwork/pyramids/25-untitled-pyramid/02.svg",
-        "/artwork/pyramids/25-untitled-pyramid/03.svg",
-        "/artwork/pyramids/25-untitled-pyramid/04.svg"
+        "/artwork/optimized/slides/pyramids/25-paradise-quake-pyramid/IMG_7466.webp",
+        "/artwork/optimized/slides/pyramids/25-paradise-quake-pyramid/IMG_7469.webp"
       ],
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "sourceImages": [
+        "/artwork/pyramids/25-paradise-quake-pyramid/IMG_7466.jpg",
+        "/artwork/pyramids/25-paradise-quake-pyramid/IMG_7469.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/25-paradise-quake-pyramid/IMG_7466.webp",
+        "/artwork/optimized/thumbnails/pyramids/25-paradise-quake-pyramid/IMG_7469.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/25-paradise-quake-pyramid/IMG_7466.jpg"
     },
     {
       "id": 24,
@@ -53,16 +601,15 @@
       "coverArt": 0,
       "description": "A dark crown frames a layered, translucent interior, lit in shifting blue, green, and violet.",
       "images": [
-        "/artwork/pyramids/24-night-signal/01.png",
-        "/artwork/pyramids/24-night-signal/02.svg",
-        "/artwork/pyramids/24-night-signal/03.svg",
-        "/artwork/pyramids/24-night-signal/04.svg"
+        "/artwork/optimized/slides/pyramids/24-night-signal/IMG_7342.webp"
       ],
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "sourceImages": [
+        "/artwork/pyramids/24-night-signal/IMG_7342.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/24-night-signal/IMG_7342.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/24-night-signal/IMG_7342.jpg"
     },
     {
       "id": 23,
@@ -73,16 +620,21 @@
       "coverArt": 0,
       "description": "A cobalt base meets a violet-lit crown, with cyan layers flowing through the pyramid like an underwater current.",
       "images": [
-        "/artwork/pyramids/23-indigo-current/01.png",
-        "/artwork/pyramids/23-indigo-current/02.png",
-        "/artwork/pyramids/23-indigo-current/03.png",
-        "/artwork/pyramids/23-indigo-current/04.png"
+        "/artwork/optimized/slides/pyramids/23-indigo-current/IMG_7380.webp",
+        "/artwork/optimized/slides/pyramids/23-indigo-current/IMG_7384.webp",
+        "/artwork/optimized/slides/pyramids/23-indigo-current/IMG_7385.webp"
       ],
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "sourceImages": [
+        "/artwork/pyramids/23-indigo-current/IMG_7380.jpg",
+        "/artwork/pyramids/23-indigo-current/IMG_7384.jpg",
+        "/artwork/pyramids/23-indigo-current/IMG_7385.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/23-indigo-current/IMG_7380.webp",
+        "/artwork/optimized/thumbnails/pyramids/23-indigo-current/IMG_7384.webp",
+        "/artwork/optimized/thumbnails/pyramids/23-indigo-current/IMG_7385.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/23-indigo-current/IMG_7380.jpg"
     },
     {
       "id": 22,
@@ -93,16 +645,24 @@
       "coverArt": 5,
       "description": "A translucent emerald shell surrounds a suspended dark core and bright turquoise ring, like a small world held in orbit.",
       "images": [
-        "/artwork/pyramids/22-emerald-orbit/01.png",
-        "/artwork/pyramids/22-emerald-orbit/02.png",
-        "/artwork/pyramids/22-emerald-orbit/03.png",
-        "/artwork/pyramids/22-emerald-orbit/04.png"
+        "/artwork/optimized/slides/pyramids/22-emerald-orbit/IMG_7369.webp",
+        "/artwork/optimized/slides/pyramids/22-emerald-orbit/IMG_7370.webp",
+        "/artwork/optimized/slides/pyramids/22-emerald-orbit/IMG_7371.webp",
+        "/artwork/optimized/slides/pyramids/22-emerald-orbit/IMG_7698.webp"
       ],
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "sourceImages": [
+        "/artwork/pyramids/22-emerald-orbit/IMG_7369.jpg",
+        "/artwork/pyramids/22-emerald-orbit/IMG_7370.jpg",
+        "/artwork/pyramids/22-emerald-orbit/IMG_7371.jpg",
+        "/artwork/pyramids/22-emerald-orbit/IMG_7698.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/22-emerald-orbit/IMG_7369.webp",
+        "/artwork/optimized/thumbnails/pyramids/22-emerald-orbit/IMG_7370.webp",
+        "/artwork/optimized/thumbnails/pyramids/22-emerald-orbit/IMG_7371.webp",
+        "/artwork/optimized/thumbnails/pyramids/22-emerald-orbit/IMG_7698.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/22-emerald-orbit/IMG_7369.jpg"
     },
     {
       "id": 21,
@@ -113,16 +673,21 @@
       "coverArt": 4,
       "description": "A midnight apex crowns a bright aqua pyramid filled with tiny violet forms and a vivid green ring, like a miniature grove under glass.",
       "images": [
-        "/artwork/pyramids/21-midnight-grove/01.png",
-        "/artwork/pyramids/21-midnight-grove/02.png",
-        "/artwork/pyramids/21-midnight-grove/03.png",
-        "/artwork/pyramids/21-midnight-grove/04.png"
+        "/artwork/optimized/slides/pyramids/21-midnight-grove/IMG_7338.webp",
+        "/artwork/optimized/slides/pyramids/21-midnight-grove/IMG_7356.webp",
+        "/artwork/optimized/slides/pyramids/21-midnight-grove/IMG_7361.webp"
       ],
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "sourceImages": [
+        "/artwork/pyramids/21-midnight-grove/IMG_7338.jpg",
+        "/artwork/pyramids/21-midnight-grove/IMG_7356.jpg",
+        "/artwork/pyramids/21-midnight-grove/IMG_7361.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/21-midnight-grove/IMG_7338.webp",
+        "/artwork/optimized/thumbnails/pyramids/21-midnight-grove/IMG_7356.webp",
+        "/artwork/optimized/thumbnails/pyramids/21-midnight-grove/IMG_7361.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/21-midnight-grove/IMG_7338.jpg"
     },
     {
       "id": 20,
@@ -133,56 +698,21 @@
       "coverArt": 3,
       "description": "A translucent lime pyramid surrounds a pale canopy-like form, with fine pink and white details suspended inside its green and amber glow.",
       "images": [
-        "/artwork/pyramids/20-verdant-canopy/01.png",
-        "/artwork/pyramids/20-verdant-canopy/02.png",
-        "/artwork/pyramids/20-verdant-canopy/03.png",
-        "/artwork/pyramids/20-verdant-canopy/04.png"
+        "/artwork/optimized/slides/pyramids/20-verdant-canopy/IMG_6708.webp",
+        "/artwork/optimized/slides/pyramids/20-verdant-canopy/IMG_7353.webp",
+        "/artwork/optimized/slides/pyramids/20-verdant-canopy/IMG_7354.webp"
       ],
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
-    },
-    {
-      "id": 19,
-      "title": "Glacial Echo",
-      "year": "2026",
-      "medium": "Resin, pigment & light",
-      "category": "Sculpture",
-      "coverArt": 2,
-      "description": "A pale aqua peak rises above a vivid cobalt base, with a soft yellow-green glow suspended near its center.",
-      "images": [
-        "/artwork/pyramids/19-glacial-echo/01.png",
-        "/artwork/pyramids/19-glacial-echo/02.png",
-        "/artwork/pyramids/defaults/view-3.svg",
-        "/artwork/pyramids/defaults/view-4.svg"
+      "sourceImages": [
+        "/artwork/pyramids/20-verdant-canopy/IMG_6708.jpg",
+        "/artwork/pyramids/20-verdant-canopy/IMG_7353.jpg",
+        "/artwork/pyramids/20-verdant-canopy/IMG_7354.jpg"
       ],
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
-    },
-    {
-      "id": 18,
-      "title": "Night Garden",
-      "year": "2026",
-      "medium": "Resin, pigment & light",
-      "category": "Sculpture",
-      "coverArt": 1,
-      "description": "A deep blue summit shelters a transparent green body, where small vivid forms glow like a hidden garden.",
-      "images": [
-        "/artwork/pyramids/18-night-garden/01.png",
-        "/artwork/pyramids/18-night-garden/02.png",
-        "/artwork/pyramids/18-night-garden/03.png",
-        "/artwork/pyramids/18-night-garden/04.png"
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/20-verdant-canopy/IMG_6708.webp",
+        "/artwork/optimized/thumbnails/pyramids/20-verdant-canopy/IMG_7353.webp",
+        "/artwork/optimized/thumbnails/pyramids/20-verdant-canopy/IMG_7354.webp"
       ],
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "openGraphImage": "/artwork/optimized/social/pyramids/20-verdant-canopy/IMG_6708.jpg"
     },
     {
       "id": 17,
@@ -193,16 +723,21 @@
       "coverArt": 0,
       "description": "A glowing turquoise form shifts from electric green to saturated blue and violet, its luminous base flowing like a current.",
       "images": [
-        "/artwork/pyramids/17-aurora-pulse/01.png",
-        "/artwork/pyramids/17-aurora-pulse/02.png",
-        "/artwork/pyramids/17-aurora-pulse/03.png",
-        "/artwork/pyramids/17-aurora-pulse/04.png"
+        "/artwork/optimized/slides/pyramids/17-aurora-pulse/IMG_7331.webp",
+        "/artwork/optimized/slides/pyramids/17-aurora-pulse/IMG_7332.webp",
+        "/artwork/optimized/slides/pyramids/17-aurora-pulse/IMG_7346.webp"
       ],
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "sourceImages": [
+        "/artwork/pyramids/17-aurora-pulse/IMG_7331.jpg",
+        "/artwork/pyramids/17-aurora-pulse/IMG_7332.jpg",
+        "/artwork/pyramids/17-aurora-pulse/IMG_7346.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/17-aurora-pulse/IMG_7331.webp",
+        "/artwork/optimized/thumbnails/pyramids/17-aurora-pulse/IMG_7332.webp",
+        "/artwork/optimized/thumbnails/pyramids/17-aurora-pulse/IMG_7346.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/17-aurora-pulse/IMG_7331.jpg"
     },
     {
       "id": 16,
@@ -213,16 +748,24 @@
       "coverArt": 0,
       "description": "A clear pyramid frames a bright blue core inside a turquoise band, with warm amber flecks suspended along its base.",
       "images": [
-        "/artwork/pyramids/16-tidal-halo/01.png",
-        "/artwork/pyramids/16-tidal-halo/02.png",
-        "/artwork/pyramids/16-tidal-halo/03.png",
-        "/artwork/pyramids/16-tidal-halo/04.png"
+        "/artwork/optimized/slides/pyramids/16-tidal-halo/IMG_7393.webp",
+        "/artwork/optimized/slides/pyramids/16-tidal-halo/IMG_7397.webp",
+        "/artwork/optimized/slides/pyramids/16-tidal-halo/IMG_7399.webp",
+        "/artwork/optimized/slides/pyramids/16-tidal-halo/_C090204.webp"
       ],
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "sourceImages": [
+        "/artwork/pyramids/16-tidal-halo/IMG_7393.jpg",
+        "/artwork/pyramids/16-tidal-halo/IMG_7397.jpg",
+        "/artwork/pyramids/16-tidal-halo/IMG_7399.jpg",
+        "/artwork/pyramids/16-tidal-halo/_C090204.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/16-tidal-halo/IMG_7393.webp",
+        "/artwork/optimized/thumbnails/pyramids/16-tidal-halo/IMG_7397.webp",
+        "/artwork/optimized/thumbnails/pyramids/16-tidal-halo/IMG_7399.webp",
+        "/artwork/optimized/thumbnails/pyramids/16-tidal-halo/_C090204.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/16-tidal-halo/IMG_7393.jpg"
     },
     {
       "id": 1014,
@@ -233,16 +776,24 @@
       "coverArt": 0,
       "description": "A vivid jade-green pyramid holds a stormlike swirl of light within its translucent layers, shifting from deep teal to electric green as it turns.",
       "images": [
-        "/artwork/pyramids/15-jade-vortex/01.png",
-        "/artwork/pyramids/15-jade-vortex/02.png",
-        "/artwork/pyramids/15-jade-vortex/03.png",
-        "/artwork/pyramids/15-jade-vortex/04.png"
+        "/artwork/optimized/slides/pyramids/15-jade-vortex/IMG_7420.webp",
+        "/artwork/optimized/slides/pyramids/15-jade-vortex/IMG_7454.webp",
+        "/artwork/optimized/slides/pyramids/15-jade-vortex/IMG_7463.webp",
+        "/artwork/optimized/slides/pyramids/15-jade-vortex/IMG_7464.webp"
       ],
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "sourceImages": [
+        "/artwork/pyramids/15-jade-vortex/IMG_7420.jpg",
+        "/artwork/pyramids/15-jade-vortex/IMG_7454.jpg",
+        "/artwork/pyramids/15-jade-vortex/IMG_7463.jpg",
+        "/artwork/pyramids/15-jade-vortex/IMG_7464.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/15-jade-vortex/IMG_7420.webp",
+        "/artwork/optimized/thumbnails/pyramids/15-jade-vortex/IMG_7454.webp",
+        "/artwork/optimized/thumbnails/pyramids/15-jade-vortex/IMG_7463.webp",
+        "/artwork/optimized/thumbnails/pyramids/15-jade-vortex/IMG_7464.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/15-jade-vortex/IMG_7420.jpg"
     },
     {
       "id": 14,
@@ -252,16 +803,24 @@
       "category": "Sculpture",
       "description": "A translucent ivory pyramid holds a vivid rose-pink band and a dark vertical inclusion, revealing new details as it turns in the light.",
       "images": [
-        "/artwork/pyramids/14-rose-beacon/01.png",
-        "/artwork/pyramids/14-rose-beacon/02.png",
-        "/artwork/pyramids/14-rose-beacon/03.png",
-        "/artwork/pyramids/14-rose-beacon/04.png"
+        "/artwork/optimized/slides/pyramids/14-rose-beacon/IMG_7401.webp",
+        "/artwork/optimized/slides/pyramids/14-rose-beacon/IMG_7402.webp",
+        "/artwork/optimized/slides/pyramids/14-rose-beacon/IMG_7407.webp",
+        "/artwork/optimized/slides/pyramids/14-rose-beacon/IMG_7408.webp"
       ],
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "sourceImages": [
+        "/artwork/pyramids/14-rose-beacon/IMG_7401.jpg",
+        "/artwork/pyramids/14-rose-beacon/IMG_7402.jpg",
+        "/artwork/pyramids/14-rose-beacon/IMG_7407.jpg",
+        "/artwork/pyramids/14-rose-beacon/IMG_7408.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/14-rose-beacon/IMG_7401.webp",
+        "/artwork/optimized/thumbnails/pyramids/14-rose-beacon/IMG_7402.webp",
+        "/artwork/optimized/thumbnails/pyramids/14-rose-beacon/IMG_7407.webp",
+        "/artwork/optimized/thumbnails/pyramids/14-rose-beacon/IMG_7408.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/14-rose-beacon/IMG_7401.jpg"
     },
     {
       "id": 13,
@@ -272,16 +831,24 @@
       "coverArt": 0,
       "description": "A luminous jade pyramid catches a field of violet, blue, and green light, with a softly marbled interior that shifts from shadow to color.",
       "images": [
-        "/artwork/pyramids/13-jade-stone/IMG_7150.png",
-        "/artwork/pyramids/13-jade-stone/IMG_7151.png",
-        "/artwork/pyramids/13-jade-stone/IMG_7152.png",
-        "/artwork/pyramids/13-jade-stone/IMG_7154.png"
+        "/artwork/optimized/slides/pyramids/13-jade-stone/IMG_7152.webp",
+        "/artwork/optimized/slides/pyramids/13-jade-stone/IMG_7657.webp",
+        "/artwork/optimized/slides/pyramids/13-jade-stone/IMG_7662.webp",
+        "/artwork/optimized/slides/pyramids/13-jade-stone/_C080041.webp"
       ],
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "sourceImages": [
+        "/artwork/pyramids/13-jade-stone/IMG_7152.jpg",
+        "/artwork/pyramids/13-jade-stone/IMG_7657.jpg",
+        "/artwork/pyramids/13-jade-stone/IMG_7662.jpg",
+        "/artwork/pyramids/13-jade-stone/_C080041.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/13-jade-stone/IMG_7152.webp",
+        "/artwork/optimized/thumbnails/pyramids/13-jade-stone/IMG_7657.webp",
+        "/artwork/optimized/thumbnails/pyramids/13-jade-stone/IMG_7662.webp",
+        "/artwork/optimized/thumbnails/pyramids/13-jade-stone/_C080041.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/13-jade-stone/IMG_7152.jpg"
     },
     {
       "id": 12,
@@ -291,18 +858,23 @@
       "category": "Digital",
       "coverArt": 5,
       "images": [
-        "/artwork/pyramids/12-golden-ratio-2/01.png",
-        "/artwork/pyramids/defaults/view-2.svg",
-        "/artwork/pyramids/defaults/view-3.svg",
-        "/artwork/pyramids/defaults/view-4.svg"
+        "/artwork/optimized/slides/pyramids/12-golden-ratio-2/IMG_7441.webp",
+        "/artwork/optimized/slides/pyramids/12-golden-ratio-2/IMG_7444.webp",
+        "/artwork/optimized/slides/pyramids/12-golden-ratio-2/IMG_7445.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
       "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "sourceImages": [
+        "/artwork/pyramids/12-golden-ratio-2/IMG_7441.jpg",
+        "/artwork/pyramids/12-golden-ratio-2/IMG_7444.jpg",
+        "/artwork/pyramids/12-golden-ratio-2/IMG_7445.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/12-golden-ratio-2/IMG_7441.webp",
+        "/artwork/optimized/thumbnails/pyramids/12-golden-ratio-2/IMG_7444.webp",
+        "/artwork/optimized/thumbnails/pyramids/12-golden-ratio-2/IMG_7445.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/12-golden-ratio-2/IMG_7441.jpg"
     },
     {
       "id": 11,
@@ -312,18 +884,20 @@
       "category": "Study",
       "coverArt": 4,
       "images": [
-        "/artwork/pyramids/11-a-place-apart-2/01.png",
-        "/artwork/pyramids/defaults/view-2.svg",
-        "/artwork/pyramids/defaults/view-3.svg",
-        "/artwork/pyramids/defaults/view-4.svg"
+        "/artwork/optimized/slides/pyramids/11-a-place-apart-2/IMG_7311.webp",
+        "/artwork/optimized/slides/pyramids/11-a-place-apart-2/IMG_7318.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
       "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "sourceImages": [
+        "/artwork/pyramids/11-a-place-apart-2/IMG_7311.jpg",
+        "/artwork/pyramids/11-a-place-apart-2/IMG_7318.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/11-a-place-apart-2/IMG_7311.webp",
+        "/artwork/optimized/thumbnails/pyramids/11-a-place-apart-2/IMG_7318.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/11-a-place-apart-2/IMG_7311.jpg"
     },
     {
       "id": 10,
@@ -333,81 +907,26 @@
       "category": "Sculpture",
       "coverArt": 3,
       "images": [
-        "/artwork/pyramids/10-desert-measure-2/01.png",
-        "/artwork/pyramids/defaults/view-2.svg",
-        "/artwork/pyramids/defaults/view-3.svg",
-        "/artwork/pyramids/defaults/view-4.svg"
+        "/artwork/optimized/slides/pyramids/10-desert-measure-2/IMG_7313.webp",
+        "/artwork/optimized/slides/pyramids/10-desert-measure-2/IMG_7314.webp",
+        "/artwork/optimized/slides/pyramids/10-desert-measure-2/IMG_7319.webp",
+        "/artwork/optimized/slides/pyramids/10-desert-measure-2/IMG_7320.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
       "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
-    },
-    {
-      "id": 9,
-      "title": "Dusk Monument 2",
-      "year": "2024",
-      "medium": "Digital composition",
-      "category": "Digital",
-      "coverArt": 2,
-      "images": [
-        "/artwork/pyramids/9-dusk-monument-2/01.png",
-        "/artwork/pyramids/9-dusk-monument-2/02.png",
-        "/artwork/pyramids/9-dusk-monument-2/03.png",
-        "/artwork/pyramids/9-dusk-monument-2/04.png"
+      "sourceImages": [
+        "/artwork/pyramids/10-desert-measure-2/IMG_7313.jpg",
+        "/artwork/pyramids/10-desert-measure-2/IMG_7314.jpg",
+        "/artwork/pyramids/10-desert-measure-2/IMG_7319.jpg",
+        "/artwork/pyramids/10-desert-measure-2/IMG_7320.jpg"
       ],
-      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
-    },
-    {
-      "id": 8,
-      "title": "Quiet Geometry 2",
-      "year": "2023",
-      "medium": "Graphite study",
-      "category": "Study",
-      "coverArt": 1,
-      "images": [
-        "/artwork/pyramids/8-quiet-geometry-2/01.png",
-        "/artwork/pyramids/defaults/view-2.svg",
-        "/artwork/pyramids/defaults/view-3.svg",
-        "/artwork/pyramids/defaults/view-4.svg"
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/10-desert-measure-2/IMG_7313.webp",
+        "/artwork/optimized/thumbnails/pyramids/10-desert-measure-2/IMG_7314.webp",
+        "/artwork/optimized/thumbnails/pyramids/10-desert-measure-2/IMG_7319.webp",
+        "/artwork/optimized/thumbnails/pyramids/10-desert-measure-2/IMG_7320.webp"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
-    },
-    {
-      "id": 7,
-      "title": "The Long Shadow 2",
-      "year": "2024",
-      "medium": "Pigment & plaster",
-      "category": "Sculpture",
-      "coverArt": 0,
-      "images": [
-        "/artwork/pyramids/7-the-long-shadow-2/01.png",
-        "/artwork/pyramids/7-the-long-shadow-2/02.png",
-        "/artwork/pyramids/7-the-long-shadow-2/03.png",
-        "/artwork/pyramids/7-the-long-shadow-2/04.png"
-      ],
-      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "openGraphImage": "/artwork/optimized/social/pyramids/10-desert-measure-2/IMG_7313.jpg"
     },
     {
       "id": 6,
@@ -417,39 +936,26 @@
       "category": "Digital",
       "coverArt": 5,
       "images": [
-        "/artwork/pyramids/6-golden-ratio-1/01.png",
-        "/artwork/pyramids/defaults/view-2.svg",
-        "/artwork/pyramids/defaults/view-3.svg",
-        "/artwork/pyramids/defaults/view-4.svg"
+        "/artwork/optimized/slides/pyramids/6-golden-ratio-1/IMG_7228.webp",
+        "/artwork/optimized/slides/pyramids/6-golden-ratio-1/IMG_7235.webp",
+        "/artwork/optimized/slides/pyramids/6-golden-ratio-1/IMG_7722.webp",
+        "/artwork/optimized/slides/pyramids/6-golden-ratio-1/IMG_7727.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
       "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
-    },
-    {
-      "id": 5,
-      "title": "A Place Apart 1",
-      "year": "2023",
-      "medium": "Layered acrylic",
-      "category": "Study",
-      "coverArt": 4,
-      "images": [
-        "/artwork/pyramids/5-a-place-apart-1/01.png",
-        "/artwork/pyramids/defaults/view-2.svg",
-        "/artwork/pyramids/defaults/view-3.svg",
-        "/artwork/pyramids/defaults/view-4.svg"
+      "sourceImages": [
+        "/artwork/pyramids/6-golden-ratio-1/IMG_7228.jpg",
+        "/artwork/pyramids/6-golden-ratio-1/IMG_7235.jpg",
+        "/artwork/pyramids/6-golden-ratio-1/IMG_7722.jpg",
+        "/artwork/pyramids/6-golden-ratio-1/IMG_7727.jpg"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/6-golden-ratio-1/IMG_7228.webp",
+        "/artwork/optimized/thumbnails/pyramids/6-golden-ratio-1/IMG_7235.webp",
+        "/artwork/optimized/thumbnails/pyramids/6-golden-ratio-1/IMG_7722.webp",
+        "/artwork/optimized/thumbnails/pyramids/6-golden-ratio-1/IMG_7727.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/6-golden-ratio-1/IMG_7228.jpg"
     },
     {
       "id": 4,
@@ -459,18 +965,29 @@
       "category": "Sculpture",
       "coverArt": 3,
       "images": [
-        "/artwork/pyramids/4-desert-measure-1/01.png",
-        "/artwork/pyramids/defaults/view-2.svg",
-        "/artwork/pyramids/defaults/view-3.svg",
-        "/artwork/pyramids/defaults/view-4.svg"
+        "/artwork/optimized/slides/pyramids/4-desert-measure-1/IMG_7219.webp",
+        "/artwork/optimized/slides/pyramids/4-desert-measure-1/IMG_7222.webp",
+        "/artwork/optimized/slides/pyramids/4-desert-measure-1/IMG_7223.webp",
+        "/artwork/optimized/slides/pyramids/4-desert-measure-1/IMG_7225.webp",
+        "/artwork/optimized/slides/pyramids/4-desert-measure-1/IMG_7426.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
       "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "sourceImages": [
+        "/artwork/pyramids/4-desert-measure-1/IMG_7219.jpg",
+        "/artwork/pyramids/4-desert-measure-1/IMG_7222.jpg",
+        "/artwork/pyramids/4-desert-measure-1/IMG_7223.jpg",
+        "/artwork/pyramids/4-desert-measure-1/IMG_7225.jpg",
+        "/artwork/pyramids/4-desert-measure-1/IMG_7426.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/4-desert-measure-1/IMG_7219.webp",
+        "/artwork/optimized/thumbnails/pyramids/4-desert-measure-1/IMG_7222.webp",
+        "/artwork/optimized/thumbnails/pyramids/4-desert-measure-1/IMG_7223.webp",
+        "/artwork/optimized/thumbnails/pyramids/4-desert-measure-1/IMG_7225.webp",
+        "/artwork/optimized/thumbnails/pyramids/4-desert-measure-1/IMG_7426.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/4-desert-measure-1/IMG_7219.jpg"
     },
     {
       "id": 3,
@@ -480,287 +997,522 @@
       "category": "Digital",
       "coverArt": 2,
       "images": [
-        "/artwork/pyramids/3-dusk-monument-1/01.png",
-        "/artwork/pyramids/3-dusk-monument-1/02.png",
-        "/artwork/pyramids/3-dusk-monument-1/03.png",
-        "/artwork/pyramids/3-dusk-monument-1/04.png"
+        "/artwork/optimized/slides/pyramids/3-dusk-monument/IMG_6735.webp",
+        "/artwork/optimized/slides/pyramids/3-dusk-monument/IMG_7306.webp",
+        "/artwork/optimized/slides/pyramids/3-dusk-monument/PC011423.webp",
+        "/artwork/optimized/slides/pyramids/3-dusk-monument/_C080036.webp",
+        "/artwork/optimized/slides/pyramids/3-dusk-monument/_C090200.webp"
       ],
-      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
+      "paradiseUrl": "http://localhost:5173/?paradise=%5B%7B%22key%22%3A%22pyramids%3A3%22%2C%22image%22%3A%22%2Fartwork%2Fpyramids%2F3-dusk-monument%2F01.webp%22%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%5D",
+      "youtubeUrl": "https://youtu.be/yMDYIjbWN-w",
       "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
-    },
-    {
-      "id": 2,
-      "title": "Quiet Geometry 1",
-      "year": "2023",
-      "medium": "Graphite study",
-      "category": "Study",
-      "coverArt": 1,
-      "images": [
-        "/artwork/pyramids/2-quiet-geometry-1/01.png",
-        "/artwork/pyramids/defaults/view-2.svg",
-        "/artwork/pyramids/defaults/view-3.svg",
-        "/artwork/pyramids/defaults/view-4.svg"
+      "sourceImages": [
+        "/artwork/pyramids/3-dusk-monument/IMG_6735.jpg",
+        "/artwork/pyramids/3-dusk-monument/IMG_7306.jpg",
+        "/artwork/pyramids/3-dusk-monument/PC011423.jpg",
+        "/artwork/pyramids/3-dusk-monument/_C080036.jpg",
+        "/artwork/pyramids/3-dusk-monument/_C090200.jpg"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
-    },
-    {
-      "id": 1,
-      "title": "The Long Shadow",
-      "year": "2024",
-      "medium": "Pigment & plaster",
-      "category": "Sculpture",
-      "coverArt": 0,
-      "images": [
-        "/artwork/pyramids/1-the-long-shadow/01.png",
-        "/artwork/pyramids/1-the-long-shadow/02.png",
-        "/artwork/pyramids/1-the-long-shadow/03.png",
-        "/artwork/pyramids/1-the-long-shadow/04.png"
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/3-dusk-monument/IMG_6735.webp",
+        "/artwork/optimized/thumbnails/pyramids/3-dusk-monument/IMG_7306.webp",
+        "/artwork/optimized/thumbnails/pyramids/3-dusk-monument/PC011423.webp",
+        "/artwork/optimized/thumbnails/pyramids/3-dusk-monument/_C080036.webp",
+        "/artwork/optimized/thumbnails/pyramids/3-dusk-monument/_C090200.webp"
       ],
-      "youtubeUrl": "https://youtu.be/EceVasoMoWI",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
-      "lightingImages": {
-        "blacklight": "",
-        "sunlight": "",
-        "lightStand": ""
-      }
+      "openGraphImage": "/artwork/optimized/social/pyramids/3-dusk-monument/IMG_6735.jpg"
     }
   ],
   "accessories": [
     {
-      "id": 115,
-      "title": "Pagination Test 1",
+      "id": 126,
+      "title": "Square Copper Spiral Stand",
       "year": "2026",
-      "medium": "Temporary sample gallery for pagination testing",
-      "category": "Test accessories",
+      "medium": "Copper, wood & resin",
+      "category": "Tray stands",
       "images": [
-        "/artwork/accessories/109-pocket-companions-3/01.svg",
-        "/artwork/accessories/109-pocket-companions-3/02.svg",
-        "/artwork/accessories/109-pocket-companions-3/03.svg",
-        "/artwork/accessories/109-pocket-companions-3/04.svg"
+        "/artwork/optimized/slides/accessories/2016-square-copper-spiral-stand/IMG_7601.webp",
+        "/artwork/optimized/slides/accessories/2016-square-copper-spiral-stand/IMG_7602.webp"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "sourceImages": [
+        "/artwork/accessories/2016-square-copper-spiral-stand/IMG_7601.jpg",
+        "/artwork/accessories/2016-square-copper-spiral-stand/IMG_7602.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/2016-square-copper-spiral-stand/IMG_7601.webp",
+        "/artwork/optimized/thumbnails/accessories/2016-square-copper-spiral-stand/IMG_7602.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/2016-square-copper-spiral-stand/IMG_7601.jpg"
     },
     {
-      "id": 114,
-      "title": "Pagination Test 2",
+      "id": 125,
+      "title": "Square Resin Wood Stand",
       "year": "2026",
-      "medium": "Temporary sample gallery for pagination testing",
-      "category": "Test accessories",
+      "medium": "Wood, resin & pigment",
+      "category": "Tray stands",
       "images": [
-        "/artwork/accessories/108-resin-tray-stand-3/01.svg",
-        "/artwork/accessories/108-resin-tray-stand-3/02.svg",
-        "/artwork/accessories/108-resin-tray-stand-3/03.svg",
-        "/artwork/accessories/108-resin-tray-stand-3/04.svg"
+        "/artwork/optimized/slides/accessories/2015-square-resin-wood-stand/IMG_7546.webp",
+        "/artwork/optimized/slides/accessories/2015-square-resin-wood-stand/IMG_7547.webp"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "sourceImages": [
+        "/artwork/accessories/2015-square-resin-wood-stand/IMG_7546.jpg",
+        "/artwork/accessories/2015-square-resin-wood-stand/IMG_7547.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/2015-square-resin-wood-stand/IMG_7546.webp",
+        "/artwork/optimized/thumbnails/accessories/2015-square-resin-wood-stand/IMG_7547.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/2015-square-resin-wood-stand/IMG_7546.jpg"
     },
     {
-      "id": 113,
-      "title": "Pagination Test 3",
+      "id": 124,
+      "title": "Square Wood Stand",
       "year": "2026",
-      "medium": "Temporary sample gallery for pagination testing",
-      "category": "Test accessories",
+      "medium": "Wood, resin & pigment",
+      "category": "Tray stands",
       "images": [
-        "/artwork/accessories/107-coaster-stand-3/01.svg",
-        "/artwork/accessories/107-coaster-stand-3/02.svg",
-        "/artwork/accessories/107-coaster-stand-3/03.svg",
-        "/artwork/accessories/107-coaster-stand-3/04.svg"
+        "/artwork/optimized/slides/accessories/2014-square-wood-stand/IMG_7529.webp",
+        "/artwork/optimized/slides/accessories/2014-square-wood-stand/IMG_7530.webp",
+        "/artwork/optimized/slides/accessories/2014-square-wood-stand/IMG_7531.webp",
+        "/artwork/optimized/slides/accessories/2014-square-wood-stand/IMG_7532.webp"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "sourceImages": [
+        "/artwork/accessories/2014-square-wood-stand/IMG_7529.jpg",
+        "/artwork/accessories/2014-square-wood-stand/IMG_7530.jpg",
+        "/artwork/accessories/2014-square-wood-stand/IMG_7531.jpg",
+        "/artwork/accessories/2014-square-wood-stand/IMG_7532.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/2014-square-wood-stand/IMG_7529.webp",
+        "/artwork/optimized/thumbnails/accessories/2014-square-wood-stand/IMG_7530.webp",
+        "/artwork/optimized/thumbnails/accessories/2014-square-wood-stand/IMG_7531.webp",
+        "/artwork/optimized/thumbnails/accessories/2014-square-wood-stand/IMG_7532.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/2014-square-wood-stand/IMG_7529.jpg"
     },
     {
-      "id": 112,
-      "title": "Pagination Test 4",
+      "id": 123,
+      "title": "Copper Coil Hexagon 2",
       "year": "2026",
-      "medium": "Temporary sample gallery for pagination testing",
-      "category": "Test accessories",
+      "medium": "Copper coil & resin",
+      "category": "Coaster stands",
       "images": [
-        "/artwork/accessories/106-pocket-companions-2/01.svg",
-        "/artwork/accessories/106-pocket-companions-2/02.svg",
-        "/artwork/accessories/106-pocket-companions-2/03.svg",
-        "/artwork/accessories/106-pocket-companions-2/04.svg"
+        "/artwork/optimized/slides/accessories/108-copper-coil-hexagon/IMG_7604.webp"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "sourceImages": [
+        "/artwork/accessories/108-copper-coil-hexagon/IMG_7604.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/108-copper-coil-hexagon/IMG_7604.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/108-copper-coil-hexagon/IMG_7604.jpg"
     },
     {
-      "id": 111,
-      "title": "Pagination Test 5",
+      "id": 122,
+      "title": "Copper Coil Hexagon 1",
       "year": "2026",
-      "medium": "Temporary sample gallery for pagination testing",
-      "category": "Test accessories",
+      "medium": "Copper coil & resin",
+      "category": "Coaster stands",
       "images": [
-        "/artwork/accessories/105-resin-tray-stand-2/01.svg",
-        "/artwork/accessories/105-resin-tray-stand-2/02.svg",
-        "/artwork/accessories/105-resin-tray-stand-2/03.svg",
-        "/artwork/accessories/105-resin-tray-stand-2/04.svg"
+        "/artwork/optimized/slides/accessories/107-copper-coil-hexagon/IMG_7589.webp",
+        "/artwork/optimized/slides/accessories/107-copper-coil-hexagon/IMG_7603.webp"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "sourceImages": [
+        "/artwork/accessories/107-copper-coil-hexagon/IMG_7589.jpg",
+        "/artwork/accessories/107-copper-coil-hexagon/IMG_7603.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/107-copper-coil-hexagon/IMG_7589.webp",
+        "/artwork/optimized/thumbnails/accessories/107-copper-coil-hexagon/IMG_7603.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/107-copper-coil-hexagon/IMG_7589.jpg"
     },
     {
-      "id": 110,
-      "title": "Pagination Test 6",
+      "id": 121,
+      "title": "Pocket Companion White Circle Deer",
       "year": "2026",
-      "medium": "Temporary sample gallery for pagination testing",
-      "category": "Test accessories",
+      "medium": "Cast resin miniatures",
+      "category": "Mini characters",
       "images": [
-        "/artwork/accessories/104-coaster-stand-2/01.svg",
-        "/artwork/accessories/104-coaster-stand-2/02.svg",
-        "/artwork/accessories/104-coaster-stand-2/03.svg",
-        "/artwork/accessories/104-coaster-stand-2/04.svg"
+        "/artwork/optimized/slides/accessories/105-pocket-compansion-deer-white-circle/_C080046.webp"
       ],
-      "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "sourceImages": [
+        "/artwork/accessories/105-pocket-compansion-deer-white-circle/_C080046.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/105-pocket-compansion-deer-white-circle/_C080046.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/105-pocket-compansion-deer-white-circle/_C080046.jpg"
+    },
+    {
+      "id": 120,
+      "title": "Pocket Companion Green Dragon",
+      "year": "2026",
+      "medium": "Cast resin miniatures",
+      "category": "Mini characters",
+      "images": [
+        "/artwork/optimized/slides/accessories/104-picket-companion-dragon-green/IMG_7272.webp",
+        "/artwork/optimized/slides/accessories/104-picket-companion-dragon-green/IMG_7273.webp",
+        "/artwork/optimized/slides/accessories/104-picket-companion-dragon-green/_C080010.webp",
+        "/artwork/optimized/slides/accessories/104-picket-companion-dragon-green/_C080011.webp"
+      ],
+      "sourceImages": [
+        "/artwork/accessories/104-picket-companion-dragon-green/IMG_7272.jpg",
+        "/artwork/accessories/104-picket-companion-dragon-green/IMG_7273.jpg",
+        "/artwork/accessories/104-picket-companion-dragon-green/_C080010.jpg",
+        "/artwork/accessories/104-picket-companion-dragon-green/_C080011.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/104-picket-companion-dragon-green/IMG_7272.webp",
+        "/artwork/optimized/thumbnails/accessories/104-picket-companion-dragon-green/IMG_7273.webp",
+        "/artwork/optimized/thumbnails/accessories/104-picket-companion-dragon-green/_C080010.webp",
+        "/artwork/optimized/thumbnails/accessories/104-picket-companion-dragon-green/_C080011.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/104-picket-companion-dragon-green/IMG_7272.jpg"
+    },
+    {
+      "id": 119,
+      "title": "Square Gold Pyramid Stand",
+      "year": "2026",
+      "medium": "Wood, resin & pigment",
+      "category": "Tray stands",
+      "images": [
+        "/artwork/optimized/slides/accessories/2013-square-gold-pyramid-stand/IMG_7527.webp",
+        "/artwork/optimized/slides/accessories/2013-square-gold-pyramid-stand/IMG_7528.webp",
+        "/artwork/optimized/slides/accessories/2013-square-gold-pyramid-stand/IMG_7533.webp",
+        "/artwork/optimized/slides/accessories/2013-square-gold-pyramid-stand/IMG_7534.webp"
+      ],
+      "sourceImages": [
+        "/artwork/accessories/2013-square-gold-pyramid-stand/IMG_7527.jpg",
+        "/artwork/accessories/2013-square-gold-pyramid-stand/IMG_7528.jpg",
+        "/artwork/accessories/2013-square-gold-pyramid-stand/IMG_7533.jpg",
+        "/artwork/accessories/2013-square-gold-pyramid-stand/IMG_7534.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/2013-square-gold-pyramid-stand/IMG_7527.webp",
+        "/artwork/optimized/thumbnails/accessories/2013-square-gold-pyramid-stand/IMG_7528.webp",
+        "/artwork/optimized/thumbnails/accessories/2013-square-gold-pyramid-stand/IMG_7533.webp",
+        "/artwork/optimized/thumbnails/accessories/2013-square-gold-pyramid-stand/IMG_7534.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/2013-square-gold-pyramid-stand/IMG_7527.jpg"
+    },
+    {
+      "id": 118,
+      "title": "Rectangular Resin Pyramid Stand",
+      "year": "2026",
+      "medium": "Wood, resin & pigment",
+      "category": "Tray stands",
+      "images": [
+        "/artwork/optimized/slides/accessories/2010-rectangular-resin-pyramid-stand/IMG_7563.webp",
+        "/artwork/optimized/slides/accessories/2010-rectangular-resin-pyramid-stand/IMG_7564.webp",
+        "/artwork/optimized/slides/accessories/2010-rectangular-resin-pyramid-stand/IMG_7565.webp",
+        "/artwork/optimized/slides/accessories/2010-rectangular-resin-pyramid-stand/IMG_7566.webp"
+      ],
+      "sourceImages": [
+        "/artwork/accessories/2010-rectangular-resin-pyramid-stand/IMG_7563.jpg",
+        "/artwork/accessories/2010-rectangular-resin-pyramid-stand/IMG_7564.jpg",
+        "/artwork/accessories/2010-rectangular-resin-pyramid-stand/IMG_7565.jpg",
+        "/artwork/accessories/2010-rectangular-resin-pyramid-stand/IMG_7566.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/2010-rectangular-resin-pyramid-stand/IMG_7563.webp",
+        "/artwork/optimized/thumbnails/accessories/2010-rectangular-resin-pyramid-stand/IMG_7564.webp",
+        "/artwork/optimized/thumbnails/accessories/2010-rectangular-resin-pyramid-stand/IMG_7565.webp",
+        "/artwork/optimized/thumbnails/accessories/2010-rectangular-resin-pyramid-stand/IMG_7566.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/2010-rectangular-resin-pyramid-stand/IMG_7563.jpg"
+    },
+    {
+      "id": 117,
+      "title": "Hexagonal Resin Pyramid Stand",
+      "year": "2026",
+      "medium": "Wood, resin & pigment",
+      "category": "Tray stands",
+      "images": [
+        "/artwork/optimized/slides/accessories/2009-hexagonal-resin-pyramid-stand/IMG_7558.webp",
+        "/artwork/optimized/slides/accessories/2009-hexagonal-resin-pyramid-stand/IMG_7559.webp"
+      ],
+      "sourceImages": [
+        "/artwork/accessories/2009-hexagonal-resin-pyramid-stand/IMG_7558.jpg",
+        "/artwork/accessories/2009-hexagonal-resin-pyramid-stand/IMG_7559.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/2009-hexagonal-resin-pyramid-stand/IMG_7558.webp",
+        "/artwork/optimized/thumbnails/accessories/2009-hexagonal-resin-pyramid-stand/IMG_7559.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/2009-hexagonal-resin-pyramid-stand/IMG_7558.jpg"
+    },
+    {
+      "id": 116,
+      "title": "Engraved Square Pyramid Stand",
+      "year": "2026",
+      "medium": "Wood, resin & pigment",
+      "category": "Tray stands",
+      "images": [
+        "/artwork/optimized/slides/accessories/2008-engraved-square-pyramid-stand/IMG_7554.webp",
+        "/artwork/optimized/slides/accessories/2008-engraved-square-pyramid-stand/IMG_7555.webp",
+        "/artwork/optimized/slides/accessories/2008-engraved-square-pyramid-stand/IMG_7556.webp",
+        "/artwork/optimized/slides/accessories/2008-engraved-square-pyramid-stand/IMG_7557.webp"
+      ],
+      "sourceImages": [
+        "/artwork/accessories/2008-engraved-square-pyramid-stand/IMG_7554.jpg",
+        "/artwork/accessories/2008-engraved-square-pyramid-stand/IMG_7555.jpg",
+        "/artwork/accessories/2008-engraved-square-pyramid-stand/IMG_7556.jpg",
+        "/artwork/accessories/2008-engraved-square-pyramid-stand/IMG_7557.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/2008-engraved-square-pyramid-stand/IMG_7554.webp",
+        "/artwork/optimized/thumbnails/accessories/2008-engraved-square-pyramid-stand/IMG_7555.webp",
+        "/artwork/optimized/thumbnails/accessories/2008-engraved-square-pyramid-stand/IMG_7556.webp",
+        "/artwork/optimized/thumbnails/accessories/2008-engraved-square-pyramid-stand/IMG_7557.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/2008-engraved-square-pyramid-stand/IMG_7554.jpg"
     },
     {
       "id": 109,
-      "title": "Pocket Companions 3",
+      "title": "Pocket Companion Black Dragon",
       "year": "2024",
       "medium": "Cast resin mini characters",
       "category": "Mini characters",
       "images": [
-        "/artwork/accessories/109-pocket-companions-3/01.svg",
-        "/artwork/accessories/109-pocket-companions-3/02.svg",
-        "/artwork/accessories/109-pocket-companions-3/03.svg",
-        "/artwork/accessories/109-pocket-companions-3/04.svg"
+        "/artwork/optimized/slides/accessories/109-pocket-companion-dragon-black/IMG_7274.webp",
+        "/artwork/optimized/slides/accessories/109-pocket-companion-dragon-black/IMG_7275.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "sourceImages": [
+        "/artwork/accessories/109-pocket-companion-dragon-black/IMG_7274.jpg",
+        "/artwork/accessories/109-pocket-companion-dragon-black/IMG_7275.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/109-pocket-companion-dragon-black/IMG_7274.webp",
+        "/artwork/optimized/thumbnails/accessories/109-pocket-companion-dragon-black/IMG_7275.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/109-pocket-companion-dragon-black/IMG_7274.jpg"
     },
     {
       "id": 108,
-      "title": "Resin Tray Stand 3",
+      "title": "Amber Resin Pyramid Tray",
       "year": "2024",
       "medium": "Hand-finished wood & resin",
       "category": "Tray stands",
       "images": [
-        "/artwork/accessories/108-resin-tray-stand-3/01.svg",
-        "/artwork/accessories/108-resin-tray-stand-3/02.svg",
-        "/artwork/accessories/108-resin-tray-stand-3/03.svg",
-        "/artwork/accessories/108-resin-tray-stand-3/04.svg"
+        "/artwork/optimized/slides/accessories/2012-amber-resin-pyramid-tray/IMG_7572.webp",
+        "/artwork/optimized/slides/accessories/2012-amber-resin-pyramid-tray/IMG_7573.webp",
+        "/artwork/optimized/slides/accessories/2012-amber-resin-pyramid-tray/IMG_7574.webp",
+        "/artwork/optimized/slides/accessories/2012-amber-resin-pyramid-tray/IMG_7575.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "sourceImages": [
+        "/artwork/accessories/2012-amber-resin-pyramid-tray/IMG_7572.jpg",
+        "/artwork/accessories/2012-amber-resin-pyramid-tray/IMG_7573.jpg",
+        "/artwork/accessories/2012-amber-resin-pyramid-tray/IMG_7574.jpg",
+        "/artwork/accessories/2012-amber-resin-pyramid-tray/IMG_7575.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/2012-amber-resin-pyramid-tray/IMG_7572.webp",
+        "/artwork/optimized/thumbnails/accessories/2012-amber-resin-pyramid-tray/IMG_7573.webp",
+        "/artwork/optimized/thumbnails/accessories/2012-amber-resin-pyramid-tray/IMG_7574.webp",
+        "/artwork/optimized/thumbnails/accessories/2012-amber-resin-pyramid-tray/IMG_7575.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/2012-amber-resin-pyramid-tray/IMG_7572.jpg"
     },
     {
       "id": 107,
-      "title": "Coaster Stand 3",
+      "title": "Dark Gold Square Stand",
       "year": "2024",
       "medium": "Wood, resin & pigment",
       "category": "Coaster stands",
       "images": [
-        "/artwork/accessories/107-coaster-stand-3/01.svg",
-        "/artwork/accessories/107-coaster-stand-3/02.svg",
-        "/artwork/accessories/107-coaster-stand-3/03.svg",
-        "/artwork/accessories/107-coaster-stand-3/04.svg"
+        "/artwork/optimized/slides/accessories/2003-dark-gold-square-stand/IMG_7517.webp",
+        "/artwork/optimized/slides/accessories/2003-dark-gold-square-stand/IMG_7576.webp",
+        "/artwork/optimized/slides/accessories/2003-dark-gold-square-stand/IMG_7577.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "sourceImages": [
+        "/artwork/accessories/2003-dark-gold-square-stand/IMG_7517.jpg",
+        "/artwork/accessories/2003-dark-gold-square-stand/IMG_7576.jpg",
+        "/artwork/accessories/2003-dark-gold-square-stand/IMG_7577.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/2003-dark-gold-square-stand/IMG_7517.webp",
+        "/artwork/optimized/thumbnails/accessories/2003-dark-gold-square-stand/IMG_7576.webp",
+        "/artwork/optimized/thumbnails/accessories/2003-dark-gold-square-stand/IMG_7577.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/2003-dark-gold-square-stand/IMG_7517.jpg"
     },
     {
       "id": 106,
-      "title": "Pocket Companions 2",
+      "title": "Pocket Companion Lucky Cat",
       "year": "2024",
       "medium": "Cast resin mini characters",
       "category": "Mini characters",
       "images": [
-        "/artwork/accessories/106-pocket-companions-2/01.svg",
-        "/artwork/accessories/106-pocket-companions-2/02.svg",
-        "/artwork/accessories/106-pocket-companions-2/03.svg",
-        "/artwork/accessories/106-pocket-companions-2/04.svg"
+        "/artwork/optimized/slides/accessories/106-pocket-companion-luckycat/IMG_7588.webp",
+        "/artwork/optimized/slides/accessories/106-pocket-companion-luckycat/_C080048.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "sourceImages": [
+        "/artwork/accessories/106-pocket-companion-luckycat/IMG_7588.jpg",
+        "/artwork/accessories/106-pocket-companion-luckycat/_C080048.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/106-pocket-companion-luckycat/IMG_7588.webp",
+        "/artwork/optimized/thumbnails/accessories/106-pocket-companion-luckycat/_C080048.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/106-pocket-companion-luckycat/IMG_7588.jpg"
     },
     {
       "id": 105,
-      "title": "Resin Tray Stand 2",
+      "title": "Dark Resin Pyramid Stand",
       "year": "2024",
       "medium": "Hand-finished wood & resin",
       "category": "Tray stands",
       "images": [
-        "/artwork/accessories/105-resin-tray-stand-2/01.svg",
-        "/artwork/accessories/105-resin-tray-stand-2/02.svg",
-        "/artwork/accessories/105-resin-tray-stand-2/03.svg",
-        "/artwork/accessories/105-resin-tray-stand-2/04.svg"
+        "/artwork/optimized/slides/accessories/2006-dark-resin-pyramid-stand/IMG_7258.webp",
+        "/artwork/optimized/slides/accessories/2006-dark-resin-pyramid-stand/IMG_7259.webp",
+        "/artwork/optimized/slides/accessories/2006-dark-resin-pyramid-stand/IMG_7260.webp",
+        "/artwork/optimized/slides/accessories/2006-dark-resin-pyramid-stand/IMG_7541.webp",
+        "/artwork/optimized/slides/accessories/2006-dark-resin-pyramid-stand/IMG_7542.webp",
+        "/artwork/optimized/slides/accessories/2006-dark-resin-pyramid-stand/IMG_7545.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "sourceImages": [
+        "/artwork/accessories/2006-dark-resin-pyramid-stand/IMG_7258.jpg",
+        "/artwork/accessories/2006-dark-resin-pyramid-stand/IMG_7259.jpg",
+        "/artwork/accessories/2006-dark-resin-pyramid-stand/IMG_7260.jpg",
+        "/artwork/accessories/2006-dark-resin-pyramid-stand/IMG_7541.jpg",
+        "/artwork/accessories/2006-dark-resin-pyramid-stand/IMG_7542.jpg",
+        "/artwork/accessories/2006-dark-resin-pyramid-stand/IMG_7545.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/2006-dark-resin-pyramid-stand/IMG_7258.webp",
+        "/artwork/optimized/thumbnails/accessories/2006-dark-resin-pyramid-stand/IMG_7259.webp",
+        "/artwork/optimized/thumbnails/accessories/2006-dark-resin-pyramid-stand/IMG_7260.webp",
+        "/artwork/optimized/thumbnails/accessories/2006-dark-resin-pyramid-stand/IMG_7541.webp",
+        "/artwork/optimized/thumbnails/accessories/2006-dark-resin-pyramid-stand/IMG_7542.webp",
+        "/artwork/optimized/thumbnails/accessories/2006-dark-resin-pyramid-stand/IMG_7545.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/2006-dark-resin-pyramid-stand/IMG_7258.jpg"
     },
     {
       "id": 104,
-      "title": "Coaster Stand 2",
+      "title": "Black Gold Rectangle Stand",
       "year": "2024",
       "medium": "Wood, resin & pigment",
       "category": "Coaster stands",
       "images": [
-        "/artwork/accessories/104-coaster-stand-2/01.svg",
-        "/artwork/accessories/104-coaster-stand-2/02.svg",
-        "/artwork/accessories/104-coaster-stand-2/03.svg",
-        "/artwork/accessories/104-coaster-stand-2/04.svg"
+        "/artwork/optimized/slides/accessories/2002-black-gold-rectangle-stand/IMG_7567.webp",
+        "/artwork/optimized/slides/accessories/2002-black-gold-rectangle-stand/IMG_7568.webp",
+        "/artwork/optimized/slides/accessories/2002-black-gold-rectangle-stand/IMG_7569.webp",
+        "/artwork/optimized/slides/accessories/2002-black-gold-rectangle-stand/IMG_7570.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "sourceImages": [
+        "/artwork/accessories/2002-black-gold-rectangle-stand/IMG_7567.jpg",
+        "/artwork/accessories/2002-black-gold-rectangle-stand/IMG_7568.jpg",
+        "/artwork/accessories/2002-black-gold-rectangle-stand/IMG_7569.jpg",
+        "/artwork/accessories/2002-black-gold-rectangle-stand/IMG_7570.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/2002-black-gold-rectangle-stand/IMG_7567.webp",
+        "/artwork/optimized/thumbnails/accessories/2002-black-gold-rectangle-stand/IMG_7568.webp",
+        "/artwork/optimized/thumbnails/accessories/2002-black-gold-rectangle-stand/IMG_7569.webp",
+        "/artwork/optimized/thumbnails/accessories/2002-black-gold-rectangle-stand/IMG_7570.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/2002-black-gold-rectangle-stand/IMG_7567.jpg"
     },
     {
       "id": 103,
-      "title": "Pocket Companions 1",
+      "title": "Pocket Companion Deer 1",
       "year": "2024",
       "medium": "Cast resin mini characters",
       "category": "Mini characters",
       "images": [
-        "/artwork/accessories/103-pocket-companions-1/01.svg",
-        "/artwork/accessories/103-pocket-companions-1/02.svg",
-        "/artwork/accessories/103-pocket-companions-1/03.svg",
-        "/artwork/accessories/103-pocket-companions-1/04.svg"
+        "/artwork/optimized/slides/accessories/103-pocket-companions-deer-1/IMG_7551.webp",
+        "/artwork/optimized/slides/accessories/103-pocket-companions-deer-1/IMG_7552.webp",
+        "/artwork/optimized/slides/accessories/103-pocket-companions-deer-1/IMG_7553.webp",
+        "/artwork/optimized/slides/accessories/103-pocket-companions-deer-1/IMG_7587.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "sourceImages": [
+        "/artwork/accessories/103-pocket-companions-deer-1/IMG_7551.jpg",
+        "/artwork/accessories/103-pocket-companions-deer-1/IMG_7552.jpg",
+        "/artwork/accessories/103-pocket-companions-deer-1/IMG_7553.jpg",
+        "/artwork/accessories/103-pocket-companions-deer-1/IMG_7587.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/103-pocket-companions-deer-1/IMG_7551.webp",
+        "/artwork/optimized/thumbnails/accessories/103-pocket-companions-deer-1/IMG_7552.webp",
+        "/artwork/optimized/thumbnails/accessories/103-pocket-companions-deer-1/IMG_7553.webp",
+        "/artwork/optimized/thumbnails/accessories/103-pocket-companions-deer-1/IMG_7587.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/103-pocket-companions-deer-1/IMG_7551.jpg"
     },
     {
       "id": 102,
-      "title": "Resin Tray Stand 1",
+      "title": "Gold Square Resin Stand",
       "year": "2024",
       "medium": "Hand-finished wood & resin",
       "category": "Tray stands",
       "images": [
-        "/artwork/accessories/102-resin-tray-stand-1/01.svg",
-        "/artwork/accessories/102-resin-tray-stand-1/02.svg",
-        "/artwork/accessories/102-resin-tray-stand-1/03.svg",
-        "/artwork/accessories/102-resin-tray-stand-1/04.svg"
+        "/artwork/optimized/slides/accessories/2005-gold-square-resin-stand/IMG_7246.webp",
+        "/artwork/optimized/slides/accessories/2005-gold-square-resin-stand/IMG_7247.webp",
+        "/artwork/optimized/slides/accessories/2005-gold-square-resin-stand/IMG_7248.webp",
+        "/artwork/optimized/slides/accessories/2005-gold-square-resin-stand/IMG_7537.webp",
+        "/artwork/optimized/slides/accessories/2005-gold-square-resin-stand/IMG_7538.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "sourceImages": [
+        "/artwork/accessories/2005-gold-square-resin-stand/IMG_7246.jpg",
+        "/artwork/accessories/2005-gold-square-resin-stand/IMG_7247.jpg",
+        "/artwork/accessories/2005-gold-square-resin-stand/IMG_7248.jpg",
+        "/artwork/accessories/2005-gold-square-resin-stand/IMG_7537.jpg",
+        "/artwork/accessories/2005-gold-square-resin-stand/IMG_7538.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/2005-gold-square-resin-stand/IMG_7246.webp",
+        "/artwork/optimized/thumbnails/accessories/2005-gold-square-resin-stand/IMG_7247.webp",
+        "/artwork/optimized/thumbnails/accessories/2005-gold-square-resin-stand/IMG_7248.webp",
+        "/artwork/optimized/thumbnails/accessories/2005-gold-square-resin-stand/IMG_7537.webp",
+        "/artwork/optimized/thumbnails/accessories/2005-gold-square-resin-stand/IMG_7538.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/2005-gold-square-resin-stand/IMG_7246.jpg"
     },
     {
       "id": 101,
-      "title": "Coaster Stand 1",
+      "title": "Engraved Wood Coaster Stand",
       "year": "2024",
       "medium": "Wood, resin & pigment",
       "category": "Coaster stands",
       "images": [
-        "/artwork/accessories/101-coaster-stand-1/01.svg",
-        "/artwork/accessories/101-coaster-stand-1/02.svg",
-        "/artwork/accessories/101-coaster-stand-1/03.svg",
-        "/artwork/accessories/101-coaster-stand-1/04.svg"
+        "/artwork/optimized/slides/accessories/2004-engraved-wood-coaster-stand/IMG_7524.webp",
+        "/artwork/optimized/slides/accessories/2004-engraved-wood-coaster-stand/IMG_7526.webp",
+        "/artwork/optimized/slides/accessories/2004-engraved-wood-coaster-stand/IMG_7535.webp",
+        "/artwork/optimized/slides/accessories/2004-engraved-wood-coaster-stand/IMG_7536.webp"
       ],
       "youtubeUrl": "https://youtu.be/IUN664s7N-c",
-      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+      "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+      "sourceImages": [
+        "/artwork/accessories/2004-engraved-wood-coaster-stand/IMG_7524.jpg",
+        "/artwork/accessories/2004-engraved-wood-coaster-stand/IMG_7526.jpg",
+        "/artwork/accessories/2004-engraved-wood-coaster-stand/IMG_7535.jpg",
+        "/artwork/accessories/2004-engraved-wood-coaster-stand/IMG_7536.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/accessories/2004-engraved-wood-coaster-stand/IMG_7524.webp",
+        "/artwork/optimized/thumbnails/accessories/2004-engraved-wood-coaster-stand/IMG_7526.webp",
+        "/artwork/optimized/thumbnails/accessories/2004-engraved-wood-coaster-stand/IMG_7535.webp",
+        "/artwork/optimized/thumbnails/accessories/2004-engraved-wood-coaster-stand/IMG_7536.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/accessories/2004-engraved-wood-coaster-stand/IMG_7524.jpg"
     }
   ],
   "heroGallery": {
@@ -769,25 +1521,100 @@
     "startWithSound": true,
     "videos": [
       {
-        "title": "Pyramid paradise — spinning display",
-        "youtubeUrl": "https://youtu.be/EceVasoMoWI",
-        "thumbnail": "/artwork/gallery/IMG_7176.png",
-        "paradiseUrl": "http://localhost:5173/?paradise=%5B%7B%22key%22%3A%22pyramids%3A1%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A2%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A3%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A5%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A6%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A4%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%5D",
-        "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+        "title": "Pyramid: Dusk Monument",
+        "youtubeUrl": "https://youtu.be/yMDYIjbWN-w",
+        "thumbnail": "/artwork/optimized/thumbnails/gallery/IMG_7176.webp",
+        "paradiseUrl": "http://localhost:5173/?paradise=%5B%7B%22key%22%3A%22pyramids%3A3%22%2C%22image%22%3A%22%2Fartwork%2Fpyramids%2F3-dusk-monument%2F01.webp%22%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%2C%7B%22key%22%3Anull%2C%22image%22%3Anull%7D%5D",
+        "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+        "sourceThumbnail": "/artwork/gallery/IMG_7176.jpg",
+        "thumbnailSrc": "/artwork/optimized/thumbnails/gallery/IMG_7176.webp"
       },
       {
         "title": "Pyramid paradise — spinning display 2",
         "youtubeUrl": "https://youtu.be/EceVasoMoWI",
-        "thumbnail": "/artwork/gallery/IMG_7176.png",
+        "thumbnail": "/artwork/optimized/thumbnails/gallery/IMG_7176.webp",
         "paradiseUrl": "http://localhost:5173/?paradise=%5B%7B%22key%22%3A%22pyramids%3A1%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A2%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A3%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3A%22pyramids%3A5%22%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%2C%7B%22key%22%3Anull%2C%22imageIndex%22%3A0%7D%5D",
-        "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew"
+        "musicUrl": "https://open.spotify.com/artist/5g3FwMMQ3FAvvbTRbj8SJK?si=eh6jkaw0S1e95zrlT3K_ew",
+        "sourceThumbnail": "/artwork/gallery/IMG_7176.jpg",
+        "thumbnailSrc": "/artwork/optimized/thumbnails/gallery/IMG_7176.webp"
       }
     ],
     "images": [
-      "/artwork/gallery/IMG_7176.png",
-      "/artwork/gallery/IMG_7173.png",
-      "/artwork/gallery/IMG_7171.png",
-      "/artwork/gallery/IMG_7170.png"
+      {
+        "src": "/artwork/optimized/slides/gallery/IMG_7171.webp",
+        "paradiseUrl": "",
+        "originalSrc": "/artwork/gallery/IMG_7171.jpg",
+        "thumbnailSrc": "/artwork/optimized/thumbnails/gallery/IMG_7171.webp"
+      },
+      {
+        "src": "/artwork/optimized/slides/gallery/IMG_7173.webp",
+        "paradiseUrl": "",
+        "originalSrc": "/artwork/gallery/IMG_7173.jpg",
+        "thumbnailSrc": "/artwork/optimized/thumbnails/gallery/IMG_7173.webp"
+      },
+      {
+        "src": "/artwork/optimized/slides/gallery/IMG_7176.webp",
+        "paradiseUrl": "",
+        "originalSrc": "/artwork/gallery/IMG_7176.jpg",
+        "thumbnailSrc": "/artwork/optimized/thumbnails/gallery/IMG_7176.webp"
+      }
+    ]
+  },
+  "gallerySection": {
+    "eyebrow": "EXPLORE THE WORK",
+    "title": "Gallery",
+    "items": [
+      {
+        "id": "paradise-technetium",
+        "type": "image",
+        "title": "Technetium",
+        "alt": "Technetium Pyramid Paradise gallery",
+        "src": "/artwork/optimized/slides/gallery/1-gallery-technetium/_C080001.webp",
+        "images": [
+          "/artwork/optimized/slides/gallery/1-gallery-technetium/_C080001.webp",
+          "/artwork/optimized/slides/gallery/1-gallery-technetium/_C080006.webp"
+        ],
+        "thumbnail": "/artwork/optimized/thumbnails/gallery/1-gallery-technetium/_C080001.webp",
+        "paradiseUrl": "",
+        "originalSrc": "/artwork/gallery/1-gallery-technetium/_C080001.jpg",
+        "sourceImages": [
+          "/artwork/gallery/1-gallery-technetium/_C080001.jpg",
+          "/artwork/gallery/1-gallery-technetium/_C080006.jpg"
+        ],
+        "sourceThumbnail": "/artwork/gallery/1-gallery-technetium/_C080001.jpg",
+        "thumbnailImages": [
+          "/artwork/optimized/thumbnails/gallery/1-gallery-technetium/_C080001.webp",
+          "/artwork/optimized/thumbnails/gallery/1-gallery-technetium/_C080006.webp"
+        ],
+        "openGraphImage": "/artwork/optimized/social/gallery/1-gallery-technetium/_C080001.jpg"
+      },
+      {
+        "id": "paradise-robin-owl-litz",
+        "type": "image",
+        "title": "Robin Owl Litz",
+        "alt": "Robin Owl Litz Pyramid Paradise gallery",
+        "src": "/artwork/optimized/slides/gallery/2-gallery-robin-owl-litz/_C080030.webp",
+        "images": [
+          "/artwork/optimized/slides/gallery/2-gallery-robin-owl-litz/_C080030.webp",
+          "/artwork/optimized/slides/gallery/2-gallery-robin-owl-litz/_C080032.webp",
+          "/artwork/optimized/slides/gallery/2-gallery-robin-owl-litz/_C080035.webp"
+        ],
+        "thumbnail": "/artwork/optimized/thumbnails/gallery/2-gallery-robin-owl-litz/_C080030.webp",
+        "paradiseUrl": "",
+        "originalSrc": "/artwork/gallery/2-gallery-robin-owl-litz/_C080030.jpg",
+        "sourceImages": [
+          "/artwork/gallery/2-gallery-robin-owl-litz/_C080030.jpg",
+          "/artwork/gallery/2-gallery-robin-owl-litz/_C080032.jpg",
+          "/artwork/gallery/2-gallery-robin-owl-litz/_C080035.jpg"
+        ],
+        "sourceThumbnail": "/artwork/gallery/2-gallery-robin-owl-litz/_C080030.jpg",
+        "thumbnailImages": [
+          "/artwork/optimized/thumbnails/gallery/2-gallery-robin-owl-litz/_C080030.webp",
+          "/artwork/optimized/thumbnails/gallery/2-gallery-robin-owl-litz/_C080032.webp",
+          "/artwork/optimized/thumbnails/gallery/2-gallery-robin-owl-litz/_C080035.webp"
+        ],
+        "openGraphImage": "/artwork/optimized/social/gallery/2-gallery-robin-owl-litz/_C080030.jpg"
+      }
     ]
   },
   "crew": [
