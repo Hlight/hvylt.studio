@@ -26,6 +26,186 @@
   "defaultYoutubeUrl": "https://youtu.be/IUN664s7N-c",
   "pyramids": [
     {
+      "id": 59,
+      "title": "Prism Within",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "images": [
+        "/artwork/optimized/slides/pyramids/59-prism-within/_C150252.webp",
+        "/artwork/optimized/slides/pyramids/59-prism-within/_C150253.webp",
+        "/artwork/optimized/slides/pyramids/59-prism-within/_C150254.webp",
+        "/artwork/optimized/slides/pyramids/59-prism-within/_C150255.webp"
+      ],
+      "sourceImages": [
+        "/artwork/pyramids/59-prism-within/_C150252.jpg",
+        "/artwork/pyramids/59-prism-within/_C150253.jpg",
+        "/artwork/pyramids/59-prism-within/_C150254.jpg",
+        "/artwork/pyramids/59-prism-within/_C150255.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/59-prism-within/_C150252.webp",
+        "/artwork/optimized/thumbnails/pyramids/59-prism-within/_C150253.webp",
+        "/artwork/optimized/thumbnails/pyramids/59-prism-within/_C150254.webp",
+        "/artwork/optimized/thumbnails/pyramids/59-prism-within/_C150255.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/59-prism-within/_C150252.jpg"
+    },
+    {
+      "id": 58,
+      "title": "Golden Beacon",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "images": [
+        "/artwork/optimized/slides/pyramids/58-golden-beacon/_C150243.webp",
+        "/artwork/optimized/slides/pyramids/58-golden-beacon/_C150244.webp",
+        "/artwork/optimized/slides/pyramids/58-golden-beacon/_C150245.webp",
+        "/artwork/optimized/slides/pyramids/58-golden-beacon/_C150246.webp",
+        "/artwork/optimized/slides/pyramids/58-golden-beacon/_C150247.webp",
+        "/artwork/optimized/slides/pyramids/58-golden-beacon/_C150248.webp",
+        "/artwork/optimized/slides/pyramids/58-golden-beacon/_C150249.webp"
+      ],
+      "sourceImages": [
+        "/artwork/pyramids/58-golden-beacon/_C150243.jpg",
+        "/artwork/pyramids/58-golden-beacon/_C150244.jpg",
+        "/artwork/pyramids/58-golden-beacon/_C150245.jpg",
+        "/artwork/pyramids/58-golden-beacon/_C150246.jpg",
+        "/artwork/pyramids/58-golden-beacon/_C150247.jpg",
+        "/artwork/pyramids/58-golden-beacon/_C150248.jpg",
+        "/artwork/pyramids/58-golden-beacon/_C150249.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/58-golden-beacon/_C150243.webp",
+        "/artwork/optimized/thumbnails/pyramids/58-golden-beacon/_C150244.webp",
+        "/artwork/optimized/thumbnails/pyramids/58-golden-beacon/_C150245.webp",
+        "/artwork/optimized/thumbnails/pyramids/58-golden-beacon/_C150246.webp",
+        "/artwork/optimized/thumbnails/pyramids/58-golden-beacon/_C150247.webp",
+        "/artwork/optimized/thumbnails/pyramids/58-golden-beacon/_C150248.webp",
+        "/artwork/optimized/thumbnails/pyramids/58-golden-beacon/_C150249.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/58-golden-beacon/_C150243.jpg"
+    },
+    {
+      "id": 57,
+      "title": "Verdant Signal",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "images": [
+        "/artwork/optimized/slides/pyramids/57-verdant-signal/_C140239.webp",
+        "/artwork/optimized/slides/pyramids/57-verdant-signal/_C140241.webp",
+        "/artwork/optimized/slides/pyramids/57-verdant-signal/_C150290.webp",
+        "/artwork/optimized/slides/pyramids/57-verdant-signal/_C150292.webp"
+      ],
+      "sourceImages": [
+        "/artwork/pyramids/57-verdant-signal/_C140239.jpg",
+        "/artwork/pyramids/57-verdant-signal/_C140241.jpg",
+        "/artwork/pyramids/57-verdant-signal/_C150290.jpg",
+        "/artwork/pyramids/57-verdant-signal/_C150292.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/57-verdant-signal/_C140239.webp",
+        "/artwork/optimized/thumbnails/pyramids/57-verdant-signal/_C140241.webp",
+        "/artwork/optimized/thumbnails/pyramids/57-verdant-signal/_C150290.webp",
+        "/artwork/optimized/thumbnails/pyramids/57-verdant-signal/_C150292.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/57-verdant-signal/_C140239.jpg"
+    },
+    {
+      "id": 56,
+      "title": "Twin Current",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "images": [
+        "/artwork/optimized/slides/pyramids/56-twin-current/_C150266.webp",
+        "/artwork/optimized/slides/pyramids/56-twin-current/_C150267.webp"
+      ],
+      "sourceImages": [
+        "/artwork/pyramids/56-twin-current/_C150266.jpg",
+        "/artwork/pyramids/56-twin-current/_C150267.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/56-twin-current/_C150266.webp",
+        "/artwork/optimized/thumbnails/pyramids/56-twin-current/_C150267.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/56-twin-current/_C150266.jpg"
+    },
+    {
+      "id": 55,
+      "title": "Copper Eye",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "images": [
+        "/artwork/optimized/slides/pyramids/55-copper-eye/_C150263.webp",
+        "/artwork/optimized/slides/pyramids/55-copper-eye/_C150264.webp",
+        "/artwork/optimized/slides/pyramids/55-copper-eye/_C150265.webp"
+      ],
+      "sourceImages": [
+        "/artwork/pyramids/55-copper-eye/_C150263.jpg",
+        "/artwork/pyramids/55-copper-eye/_C150264.jpg",
+        "/artwork/pyramids/55-copper-eye/_C150265.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/55-copper-eye/_C150263.webp",
+        "/artwork/optimized/thumbnails/pyramids/55-copper-eye/_C150264.webp",
+        "/artwork/optimized/thumbnails/pyramids/55-copper-eye/_C150265.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/55-copper-eye/_C150263.jpg"
+    },
+    {
+      "id": 54,
+      "title": "Midnight Current",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "images": [
+        "/artwork/optimized/slides/pyramids/54-midnight-current/_C150258.webp",
+        "/artwork/optimized/slides/pyramids/54-midnight-current/_C150259.webp",
+        "/artwork/optimized/slides/pyramids/54-midnight-current/_C150260.webp",
+        "/artwork/optimized/slides/pyramids/54-midnight-current/_C150261.webp"
+      ],
+      "sourceImages": [
+        "/artwork/pyramids/54-midnight-current/_C150258.jpg",
+        "/artwork/pyramids/54-midnight-current/_C150259.jpg",
+        "/artwork/pyramids/54-midnight-current/_C150260.jpg",
+        "/artwork/pyramids/54-midnight-current/_C150261.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/54-midnight-current/_C150258.webp",
+        "/artwork/optimized/thumbnails/pyramids/54-midnight-current/_C150259.webp",
+        "/artwork/optimized/thumbnails/pyramids/54-midnight-current/_C150260.webp",
+        "/artwork/optimized/thumbnails/pyramids/54-midnight-current/_C150261.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/54-midnight-current/_C150258.jpg"
+    },
+    {
+      "id": 53,
+      "title": "Crystal Splash Mountain",
+      "year": "2026",
+      "medium": "Resin, pigment & light",
+      "category": "Sculpture",
+      "coverArt": 0,
+      "images": [
+        "/artwork/optimized/slides/pyramids/53-crystal-splash-mountain/_C150257.webp"
+      ],
+      "sourceImages": [
+        "/artwork/pyramids/53-crystal-splash-mountain/_C150257.jpg"
+      ],
+      "thumbnailImages": [
+        "/artwork/optimized/thumbnails/pyramids/53-crystal-splash-mountain/_C150257.webp"
+      ],
+      "openGraphImage": "/artwork/optimized/social/pyramids/53-crystal-splash-mountain/_C150257.jpg"
+    },
+    {
       "id": 52,
       "title": "Sea Rising",
       "year": "2026",
