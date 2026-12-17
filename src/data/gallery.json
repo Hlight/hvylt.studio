@@ -1745,6 +1745,28 @@
     "title": "Gallery",
     "items": [
       {
+        "id": "paradise-3-gallery",
+        "type": "image",
+        "title": "3 Gallery",
+        "alt": "3 Gallery Pyramid Paradise gallery",
+        "src": "/artwork/optimized/slides/gallery/3-gallery/image-1.webp",
+        "images": [
+          "/artwork/optimized/slides/gallery/3-gallery/image-1.webp"
+        ],
+        "thumbnail": "/artwork/optimized/thumbnails/gallery/3-gallery/image-1.webp",
+        "youtubeUrl": "https://youtu.be/EBWnYLOZQoo?si=I3QN7ttvtfx_UCUR",
+        "paradiseUrl": "",
+        "originalSrc": "/artwork/gallery/3-gallery/image-1.jpg",
+        "sourceImages": [
+          "/artwork/gallery/3-gallery/image-1.jpg"
+        ],
+        "thumbnailImages": [
+          "/artwork/optimized/thumbnails/gallery/3-gallery/image-1.webp"
+        ],
+        "openGraphImage": "/artwork/optimized/social/gallery/3-gallery/image-1.jpg",
+        "sourceThumbnail": "/artwork/gallery/3-gallery/image-1.jpg"
+      },
+      {
         "id": "paradise-technetium",
         "type": "image",
         "title": "Technetium",

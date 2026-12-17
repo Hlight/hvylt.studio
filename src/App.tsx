@@ -59,8 +59,11 @@ const site = galleryConfig.site
 const gallerySection = galleryConfig.gallerySection
 const gallerySectionItems = (gallerySection?.items ?? []) as GallerySectionItem[]
 const gallerySectionEntries = gallerySectionItems.flatMap((item, itemIndex) => {
-  const sources = item.type === 'video' ? [item.youtubeUrl] : item.images?.length ? item.images : [item.src]
-  return sources.flatMap((src, slideIndex) => src ? [{ item, itemIndex, slideIndex, src }] : [])
+  const imageSources = item.images?.length ? item.images : [item.src]
+  const sources = item.type === 'video'
+    ? [{ src: item.youtubeUrl, isVideo: true }]
+    : [...imageSources.map(src => ({ src, isVideo: false })), ...(item.youtubeUrl ? [{ src: item.youtubeUrl, isVideo: true }] : [])]
+  return sources.flatMap(({ src, isVideo }, slideIndex) => src ? [{ item, itemIndex, slideIndex, src, isVideo }] : [])
 })
 
 function defaultPlaysetSlots(): PlaysetSlot[] {
@@ -319,12 +322,12 @@ export default function App() {
   }
   const heroImageSlides = heroImageEntries.map((image, index) => ({ src: image.src, thumb: image.thumbnailSrc ?? image.src, alt: image.alt ?? image.title ?? `${featuredPiece?.title ?? 'Pyramid'} — hero image ${index + 1}`, caption: <div className="gallery-caption"><span>{image.title ?? `Hero image · ${index + 1} of ${heroImageEntries.length}`}</span><div className="gallery-caption-actions">{image.paradiseUrl && <button onClick={event => { event.preventDefault(); event.stopPropagation(); loadParadiseLayout(image.paradiseUrl) }}><ArrowDown size={13} /> Load paradise</button>}<button onClick={event => { event.preventDefault(); event.stopPropagation(); browseMoreGalleries() }}><ArrowRight size={13} /> View more galleries</button></div></div> }))
   const heroVideoSlides = (galleryConfig.heroGallery?.videos ?? []).map(video => ({ src: video.youtubeUrl, thumb: video.thumbnail ?? heroImages[0], alt: `${video.title} — video`, caption: <div className="gallery-caption"><span>{video.title}</span><div className="gallery-caption-actions">{musicLink(video.musicUrl)}{video.paradiseUrl && <button onClick={event => { event.preventDefault(); event.stopPropagation(); loadParadiseLayout(video.paradiseUrl) }}><ArrowDown size={13} /> Load paradise</button>}<button onClick={event => { event.preventDefault(); event.stopPropagation(); browseMoreGalleries() }}><ArrowRight size={13} /> View more galleries</button></div></div> }))
-  const gallerySectionSlides = gallerySectionEntries.filter(({ itemIndex }) => itemIndex === gallerySectionItemIndex).map(({ item, itemIndex, slideIndex, src }) => ({
-    src: item.type === 'video' ? item.youtubeUrl! : src,
-    thumb: item.type === 'video' ? item.thumbnail ?? heroImages[0] : item.thumbnailImages?.[slideIndex] ?? item.thumbnail ?? item.images?.[0] ?? item.src,
-    alt: item.alt ?? `${item.title}${item.images?.length ? ` — view ${slideIndex + 1}` : ''}`,
-    caption: <div className="gallery-caption"><span>{item.title}{item.images && item.images.length > 1 ? ` · ${slideIndex + 1} of ${item.images.length}` : ''}</span><div className="gallery-caption-actions">
-      {item.type === 'video' && musicLink(item.musicUrl)}
+  const gallerySectionSlides = gallerySectionEntries.filter(({ itemIndex }) => itemIndex === gallerySectionItemIndex).map(({ item, itemIndex, slideIndex, src, isVideo }) => ({
+    src: isVideo ? item.youtubeUrl ?? src : src,
+    thumb: isVideo ? item.thumbnail ?? item.thumbnailImages?.[0] ?? item.images?.[0] ?? heroImages[0] : item.thumbnailImages?.[slideIndex] ?? item.thumbnail ?? item.images?.[0] ?? item.src,
+    alt: item.alt ?? (isVideo ? `${item.title} — video` : `${item.title}${item.images?.length ? ` — view ${slideIndex + 1}` : ''}`),
+    caption: <div className="gallery-caption"><span>{item.title}{isVideo ? ' · Video' : item.images && item.images.length > 1 ? ` · ${slideIndex + 1} of ${item.images.length}` : ''}</span><div className="gallery-caption-actions">
+      {isVideo && musicLink(item.musicUrl)}
       {item.paradiseUrl && <button onClick={event => { event.preventDefault(); event.stopPropagation(); loadParadiseLayout(item.paradiseUrl) }}><ArrowDown size={13} /> Load paradise</button>}
       <button type="button" className="gallery-share-button" aria-label={`Copy URL for ${item.title}`} title={copiedParadiseGalleryId === (item.id ?? String(itemIndex)) ? 'URL copied' : 'Copy URL'} onClick={event => { event.preventDefault(); event.stopPropagation(); void copyParadiseGalleryUrl(item, itemIndex) }}>{copiedParadiseGalleryId === (item.id ?? String(itemIndex)) ? <Check size={14} /> : <Copy size={14} />}<span>{copiedParadiseGalleryId === (item.id ?? String(itemIndex)) ? 'Copied' : 'Copy URL'}</span></button>
     </div></div>,
